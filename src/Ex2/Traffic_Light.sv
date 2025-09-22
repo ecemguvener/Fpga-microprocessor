@@ -20,14 +20,14 @@
 //
 //
 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
+ 
 
-module Traffic_Light ( 	output reg [5:0] lightseq,	//the 6-bit light sequence
-		         		input  wire      clock,		//clock that drives the fsm
-		         		input  wire      reset,		//reset signal 
-		         		input  wire      D1, D2);	//inputs from cars
-
+module Traffic_Light ( 	output logic [4:0] lightseq,    // the 5-bit light sequence
+                        input  logic       clock,       // clock that drives the fsm
+                        input  logic       reset,       // reset signal 
+                        input  logic       start);      // input from button
+ 
 // declare internal variables here
 	
 
@@ -46,5 +46,4 @@ module Traffic_Light ( 	output reg [5:0] lightseq,	//the 6-bit light sequence
 
 
 endmodule
-
-`default_nettype wire
+ 

@@ -1,58 +1,53 @@
-// COMP12111 Exercise 2 - Sequential Design
+// COMP12111 Exercise 1 - Combinatorial Design
 //
 // Version 2024. P W Nutter
 //
-// This is the Verilog module used for connecting the traffic light to the Lab board
-//
-// TODO
-// Delacre internal buses and wires
-// Add traffic light instance
-// Connect traffic light to BoardI1
+// To do:
+// - Declare internal buses and logics
+// - Add display decoder instance
+// - Connect display decoder to BoardV3
 //
 // Make sure you document your code and marks may be awarded/lost for the 
-// quality of the comments given.
+// quality of the comments given. Please document in the header the changes 
+// made, when and by whom.
 //
-// Add your comments:
-//
-//
+// Comments:
 //
 
-`timescale  1ns / 100ps
-`default_nettype none
 
-module Traffic_Light_Board (
+`timescale  1ns / 100ps 
+
+module Display_Decoder_Board ( 
 // FPGA external connections - do not edit
-output wire         Buzzer_pin,
-output wire         dac_cs_pin,
-output wire         dac_load_pin,
-output wire         dac_pd_pin,
-output wire         dac_we_pin,
-output wire [10:0]  Traffic_lights_pin,
-output wire [14:0]  Segments_pin,
-output wire [5:0]   Columns_pin,
-output wire [3:0]   keyrow_pin,
-output wire [11:0]  dac_data_pin,
-output wire [1:0]   S7_leds_pin,
-inout wire  [3:0]   ftdi,
-input wire          Clk,
-input wire          Reset,
-input wire  [3:0]   Simple_buttons_pin,
-input wire  [5:0]   keycol_pin
+output logic        Buzzer_pin,
+output logic         dac_cs_pin,
+output logic         dac_load_pin,
+output logic         dac_pd_pin,
+output logic         dac_we_pin,
+output logic [10:0]  Traffic_lights_pin,
+output logic [14:0]  Segments_pin,
+output logic [5:0]   Columns_pin,
+output logic [3:0]   keyrow_pin,
+output logic [11:0]  dac_data_pin,
+output logic [1:0]   S7_leds_pin,
+inout  logic [3:0]   ftdi,
+input  logic         Clk,
+input  logic         Reset,
+input  logic [3:0]   Simple_buttons_pin,
+input  logic [5:0]   keycol_pin
  );
 
 
-// Declare any internal buses and wires here (connections)
+// Declare your buses and logics here (connections)
 
 
 
-// Instantiatiate Trafic_Light here
 
+// Add instanace(s) here
 
-
-// Make connections to the components on BoardV3 in the instantiation below.
 
 BoardV3 BoardI1 ( // Board user pins
-             // outputs - can be left unconnected
+         // outputs - can be left unconnected
              .Clk_100MHz(),
              .Clk_25MHz(), 
 	         .Clk_1kHz(),
@@ -74,10 +69,10 @@ BoardV3 BoardI1 ( // Board user pins
 	         .dac_data(12'b0000_0000_0000),
 	     
 	     // DO NOT EDIT BELOW THIS LINE
-             // Ackie - used for MU0
+         // Ackie - used for MU0
 	     // Ackie outputs
              .bp_mem_write_en(),
-	         .bp_mem_data_write(),
+    	     .bp_mem_data_write(),
 	         .breakpoint_adr(),
 	         .mem_addr(),
 	         .mem_dout(),
@@ -112,9 +107,6 @@ BoardV3 BoardI1 ( // Board user pins
 	         .Segments_pin(Segments_pin),
              .Columns_pin(Columns_pin)
 );
-	     
-	      
 
 endmodule
-
-`default_nettype wire
+ 

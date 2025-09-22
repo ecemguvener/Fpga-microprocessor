@@ -11,20 +11,19 @@
 //
 
 // Do not touch the following lines as they required for simulation 
-`timescale 1ns/100ps 
-`default_nettype none
+`timescale 1ns/100ps  
 
 module MU0_Testbench();
 
 // Define any internal connections
 
-reg Clk;
-reg Reset;
-wire [15:0] Din;
-wire Wr;
-wire [11:0] Address;
-wire [15:0] Dout;
-wire Halted;
+logic Clk;
+logic Reset;
+logic [15:0] Din;
+logic Wr;
+logic [11:0] Address;
+logic [15:0] Dout;
+logic Halted;
 
 
 
@@ -84,5 +83,4 @@ end
  
 
 endmodule 
-
-`default_nettype wire
+ 

@@ -8,29 +8,27 @@
 
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
-
-// for simulation purposes, do not delete
-`default_nettype none
+ 
 
 // module definition
 
 module MU0_Control(
-                   input  wire         Clk,      // System clock
-                   input  wire         Reset,    // System reset
-                   input  wire  [3:0]  F,        // Bits [15:12] of the IR
-                   input  wire         N,        // Negative flag
-                   input  wire         Z,        // Zero flag
-                   output wire          fetch,    // Used for debug
-                   output wire          PC_En,    // Update PC
-                   output wire          IR_En,    // Update IR
-                   output wire          Acc_En,   // Update Acc
-                   output wire          X_sel,    // Data Out mux(X port on ALU) 0 for Acc, 1 for PC
-                   output wire          Y_sel,    // mux, Y port on ALU, 0 for Data In, 1 for Instr 
-                   output wire          Addr_sel, // mux, 0 for PC, 1 for IR
-                   output wire   [1:0]  M,        // ALU op, 0) Y, 1) X+Y, 2) X+1, 3) X-Y
-                   output wire          Rd,       // Memory read
-                   output wire          Wr,       // Memory write
-                   output wire          Halted);  // MU0 stopped
+                   input  logic         Clk,      // System clock
+                   input  logic         Reset,    // System reset
+                   input  logic  [3:0]  F,        // Bits [15:12] of the IR
+                   input  logic         N,        // Negative flag
+                   input  logic         Z,        // Zero flag
+                   output logic          fetch,    // Used for debug
+                   output logic          PC_En,    // Update PC
+                   output logic          IR_En,    // Update IR
+                   output logic          Acc_En,   // Update Acc
+                   output logic          X_sel,    // Data Out mux(X port on ALU) 0 for Acc, 1 for PC
+                   output logic          Y_sel,    // mux, Y port on ALU, 0 for Data In, 1 for Instr 
+                   output logic          Addr_sel, // mux, 0 for PC, 1 for IR
+                   output logic   [1:0]  M,        // ALU op, 0) Y, 1) X+Y, 2) X+1, 3) X-Y
+                   output logic          Rd,       // Memory read
+                   output logic          Wr,       // Memory write
+                   output logic          Halted);  // MU0 stopped
 
 wire net103, net110, net120, net123, net126;
 wire lda, sta, add, sub, jmp, jge, jne, stp; 
@@ -66,7 +64,5 @@ OR2  I13 ( .I0(sub), .I1(add), .O(net120));
 OR3  I7 ( .I0(add), .I1(sub), .I2(lda), .O(net103));
 
 
-endmodule 
-// for simulation purposes, do not delete
-`default_nettype wire
+endmodule  
 

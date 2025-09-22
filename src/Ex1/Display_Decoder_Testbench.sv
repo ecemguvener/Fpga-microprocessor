@@ -15,8 +15,7 @@
 //
 
 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
 
 module Display_Decoder_Testbench;
 
@@ -56,5 +55,4 @@ end
 
 
 endmodule
-
-`default_nettype wire
+ 

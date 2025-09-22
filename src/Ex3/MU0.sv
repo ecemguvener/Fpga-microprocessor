@@ -8,8 +8,7 @@
 //
 
 // Do not touch the following line it is required for simulation 
-`timescale 1ns/100ps
-`default_nettype none
+`timescale 1ns/100ps 
 
 module MU0 (
            input  wire         Clk,
@@ -20,11 +19,11 @@ module MU0 (
            output wire [11:0]  Addr,
            output wire [15:0]  Dout,
            output wire         Halted,
-	       input wire   [1:0]   srcC,
-	       output wire         fetch,
-	       output wire [1:0]   cc,
-	       output wire [15:0]  regC
-	       );
+	   input wire   [1:0]   srcC,
+	   output wire         fetch,
+	   output wire [1:0]   cc,
+	   output wire [15:0]  regC
+	   );
 
 // Internal flags
 wire N;
@@ -74,6 +73,4 @@ BUF     I6 (.O(cc[0]), .I(Z));
 BUF     I7 (.O(cc[1]), .I(N));
 
 endmodule 
-
-// for simulation purposes, do not delete
-`default_nettype wire
+ 

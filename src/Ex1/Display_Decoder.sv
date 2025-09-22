@@ -14,22 +14,18 @@
 // Comments:
 //
 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
 
-module Display_Decoder (input wire  [3:0]  input_code,       // bcd input
-			            output reg 	[14:0] segment_pattern); // segment code output
+module Display_Decoder (input logic     [3:0]  input_code,       // bcd input
+			            output logic    [14:0] segment_pattern); // segment code output
 
 // provide Verilog that described the required behaviour of the
 // combinatorial design
 // -----------------------------------------------------------------
 
-
-
-
+ 
 
 
 
 endmodule  // end of module Display_Decoder
-
-`default_nettype wire
+ 

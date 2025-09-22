@@ -9,16 +9,15 @@
 //
 
 // Do not touch the following line it is required for simulation 
-`timescale 1ns/100ps
-`default_nettype none
+`timescale 1ns/100ps 
 
 // module header
 
 module MU0_Alu (
-               input  wire [15:0]  X, 
-               input  wire [15:0]  Y, 
-               input  wire [1:0]   M, 
-               output reg  [15:0]  Q
+               input  logic  [15:0]  X, 
+               input  logic  [15:0]  Y, 
+               input  logic  [1:0]   M, 
+               output logic  [15:0]  Q
 	       );
 
 // behavioural description for the ALU
@@ -30,6 +29,4 @@ module MU0_Alu (
 
 
 endmodule 
-
-// for simulation purposes, do not delete
-`default_nettype wire
+ 

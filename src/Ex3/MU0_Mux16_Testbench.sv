@@ -1,7 +1,7 @@
-// COMP12111 Exercise 3 - MU0_Mux12 Testbench
+// COMP12111 Exercise 3 - MU0_Mux16 Testbench
 // Version 2024. P W Nutter
 //
-// Testbench for the 2-to-1 12-bit MUX
+// Testbench for the 2-to-1 16-bit MUX
 // DUT is instantiated for you.
 // Need to complete the test stimulus.
 //
@@ -11,23 +11,22 @@
 //
 
 // Do not touch the following lines as they required for simulation 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
 
-module MU0_Mux12_Testbench();
+module MU0_Mux16_Testbench();
 
 //  Internal signals have been defined for you
 //  and must be used for this excercise 
 //  DO NOT alter the names of these signals 
 
-reg   [11:0] A, B;
-reg          S; 
-wire  [11:0] Q; 
+logic   [15:0] A, B;
+logic          S; 
+logic   [15:0] Q;
 
 
 // The design has been instantiated for you below:
 
-MU0_Mux12 top(.A(A), .B(B), .S(S), .Q(Q) );
+MU0_Mux16 top(.A(A), .B(B), .S(S), .Q(Q) );
 
 
 /* Comment block
@@ -55,5 +54,4 @@ end
 
 
 endmodule
-
-`default_nettype wire
+ 

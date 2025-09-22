@@ -9,9 +9,7 @@
 
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
-
-// for simulation purposes, do not delete
-`default_nettype none
+ 
 
   `define MEM_SIZE   12'hEFF // Size of RAM
   `define IO_SIZE    8'hFF    // Size of IO

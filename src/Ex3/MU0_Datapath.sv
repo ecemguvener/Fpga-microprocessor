@@ -13,33 +13,31 @@
 
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
-
-// for simulation purposes, do not delete
-`default_nettype none
+ 
 
 module MU0_Datapath(
-input  wire        Clk,
-input  wire        Reset,
-input  wire [15:0] Din,
-input  wire        X_sel,
-input  wire        Y_sel,
-input  wire        Addr_sel,
-input  wire        PC_En,
-input  wire        IR_En,
-input  wire        Acc_En,
-input  wire [1:0]  M,
-output wire [3:0]  F,			// top 4 bits of the instruction
-output wire [11:0] Address,
-output wire [15:0] Dout,
-output wire        N,
-output wire        Z,
-output wire [11:0] PC,
-output wire [15:0] Acc);
+input  logic        Clk,
+input  logic        Reset,
+input  logic [15:0] Din,
+input  logic        X_sel,
+input  logic        Y_sel,
+input  logic        Addr_sel,
+input  logic        PC_En,
+input  logic        IR_En,
+input  logic        Acc_En,
+input  logic [1:0]  M,
+output logic [3:0]  F,			// top 4 bits of the instruction
+output logic [11:0] Address,
+output logic [15:0] Dout,
+output logic        N,
+output logic        Z,
+output logic [11:0] PC,
+output logic [15:0] Acc);
 
 
 // Define internal signals using names from the datapath schematic
-wire [15:0] X;
-wire [15:0] IR;
+logic [15:0] X;
+logic [15:0] IR;
 
 
 // Instantiate Datapath components
@@ -71,6 +69,4 @@ assign Dout = X;
 assign F = IR[15:12];
 
 endmodule 
-
-// for simulation purposes, do not delete
-`default_nettype wire
+ 

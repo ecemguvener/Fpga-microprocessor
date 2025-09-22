@@ -13,16 +13,15 @@
   
 
 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
 
 module MU0_Alu_Testbench();
 
 //internal signals
-reg     [15:0]  X;
-reg     [15:0]  Y;
-reg     [1:0]   M; 
-wire    [15:0]  Q; 
+logic     [15:0]  X;
+logic     [15:0]  Y;
+logic     [1:0]   M; 
+logic     [15:0]  Q; 
 
 // Instantiating ALU as top module
 MU0_Alu top(.X(X), .Y(Y), .M(M), .Q(Q));
@@ -204,5 +203,4 @@ end
 
 
 endmodule
-
-`default_nettype wire
+ 

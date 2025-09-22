@@ -12,17 +12,15 @@
 
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
-
-// for simulation purposes, do not delete
-`default_nettype none
+ 
 
 // module definition
 
 module MU0_Mux16 (
-input  wire  [15:0] A, 
-input  wire  [15:0] B, 
-input  wire         S, 
-output reg  [15:0]  Q
+input  logic  [15:0] A, 
+input  logic  [15:0] B, 
+input  logic         S, 
+output logic  [15:0]  Q
 );
 
 
@@ -37,6 +35,4 @@ output reg  [15:0]  Q
 
 
 endmodule 
-
-// for simulation purposes, do not delete
-`default_nettype wire
+ 

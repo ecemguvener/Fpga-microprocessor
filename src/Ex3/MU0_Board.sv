@@ -5,72 +5,71 @@
 // to the peripherals on the 1st year experimental board
 //
 
-`timescale 1ns / 100ps
-`default_nettype none
+`timescale 1ns / 100ps 
  
 
 module MU0_Board (
 // FPGA external connections - do not edit
-output wire  Buzzer_pin,
-output wire  dac_cs_pin,
-output wire  dac_load_pin,
-output wire  dac_pd_pin,
-output wire  dac_we_pin,
-output wire [10:0]  Traffic_lights_pin,
-output wire [14:0]  Segments_pin,
-output wire [5:0]   Columns_pin,
-output wire [3:0]   keyrow_pin,
-output wire [11:0]  dac_data_pin,
-output wire [1:0]   S7_leds_pin,
-inout wire [3:0]  ftdi,
-input wire Clk,
-input wire Reset,
-input wire [3:0]  Simple_buttons_pin,
-input wire [5:0]  keycol_pin
+output logic  Buzzer_pin,
+output logic  dac_cs_pin,
+output logic  dac_load_pin,
+output logic  dac_pd_pin,
+output logic  dac_we_pin,
+output logic [10:0]  Traffic_lights_pin,
+output logic [14:0]  Segments_pin,
+output logic [5:0]   Columns_pin,
+output logic [3:0]   keyrow_pin,
+output logic [11:0]  dac_data_pin,
+output logic [1:0]   S7_leds_pin,
+inout logic [3:0]  ftdi,
+input logic Clk,
+input logic Reset,
+input logic [3:0]  Simple_buttons_pin,
+input logic [5:0]  keycol_pin
  );
 
 
 // Buses in the design
-wire  [3:0]  digit5;
-wire  [15:0]  breakpoint_adr;
-wire  [15:0]  mem_din;
-wire  [14:0]  Display_Digit1;
-wire  [14:0]  Display_Digit0;
-wire  [11:0]  dac_data;
-wire  [15:0]  mem_dout;
-wire  [3:0]  digit1;
-wire  [23:0]  buttons;
-wire  [15:0]  proc_din;
-wire  [14:0]  Display_Digit2;
-wire  [15:0]  mu0_dout;
-wire  [3:0]  digit3;
-wire  [10:0]  traffic_lights;
-wire  [11:0]  mem_addr;
-wire  [3:0]  digit2;
-wire  [3:0]  digit0;
-wire  [3:0]  Simple_buttons;
-wire  [14:0]  Display_Digit3;
-wire  [14:0]  Display_Digit5;
-wire  [1:0]  s7_leds;
-wire  [3:0]  digit4;
-wire  [15:0]  mu0_din;
-wire  [14:0]  Display_Digit4;
-wire  [3:0]  proc_cc;
-wire  [11:0]  proc_addr;
-wire NC1;
-wire Clk_1Hz, Clk_1kHz, Clk_25MHz, Clk_100MHz;
-wire dac_we;
-wire bp_mem_write_en;
-wire bp_mem_data_write;
-wire bp_detected;
-wire bp_mem_data_read;
-wire mem_wen;
-wire proc_clk;
-wire proc_reset;
-wire proc_fetch;
-wire proc_halted;
-wire buzzer_pulses;
-wire writeEn0;
+logic  [3:0]  digit5;
+logic  [15:0]  breakpoint_adr;
+logic  [15:0]  mem_din;
+logic  [14:0]  Display_Digit1;
+logic  [14:0]  Display_Digit0;
+logic  [11:0]  dac_data;
+logic  [15:0]  mem_dout;
+logic  [3:0]  digit1;
+logic  [23:0]  buttons;
+logic  [15:0]  proc_din;
+logic  [14:0]  Display_Digit2;
+logic  [15:0]  mu0_dout;
+logic  [3:0]  digit3;
+logic  [10:0]  traffic_lights;
+logic  [11:0]  mem_addr;
+logic  [3:0]  digit2;
+logic  [3:0]  digit0;
+logic  [3:0]  Simple_buttons;
+logic  [14:0]  Display_Digit3;
+logic  [14:0]  Display_Digit5;
+logic  [1:0]  s7_leds;
+logic  [3:0]  digit4;
+logic  [15:0]  mu0_din;
+logic  [14:0]  Display_Digit4;
+logic  [3:0]  proc_cc;
+logic  [11:0]  proc_addr;
+logic NC1;
+logic Clk_1Hz, Clk_1kHz, Clk_25MHz, Clk_100MHz;
+logic dac_we;
+logic bp_mem_write_en;
+logic bp_mem_data_write;
+logic bp_detected;
+logic bp_mem_data_read;
+logic mem_wen;
+logic proc_clk;
+logic proc_reset;
+logic proc_fetch;
+logic proc_halted;
+logic buzzer_pulses;
+logic writeEn0;
 
 BoardV3 Board1 ( .Crossing_B(traffic_lights[10:5]),
      .Crossing_A(traffic_lights[4:0]), .Clk_1Hz(Clk_1Hz),
@@ -134,5 +133,4 @@ assign dac_data = 12'b0000_0000_0000;
 assign dac_we = 1'b1; // Disable D2A
 
 endmodule
-
-`default_nettype wire
+ 

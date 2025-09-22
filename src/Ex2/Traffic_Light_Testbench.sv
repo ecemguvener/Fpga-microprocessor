@@ -13,8 +13,7 @@
 //
 //
 
-`timescale  1ns / 100ps
-`default_nettype none
+`timescale  1ns / 100ps 
 
 
 module Traffic_Light_Testbench;
@@ -22,17 +21,16 @@ module Traffic_Light_Testbench;
 //  Internal signals have been defined for you
 //  and must be used for this excercise 
 //  DO NOT alter names, and ensure that your signals
-//  are wired up correctly to your design under test 
+//  are logicd up correctly to your design under test 
 
-wire [5:0]  lightseq; 
-reg   clock;
-reg   reset;
-reg   D1;
-reg   D2;
+logic [4:0]  lightseq; 
+logic        clock;
+logic        reset;
+logic        start;
 
 // The design has been instantiated for you below:
 
-Traffic_Light top(.clock(clock), .reset(reset), .D1(D1), .D2(D2), .lightseq(lightseq));
+Traffic_Light top(.clock(clock), .reset(reset), .start(start), .lightseq(lightseq));
 
 
 //
@@ -71,5 +69,4 @@ begin
 end
 
 endmodule
-
-`default_nettype wire
+ 
