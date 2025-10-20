@@ -40,11 +40,13 @@ input  logic [5:0]   keycol_pin
 
 // Declare your buses and logics here (connections)
 
-
+logic [23:0] button;
+logic [14:0] digit0;
 
 
 // Add instanace(s) here
 
+Display_Decoder Decoder1(.input_code(button[23:20]), .segment_pattern(digit0));
 
 BoardV3 BoardI1 ( // Board user pins
          // outputs - can be left unconnected
@@ -53,13 +55,13 @@ BoardV3 BoardI1 ( // Board user pins
 	         .Clk_1kHz(),
 	         .Clk_1Hz(),
              .Simple_buttons(),	     
-             .button(),
+             .button(button),
 	     // inputs - must be connected	     	     
 	         .Crossing_B(6'b00_0000),
              .Crossing_A(5'b0_0000), 
 	         .Buzzer(1'b0),
 	         .S7_leds(2'b00),
-	         .Digit0(15'b000_0000_0000_0000), 
+	         .Digit0(digit0), 
 	         .Digit1(15'b000_0000_0000_0000),
 	         .Digit2(15'b000_0000_0000_0000), 
 	         .Digit3(15'b000_0000_0000_0000),
