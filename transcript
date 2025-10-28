@@ -18,34 +18,5 @@
 # /home/q11304eg/Questa/COMP12111
 # .main_pane
 # fpgaLoad
-# after#577
+# after#268
 # Info: Startup continues, no compilation required.
-# vsim -voptargs="+acc" Ex1.Display_Decoder_Board GLIB.glbl -L BoardLib 
-# Start time: 12:15:49 on Oct 20,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
-# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.Display_Decoder_Board(fast)
-# Loading work.Display_Decoder(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading GLIB.glbl(fast)
-quit
-# End time: 12:17:02 on Oct 20,2025, Elapsed time: 0:01:13
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
