@@ -31,25 +31,33 @@ module Traffic_Light ( 	output logic [4:0] lightseq,    // the 5-bit light seque
 // declare internal variables here
 // Uses 11 states so need 4 bits to represent this design. 
 // Local params are constant values that do not change during the simulation thats why we use non blocking assignmnets.  
-
+//conditions:
 logic [3:0] current_state, next_state;
 
-localparam G_R = 5'b01001 // State 0
-localparam G_R = 5'b01001 // State 6
-localparam G_R = 5'b01001 // State 7
-localparam G_R = 5'b01001 // State 8
-localparam G_R = 5'b01001 // State 9 
-localparam G_R = 5'b01001 // State 10 
-localparam A_R = 5'b01010 // State 1
-localparam R_G = 5'b10100 // State 2
-localparam R_G = 5'b10100 // State 3
-localparam R_G = 5'b10100 // State 4
-localparam RA_R = 5'b01110 // State 5
+localparam G_R = 5'b01001 
+localparam A_R = 5'b01010 
+localparam R_G = 5'b10100
+localparam RA_R = 5'b01110 
 
+//States:
+//Do i need to do this too logic [3:0] current_state, next_state;
+
+localparam s0 = 4'd0 //State 0 
+localparam s1 = 4'd1 //State 1 	
+localparam s2 = 4'd2 //State 2 
+localparam s0 = 4'd3 //State 3 
+localparam s0 = 4'd4 //State 4 
+localparam s0 = 4'd5 //State 5 
+localparam s0 = 4'd6 //State 6 
+localparam s0 = 4'd7 //State 7 
+localparam s0 = 4'd8 //State 8 
+localparam s0 = 4'd9 //State 9
+localparam s0 = 4'd10 //State 10 
 
 
 
 // implement your next state combinatorial logic block here
+//This combinatorial caculates the next state by using the current state
 always_comb 
 	case(//I NEED TO LINK IT TO CURRENT STATE AFTER REGISTERS AS IT FEEDBACKS)
 		if 
@@ -59,6 +67,7 @@ always_comb
 always_ff @ (posedge clock)
 
 // Need to use asynchroise to have a reset 
+
 //This is a draft:
 always_ff @ (posedge clock, posedge control)
 if(control == 1)
