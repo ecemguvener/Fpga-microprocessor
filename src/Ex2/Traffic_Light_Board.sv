@@ -54,16 +54,16 @@ BoardV3 BoardI1 ( // Board user pins
              // outputs - can be left unconnected
              .Clk_100MHz(),
              .Clk_25MHz(), 
-	         .Clk_1kHz(),
+	         .Clk_1kHz(), //replace with clock 
 	         .Clk_1Hz(),
-             .Simple_buttons(),	     
+             .Simple_buttons(),	// put the buttons     
              .button(),
 	     // inputs - must be connected	     	     
 	         .Crossing_B(6'b00_0000),
-             .Crossing_A(5'b0_0000), 
+             .Crossing_A(5'b0_0000), //Delete the argument and then put lightseq 
 	         .Buzzer(1'b0),
 	         .S7_leds(2'b00),
-	         .Digit0(15'b000_0000_0000_0000), 
+s	         .Digit0(15'b000_0000_0000_0000), 
 	         .Digit1(15'b000_0000_0000_0000),
 	         .Digit2(15'b000_0000_0000_0000), 
 	         .Digit3(15'b000_0000_0000_0000),
