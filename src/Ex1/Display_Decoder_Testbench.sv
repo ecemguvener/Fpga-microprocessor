@@ -45,7 +45,7 @@ $stop;      tells the simulator to stop
 
 initial
 begin
-#100 input_code = 4'h0;  
+#100 input_value = 4'h0;  //I MADE A MISTAKE HERE BY NAMING. IT SHOULD HAVE BEEN input_value and not input_code
 
 
 // Enter you stimulus below this line

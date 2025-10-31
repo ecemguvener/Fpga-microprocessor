@@ -31,60 +31,97 @@ module Traffic_Light ( 	output logic [4:0] lightseq,    // the 5-bit light seque
 // declare internal variables here
 // Uses 11 states so need 4 bits to represent this design. 
 // Local params are constant values that do not change during the simulation thats why we use non blocking assignmnets.  
-//conditions:
-logic [3:0] current_state, next_state;
+logic [3:0] current_state, next_state; //Storing to see the current state of it. 
 
-localparam G_R = 5'b01001 
-localparam A_R = 5'b01010 
-localparam R_G = 5'b10100
-localparam RA_R = 5'b01110 
+//Conditions:
+
+
+localparam G_R = 5'b01001; 
+localparam A_R = 5'b01010; 
+localparam R_G = 5'b10100;
+localparam RA_R = 5'b01110; 
 
 //States:
+
 //Do i need to do this too logic [3:0] current_state, next_state;
 
-localparam s0 = 4'd0 //State 0 
-localparam s1 = 4'd1 //State 1 	
-localparam s2 = 4'd2 //State 2 
-localparam s0 = 4'd3 //State 3 
-localparam s0 = 4'd4 //State 4 
-localparam s0 = 4'd5 //State 5 
-localparam s0 = 4'd6 //State 6 
-localparam s0 = 4'd7 //State 7 
-localparam s0 = 4'd8 //State 8 
-localparam s0 = 4'd9 //State 9
-localparam s0 = 4'd10 //State 10 
+localparam s0 = 4'd0; //State 0 
+localparam s1 = 4'd1; //State 1 	
+localparam s2 = 4'd2; //State 2 
+localparam s3 = 4'd3; //State 3 
+localparam s4 = 4'd4; //State 4 
+localparam s5 = 4'd5; //State 5 
+localparam s6 = 4'd6; //State 6 
+localparam s7 = 4'd7; //State 7 
+localparam s8 = 4'd8; //State 8 
+localparam s9 = 4'd9; //State 9
+localparam s10 = 4'd10; //State 10 
 
 
 
 // implement your next state combinatorial logic block here
-//This combinatorial caculates the next state by using the current state
+// This combinatorial caculates the next state by using the current state
 always_comb 
-	case(//I NEED TO LINK IT TO CURRENT STATE AFTER REGISTERS AS IT FEEDBACKS)
-		if 
+begin
+case(current_state) //I NEED TO LINK IT TO CURRENT STATE AFTER REGISTERS AS IT FEEDBACKS)
 
+s0: 
+	if (start == 1)
+		next_state = s1;
+	else 
+		next_state = s0;
+s1:
+		next_state = s2;
+s2:
+		next_state = s3;
+s3:
+		next_state = s4;
+s4:
+		next_state = s5;
+s5:
+	if (start == 1)
+		next_state = s8;
+	else 
+		next_state = s6;
+s6:
+		next_state = s7;
+s7:
+	if (start == 1)
+		next_state = s10;
+	else 
+		next_state = 0;
+s8:
+		next_state = s9;
+s9:
+		next_state = s10;
+s10:
+		next_state = s1;
+endcase		
+end
 // implement your current state assignment, register, here
 // This block updates the current state with next state
-always_ff @ (posedge clock)
+// Need to use asynchroise to have a reset which allows to change the next_state and current_state whn we would like to reset the design. 
 
-// Need to use asynchroise to have a reset 
 
-//This is a draft:
-always_ff @ (posedge clock, posedge control)
-if(control == 1)
-someoutput <= 1;
+always_ff @ (posedge clock, posedge reset)
+begin
+if(reset == 1) //If reset is pressed, do following 
+current_state <= s0; //Current
 else
-someoutput <= 0;
-	
+current_state <= next_state;
+end	
 
 
 // implement your output logic here
 always_comb
+begin
 	case(current_state)
-		0, 6, 7, 8, 9, 10:
-		1:
-		2, 3, 4:
-		5:
-
+		0, 6, 7, 8, 9, 10: lightseq = G_R;
+		1: lightseq = A_R;
+		2, 3, 4: lightseq = R_G;
+		5: lightseq = RA_R;
+	endcase
+end
 
 endmodule
  
