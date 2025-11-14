@@ -11,11 +11,11 @@ Z0 !s99 nomlopt
 cModel Technology
 Z1 d/home/q11304eg/Questa/COMP12111
 T_opt
-!s110 1763031125
-VK7fKzn3Of;U02lGoI617h3
+!s110 1763113897
+V0e4T4fZUJI?>?[HQP1dAE1
 04 23 4 work Traffic_Light_Testbench fast 0
 04 4 4 GLIB glbl fast 0
-=1-000ae431a4f1-6915b855-21343-d8e34
+=1-000ae431a4f1-6916fba9-11cf2-2d0e6
 R0
 !s12f OEM100
 !s12b OEM100
@@ -27,7 +27,7 @@ OL;O;2023.4;77
 vTraffic_Light
 2./src/Ex2/Traffic_Light.sv
 Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z3 !s110 1763031122
+Z3 !s110 1763113895
 !i10b 1
 !s100 S0IZNm>B:>X>T>GLOZZ9E1
 IGEGIgz`B3n=?46MX=mNB^0
@@ -43,7 +43,7 @@ Z5 OL;L;2023.4;77
 r1
 !s85 0
 31
-Z6 !s108 1763031122.000000
+Z6 !s108 1763113895.000000
 !s107 ./src/Ex2/Traffic_Light.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light.sv|
 !s101 -O0
@@ -55,23 +55,23 @@ n@traffic_@light
 vTraffic_Light_Board
 2./src/Ex2/Traffic_Light_Board.sv
 R2
-R3
+!s110 1763113894
 !i10b 1
-!s100 C:zS6`NGIHl[z;SNL@QWH3
-IWTlmN;Gj:j2CeIH<Sng?12
+!s100 0KdIO5<Vff>BDW;L98mbd2
+I>8GV27Po<Z65`83PzlMZI0
 S1
 R1
-w1763029549
+w1763113607
 8./src/Ex2/Traffic_Light_Board.sv
 F./src/Ex2/Traffic_Light_Board.sv
 !i122 0
-L0 22 96
+L0 22 98
 R4
 R5
 r1
 !s85 0
 31
-R6
+!s108 1763113894.000000
 !s107 ./src/Ex2/Traffic_Light_Board.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light_Board.sv|
 !s101 -O0
@@ -89,7 +89,7 @@ R3
 IBA@nJd:^S3Ff;4c=Ihm:W3
 S1
 R1
-w1763031063
+w1763032489
 8./src/Ex2/Traffic_Light_Testbench.sv
 F./src/Ex2/Traffic_Light_Testbench.sv
 !i122 1
