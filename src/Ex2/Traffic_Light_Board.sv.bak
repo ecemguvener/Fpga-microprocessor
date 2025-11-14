@@ -41,11 +41,13 @@ input logic  [5:0]   keycol_pin
 
 
 // Declare any internal buses and logics here (connections)
+logic [4:0] lightseq;
+logic clock;
+logic [3:0] Simple_buttons;
 
-
-
-// Instantiatiate Trafic_Light here
-
+assign 
+// Instantiatiate Trafic_Light here , copying a module inside another module and connecting 1 & 0 
+Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(Simple_buttons[2] | Simple_buttons[3]), .start(Simple_buttons[0] | Simple_buttons[1]));
 
 
 // Make connections to the components on BoardV3 in the instantiation below.
@@ -54,16 +56,16 @@ BoardV3 BoardI1 ( // Board user pins
              // outputs - can be left unconnected
              .Clk_100MHz(),
              .Clk_25MHz(), 
-	         .Clk_1kHz(), //replace with clock 
-	         .Clk_1Hz(),
-             .Simple_buttons(),	// put the buttons     
+	         .Clk_1kHz(), 
+	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
+             .Simple_buttons(Simple_buttons),	// put the buttons     
              .button(),
 	     // inputs - must be connected	     	     
 	         .Crossing_B(6'b00_0000),
-             .Crossing_A(5'b0_0000), //Delete the argument and then put lightseq 
+             .Crossing_A(lightseq), //Delete the argument and then put lightseq as implementing it to the board. 
 	         .Buzzer(1'b0),
-	         .S7_leds(2'b00),
-s	         .Digit0(15'b000_0000_0000_0000), 
+	         .S7_leds(lightseq), // Linking the sequence to th eLEDS
+	         .Digit0(15'b000_0000_0000_0000), 
 	         .Digit1(15'b000_0000_0000_0000),
 	         .Digit2(15'b000_0000_0000_0000), 
 	         .Digit3(15'b000_0000_0000_0000),
@@ -107,7 +109,7 @@ s	         .Digit0(15'b000_0000_0000_0000),
              .dac_pd_pin(dac_pd_pin),
              .dac_we_pin(dac_we_pin),
 	         .ftdi(ftdi),
-	         .Traffic_lights_pin(Traffic_lights_pin),
+	         .Traffic_lights_pin(Traffic_lights_pin), //Physically linking to the board 
 	         .Segments_pin(Segments_pin),
              .Columns_pin(Columns_pin)
 );
