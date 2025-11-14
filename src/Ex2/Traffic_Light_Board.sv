@@ -42,7 +42,7 @@ input logic  [5:0]   keycol_pin
 
 // Declare any internal buses and logics here (connections)
 logic [4:0] lightseq;
-logic clock;
+logic clock; //No [] required as binary needs only 1 bit for 2 states. 
 logic [3:0] Simple_buttons;
 
 
@@ -58,13 +58,13 @@ BoardV3 BoardI1 ( // Board user pins
              .Clk_25MHz(), 
 	         .Clk_1kHz(), 
 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-             .Simple_buttons(Simple_buttons),	// put the buttons     
+             .Simple_buttons(Simple_buttons),	// putting the buttons to connect to the board      
              .button(),
 	     // inputs - must be connected	     	     
 	         .Crossing_B(6'b00_0000),
-             .Crossing_A(lightseq), //Delete the argument and then put lightseq as implementing it to the board. 
+             .Crossing_A(lightseq), //The argument is the lightseq as implementing it to the board. 
 	         .Buzzer(1'b0),
-	         .S7_leds(lightseq), // Linking the sequence to th eLEDS
+	         .S7_leds(lightseq), // Linking the sequence to the LEDS
 	         .Digit0(15'b000_0000_0000_0000), 
 	         .Digit1(15'b000_0000_0000_0000),
 	         .Digit2(15'b000_0000_0000_0000), 

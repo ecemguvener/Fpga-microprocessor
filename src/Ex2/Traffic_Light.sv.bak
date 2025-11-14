@@ -116,7 +116,6 @@ end
 always_comb
 begin
 	case(current_state)
-	
 		0, 6, 7, 8, 9, 10: lightseq = G_R;
 		1: lightseq = A_R;
 		2, 3, 4: lightseq = R_G;

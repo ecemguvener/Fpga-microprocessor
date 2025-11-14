@@ -1,110 +1,133 @@
 m255
 K4
 z2
-!s12c _opt
-Z0 !s99 nomlopt
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+!s12c _opt2
+R1
+!s12c _opt1
+R1
+R0
+R1
+R0
+R1
 !s11f vlog 2023.4 2023.10, Oct  9 2023
 !s112 1.1
 !i10d 8192
 !i10e 25
 !i10f 100
 cModel Technology
-Z1 d/home/q11304eg/Questa/COMP12111
+Z2 d/home/q11304eg/Questa/COMP12111
 T_opt
-!s110 1763113897
-V0e4T4fZUJI?>?[HQP1dAE1
+!s110 1763117031
+V[mP;UN]ZZ_AAJB<Qi]cWE0
 04 23 4 work Traffic_Light_Testbench fast 0
-04 4 4 GLIB glbl fast 0
-=1-000ae431a4f1-6916fba9-11cf2-2d0e6
-R0
-!s12f OEM100
-!s12b OEM100
-!s124 OEM100
+Z3 04 4 4 GLIB glbl fast 0
+=1-000ae431a4f1-691707e6-52673-4d12e
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM100
 o-quiet -auto_acc_if_foreign -work Ex2 -gblso libssl.so -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3 +acc
-tCvgOpt 0
+Z7 tCvgOpt 0
 n@_opt
-OL;O;2023.4;77
+Z8 OL;O;2023.4;77
+T_opt2
+!s110 1763115999
+Ve1FJ;Pbhf>C3]IzJB7`k51
+04 19 4 work Traffic_Light_Board fast 0
+R3
+=1-000ae431a4f1-691703df-1db0b-45055
+R1
+R4
+R5
+R6
+o-quiet -auto_acc_if_foreign -work Ex2 -gblso libssl.so -L BoardLib -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3 +acc
+R7
+n@_opt2
+R8
+R2
 vTraffic_Light
 2./src/Ex2/Traffic_Light.sv
-Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z3 !s110 1763113895
+Z9 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z10 !s110 1763116315
 !i10b 1
-!s100 S0IZNm>B:>X>T>GLOZZ9E1
-IGEGIgz`B3n=?46MX=mNB^0
+!s100 lkPZa8ne;]AWbFU;c5e5Z1
+Ih9GYnWQ<Z=0nP`VEKfNC;1
 S1
-R1
-w1761923061
+R2
+w1763115375
 8./src/Ex2/Traffic_Light.sv
 F./src/Ex2/Traffic_Light.sv
 !i122 2
-L0 26 101
-Z4 VDg1SIo80bB@j0V0VzS_@n1
-Z5 OL;L;2023.4;77
+L0 26 100
+Z11 VDg1SIo80bB@j0V0VzS_@n1
+Z12 OL;L;2023.4;77
 r1
 !s85 0
 31
-Z6 !s108 1763113895.000000
+Z13 !s108 1763116315.000000
 !s107 ./src/Ex2/Traffic_Light.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light.sv|
 !s101 -O0
 !i113 0
-Z7 !s102 -cover bcsxf
-Z8 o-O0 -lint -cover bcsxf
-Z9 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
+Z14 !s102 -cover bcsxf
+Z15 o-O0 -lint -cover bcsxf
+Z16 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
 n@traffic_@light
 vTraffic_Light_Board
 2./src/Ex2/Traffic_Light_Board.sv
-R2
-!s110 1763113894
+R9
+R10
 !i10b 1
 !s100 0KdIO5<Vff>BDW;L98mbd2
 I>8GV27Po<Z65`83PzlMZI0
 S1
-R1
-w1763113607
+R2
+w1763115538
 8./src/Ex2/Traffic_Light_Board.sv
 F./src/Ex2/Traffic_Light_Board.sv
 !i122 0
 L0 22 98
-R4
-R5
+R11
+R12
 r1
 !s85 0
 31
-!s108 1763113894.000000
+R13
 !s107 ./src/Ex2/Traffic_Light_Board.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light_Board.sv|
 !s101 -O0
 !i113 0
-R7
-R8
-R9
+R14
+R15
+R16
 n@traffic_@light_@board
 vTraffic_Light_Testbench
 2./src/Ex2/Traffic_Light_Testbench.sv
-R2
-R3
+R9
+R10
 !i10b 1
-!s100 gXIWV?`0BCjoecjbS5lMI0
-IBA@nJd:^S3Ff;4c=Ihm:W3
+!s100 D>hz2Cc2Bb<M2D72oh0>I2
+IQ13^>3_LkUPR;G<B^Wi<P3
 S1
-R1
-w1763032489
+R2
+w1763115465
 8./src/Ex2/Traffic_Light_Testbench.sv
 F./src/Ex2/Traffic_Light_Testbench.sv
 !i122 1
-L0 16 63
-R4
-R5
+L0 16 64
+R11
+R12
 r1
 !s85 0
 31
-R6
+R13
 !s107 ./src/Ex2/Traffic_Light_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
-R8
-R9
+R14
+R15
+R16
 n@traffic_@light_@testbench

@@ -45,7 +45,7 @@ logic [4:0] lightseq;
 logic clock;
 logic [3:0] Simple_buttons;
 
-assign 
+
 // Instantiatiate Trafic_Light here , copying a module inside another module and connecting 1 & 0 
 Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(Simple_buttons[2] | Simple_buttons[3]), .start(Simple_buttons[0] | Simple_buttons[1]));
 

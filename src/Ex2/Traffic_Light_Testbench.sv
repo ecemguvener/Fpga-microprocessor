@@ -36,13 +36,13 @@ Traffic_Light top(.clock(clock), .reset(reset), .start(start), .lightseq(lightse
 //
 
 // Implement your clock here
-//two initial blocks and an always block that run at the same time starting at time zero!!!
+// Two initial blocks and an always block that run at the same time starting at time zero!!!
 // -----------------------------------------------------
-initial clock = 1'b0; //Start clock at 0. Represented in binary because to represent the on and off state, 0 & 1. Initial clock runs once. 
+initial clock = 1'b0; //Start clock at 0, represented in binary because to represent the on and off state, 0 & 1. Initial clock runs once. 
 
 
 // This block creates the clock signal. 
-always //(Clock)Runs forever, waits 50ns then invert the clock 
+always //(Clock) Runs forever. 
 begin
 #50 //This value is for the delay in simulation, it waits 50ns before moving. Period is 50ns x 2 = 100 ns as includes high and low on edge. This how the 
 clock = ~clock; // Inverting the clock for on and off states, 0 & 1 every 50ns. Such as 0ns clk =  0, 50ns clk = 1 which gives 100 full clock period. ~ is a binary not operator. 
@@ -57,8 +57,9 @@ end
 
 initial
 begin
-reset = 1'b1; //Rest set to 0 after 100ns to allow the design to start in a known state
+reset = 1'b1; //Reset set to 0 after 100ns to allow the design to start in a known state
 start = 1'b0;
+
 #100;
 reset = 1'b0;
 

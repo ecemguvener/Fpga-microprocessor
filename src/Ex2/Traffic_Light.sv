@@ -28,7 +28,7 @@ module Traffic_Light ( 	output logic [4:0] lightseq,    // the 5-bit light seque
                         input  logic       reset,       // reset signal 
                         input  logic       start);      // input from button
  
-// declare internal variables here
+// declare internal variables here:
 // Uses 11 states so need 4 bits to represent this design. 
 // Local params are constant values that do not change during the simulation thats why we use non blocking assignmnets.  
 logic [3:0] current_state, next_state; //Storing to see the current state of it. 
@@ -43,7 +43,6 @@ localparam RA_R = 5'b01110;
 
 //States:
 
-//Do i need to do this too logic [3:0] current_state, next_state;
 
 localparam s0 = 4'd0; //State 0 
 localparam s1 = 4'd1; //State 1 	
@@ -60,10 +59,10 @@ localparam s10 = 4'd10; //State 10
 
 
 // implement your next state combinatorial logic block here
-// This combinatorial caculates the next state by using the current state
+// This combinatorial caculates the next state by using the current state:
 always_comb 
 begin
-case(current_state) //I NEED TO LINK IT TO CURRENT STATE AFTER REGISTERS AS IT FEEDBACKS)
+case(current_state) //LINKING IT TO CURRENT STATE AFTER REGISTERS AS IT FEEDBACKS. This logic is the FSM design. 
 
 s0: 
 	if (start == 1)
@@ -99,13 +98,13 @@ s10:
 endcase		
 end
 // implement your current state assignment, register, here
-// This block updates the current state with next state
-// Need to use asynchroise to have a reset which allows to change the next_state and current_state whn we would like to reset the design. 
+// This block updates the current state with next state. 
+// Need to use asynchroise to have a reset which allows to change the next_state and current_state when we would like to reset the design. 
 
 
 always_ff @ (posedge clock, posedge reset)
 begin
-if(reset == 1) //If reset is pressed, do following 
+if(reset == 1) //If reset is pressed, do following:
 current_state <= s0; //Current
 else
 current_state <= next_state;

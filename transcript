@@ -397,3 +397,746 @@ run -all
 #    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
 # Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 75
 # Causality operation skipped due to absence of debug database file
+# Deleting all library units
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:20:44 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:20:44 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:20:44 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:20:44 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:20:44 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:20:45 on Nov 14,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+run -all
+# Deleting all library units
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:41 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:41 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:41 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Break key hit
+# Simulation stop requested.
+# End time: 10:21:50 on Nov 14,2025, Elapsed time: 0:30:14
+# Errors: 0, Warnings: 2, Suppressed Warnings: 1
+# WLF meta update error: 
+# Error while executing: run
+# Usage: run {[<timesteps>[<time_units>]] | -all | -continue | -final | -finish | -init | -next | -over [<n>]} | {-step [<n>] [-current] [-out] [-over [<n>]] [-this "this ==<class_handle>]}
+# Deleting all library units
+# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex2".
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:58 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:21:58 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:58 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:21:59 on Nov 14,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:21:59 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:21:59 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Deleting all library units
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000751da408a00000634".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs000000074b99838200000635".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000751da408d00000632".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000758ec108700000633".
+# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex2".
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:22:02 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:22:02 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:22:02 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+run -all
+# No Design Loaded!
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
+# Start time: 10:22:18 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" in read mode.
+# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" - file open failed.
+# No such file or directory. (errno = ENOENT)
+# ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
+# No such file or directory. (errno = ENOENT)
+# Vopt Compiler exiting
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
+# Error loading design
+# End time: 10:22:20 on Nov 14,2025, Elapsed time: 0:00:02
+# Errors: 2, Warnings: 3
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
+# Start time: 10:22:30 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.Traffic_Light_Testbench(fast)
+# Loading work.Traffic_Light(fast)
+# Loading GLIB.glbl(fast)
+run -all
+# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
+#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
+# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
+run -all
+# Break key hit
+# Break in Module Traffic_Light_Testbench in file ./src/Ex2/Traffic_Light_Testbench.sv
+run -all
+# Deleting all library units
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:24:32 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:24:32 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:24:32 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Break key hit
+# Simulation stop requested.
+# End time: 10:24:44 on Nov 14,2025, Elapsed time: 0:02:14
+# Errors: 0, Warnings: 2, Suppressed Warnings: 1
+# WLF meta update error: 
+# Error while executing: run
+# Usage: run {[<timesteps>[<time_units>]] | -all | -continue | -final | -finish | -init | -next | -over [<n>]} | {-step [<n>] [-current] [-out] [-over [<n>]] [-this "this ==<class_handle>]}
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Board GLIB.glbl -L BoardLib -L Ex1 
+# Start time: 10:24:50 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
+# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.Traffic_Light_Board(fast)
+# Loading work.Traffic_Light(fast)
+# Loading BoardLib.BoardV3(fast)
+# Loading BoardLib.Board_reset(fast)
+# Loading unisims.ICAPE2(fast)
+# Loading unisims.SIM_CONFIGE2(fast)
+# Loading BoardLib.Clocks(fast)
+# Loading BoardLib.Keyboard(fast)
+# Loading BoardLib.Segments_Scan(fast)
+# Loading BoardLib.Uart_S7(fast)
+# Loading BoardLib.AckieV2(fast)
+# Loading GLIB.glbl(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (5) for port 'S7_leds'. The port definition is at: ./src/BoardLib/BoardV3.v(25).
+#    Time: 0 ps  Iteration: 0  Instance: /Traffic_Light_Board/BoardI1 File: ./src/Ex2/Traffic_Light_Board.sv Line: 55
+# End time: 10:24:56 on Nov 14,2025, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 3, Suppressed Warnings: 1
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Board GLIB.glbl -L BoardLib 
+# Start time: 10:26:38 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
+# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.Traffic_Light_Board(fast)
+# Loading work.Traffic_Light(fast)
+# Loading BoardLib.BoardV3(fast)
+# Loading BoardLib.Board_reset(fast)
+# Loading unisims.ICAPE2(fast)
+# Loading unisims.SIM_CONFIGE2(fast)
+# Loading BoardLib.Clocks(fast)
+# Loading BoardLib.Keyboard(fast)
+# Loading BoardLib.Segments_Scan(fast)
+# Loading BoardLib.Uart_S7(fast)
+# Loading BoardLib.AckieV2(fast)
+# Loading GLIB.glbl(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (5) for port 'S7_leds'. The port definition is at: ./src/BoardLib/BoardV3.v(25).
+#    Time: 0 ps  Iteration: 0  Instance: /Traffic_Light_Board/BoardI1 File: ./src/Ex2/Traffic_Light_Board.sv Line: 55
+add wave -position insertpoint  \
+sim:/Traffic_Light_Board/Reset
+add wave -position insertpoint  \
+sim:/Traffic_Light_Board/Simple_buttons
+add wave -position insertpoint  \
+sim:/Traffic_Light_Board/clock
+add wave -position insertpoint  \
+sim:/Traffic_Light_Board/Clk
+# Deleting all library units
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt2".  Locker is q11304eg@e-c11kilf16020.
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:31:55 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
+# -- Compiling module Traffic_Light_Board
+# 
+# Top level modules:
+# 	Traffic_Light_Board
+# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:31:55 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
+# -- Compiling module Traffic_Light_Testbench
+# 
+# Top level modules:
+# 	Traffic_Light_Testbench
+# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 10:31:55 on Nov 14,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
+# -- Compiling module Traffic_Light
+# 
+# Top level modules:
+# 	Traffic_Light
+# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+add wave -position insertpoint  \
+sim:/Traffic_Light_Board/Columns_pin
+# End time: 10:43:50 on Nov 14,2025, Elapsed time: 0:17:12
+# Errors: 0, Warnings: 3, Suppressed Warnings: 1
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
+# Start time: 10:43:50 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.Traffic_Light_Testbench(fast)
+# Loading work.Traffic_Light(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint sim:/Traffic_Light_Testbench/top/*
+run -all
+# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
+#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
+# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Break key hit
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Break key hit
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+# Next activity is in 50 ns.
+run -over
+run -over
+run -over
+quit -sim
+quit -sim
+# End time: 10:47:14 on Nov 14,2025, Elapsed time: 0:03:24
+# Errors: 0, Warnings: 2, Suppressed Warnings: 1
+# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
+# Start time: 10:47:34 on Nov 14,2025
+# Loading libssl.so
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.Traffic_Light_Testbench(fast)
+# Loading work.Traffic_Light(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/Traffic_Light_Testbench/lightseq \
+sim:/Traffic_Light_Testbench/clock \
+sim:/Traffic_Light_Testbench/reset \
+sim:/Traffic_Light_Testbench/start
+run -all
+# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
+#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
+# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
