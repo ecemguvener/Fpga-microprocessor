@@ -16,9 +16,9 @@
 // quality of the comments given.
 //
 // Add your comments:
-//
-//
-//
+// The implementation of the code below is used by the 3 box model which uses combinatorial logic(inputs), sequential logic(reset) and combinatorial logic(output) again. 
+// Ecem Guvener 
+// Last updated on November 
 
 `timescale  1ns / 100ps 
  

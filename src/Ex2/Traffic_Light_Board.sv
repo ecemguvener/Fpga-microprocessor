@@ -13,9 +13,9 @@
 // quality of the comments given.
 //
 // Add your comments:
-//
-//
-//
+// This code below implements the code to the physical board.
+// ECEM GUVENER 
+// LAst updated November 2025
 
 `timescale  1ns / 100ps 
 

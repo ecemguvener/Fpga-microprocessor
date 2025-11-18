@@ -18,1125 +18,724 @@
 # /home/q11304eg/Questa/COMP12111
 # .main_pane
 # fpgaLoad
-# after#753
+# after#271
 # Info: Startup continues, no compilation required.
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:10:15 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(buttons[2]| buttons[3]), .start(buttons[0]|buttons[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:10:15 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:12:35 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(buttons[2]| buttons[3]), .start(buttons[0]|buttons[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:12:36 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:18:57 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(45): logic [1:0] Clk;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(45): (vlib-2388) 'Clk' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(36).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(Clk), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(60): 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(60): (vlib-2623) Undefined variable: clock.
-###### ./src/Ex2/Traffic_Light_Board.sv(61):              .Simple_buttons(buttons),	// put the buttons     
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(61): (vlib-2623) Undefined variable: buttons.
-###### ./src/Ex2/Traffic_Light_Board.sv(62):              .button(buttons[2], buttons[3], buttons[0], buttons[1]),
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(62): near ",": syntax error, unexpected ',', expecting ')'.
-# End time: 09:18:58 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 3, Warnings: 3
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:19:45 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(45): logic [1:0] Clk;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(45): (vlib-2388) 'Clk' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(36).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .Clk(clock), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(60): 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(60): (vlib-2623) Undefined variable: clock.
-###### ./src/Ex2/Traffic_Light_Board.sv(61):              .Simple_buttons(buttons),	// put the buttons     
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(61): (vlib-2623) Undefined variable: buttons.
-###### ./src/Ex2/Traffic_Light_Board.sv(62):              .button(buttons[2], buttons[3], buttons[0], buttons[1]),
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(62): near ",": syntax error, unexpected ',', expecting ')'.
-# End time: 09:19:46 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 3, Warnings: 3
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:20:42 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(45): logic [1:0] Clk;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(45): (vlib-2388) 'Clk' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(36).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .Clk(clock), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(60): 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(60): (vlib-2623) Undefined variable: clock.
-###### ./src/Ex2/Traffic_Light_Board.sv(61):              .Simple_buttons(buttons),	// put the buttons     
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(61): (vlib-2623) Undefined variable: buttons.
-###### ./src/Ex2/Traffic_Light_Board.sv(62):              .button(buttonsSimple_buttons_pin[2], buttonsSimple_buttons_pin[3], buttonsSimple_buttons_pin[0], buttonsSimple_buttons_pin[1]),
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(62): near ",": syntax error, unexpected ',', expecting ')'.
-# End time: 09:20:42 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 3, Warnings: 3
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:22:37 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(45): logic [1:0] Clk;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(45): (vlib-2388) 'Clk' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(36).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .Clk(clock), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(60): 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(60): (vlib-2623) Undefined variable: clock.
-# End time: 09:22:38 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 2, Warnings: 2
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:25:52 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(45): logic [1:0] Clk;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(45): (vlib-2388) 'Clk' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(36).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .Clk(Clk), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(60): 	         .Clk_1Hz(clock), //replace with clock the clock. The clock are diplayed as different frequency to  
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(60): (vlib-2623) Undefined variable: clock.
-# End time: 09:25:52 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 2, Warnings: 2
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:27:01 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:27:02 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:27:39 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(Clk), .reset(buttonsSimple_buttons_pin[2]| buttonsSimple_buttons_pin[3]), .start(buttonsSimple_buttons_pin[0]|buttonsSimple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:27:39 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:35:20 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(Clk), .reset(Simple_buttons_pin[2] | Simple_buttons_pin[3]), .start(Simple_buttons_pin[0] | Simple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:35:20 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:43:19 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(46): logic [3:0] Simple_buttons_pin;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(46): (vlib-2388) 'Simple_buttons_pin' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(38).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top1(.lightseq(lightseq), .clock(clock), .reset(Simple_buttons_pin[2] | Simple_buttons_pin[3]), .start(Simple_buttons_pin[0] | Simple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top1": syntax error, unexpected IDENTIFIER.
-###### ./src/Ex2/Traffic_Light_Board.sv(61):              .Simple_buttons(buttonsSimple_buttons_pin),	// put the buttons     
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(61): (vlib-2623) Undefined variable: buttonsSimple_buttons_pin.
-# End time: 09:43:20 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 2, Warnings: 2
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:43:41 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(46): logic [3:0] Simple_buttons_pin;
-# ** Error (suppressible): ./src/Ex2/Traffic_Light_Board.sv(46): (vlib-2388) 'Simple_buttons_pin' already declared in this scope (Traffic_Light_Board) at ./src/Ex2/Traffic_Light_Board.sv(38).
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top1(.lightseq(lightseq), .clock(clock), .reset(Simple_buttons_pin[2] | Simple_buttons_pin[3]), .start(Simple_buttons_pin[0] | Simple_buttons_pin[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top1": syntax error, unexpected IDENTIFIER.
-# End time: 09:43:41 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 2, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:46:30 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-###### ./src/Ex2/Traffic_Light_Board.sv(50): Traffic_Light top(.lightseq(lightseq), .clock(clock), .reset(Simple_buttons[2] | Simple_buttons[3]), .start(Simple_buttons[0] | Simple_buttons[1]));
-# ** Warning: ./src/Ex2/Traffic_Light_Board.sv(50): (vlib-2623) Undefined variable: Traffic_Light.
-# ** Error: (vlib-13069) ./src/Ex2/Traffic_Light_Board.sv(50): near "top": syntax error, unexpected IDENTIFIER.
-# End time: 09:46:30 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:46:52 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 09:46:52 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:46:52 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 09:46:53 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:46:53 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 09:46:53 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:47:14 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 09:47:14 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:47:14 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 09:47:14 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:47:14 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 09:47:14 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 09:50:05 on Nov 14,2025
+vsim Ex3.MU0_Testbench
+# vsim Ex3.MU0_Testbench 
+# Start time: 12:49:58 on Nov 18,2025
 # Loading libssl.so
 # ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.Traffic_Light_Testbench(fast)
-# Loading work.Traffic_Light(fast)
-# Loading GLIB.glbl(fast)
-add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/lightseq
-add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/clock
-add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/reset
-add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/start
-run -all
-# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(75)
-#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
-# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 75
-quit -sim
-# End time: 09:51:06 on Nov 14,2025, Elapsed time: 0:01:01
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# Deleting all library units
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex2".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:14 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 09:51:15 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:15 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 09:51:15 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:15 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 09:51:15 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 09:51:23 on Nov 14,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" in read mode.
-# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" - file open failed.
-# No such file or directory. (errno = ENOENT)
-# ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
-# No such file or directory. (errno = ENOENT)
-# Vopt Compiler exiting
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
+# ** Error (suppressible): /cadtools5/Xilinx_Vivado_2019.2/Vivado/2019.2/ids_lite/ISE/verilog/src/unisims/FDC.v(38): (vopt-7063) Failed to find 'glbl' in hierarchical name 'glbl.GSR'.
+#         Region: MU0_Testbench.MU01.Control.I0
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
 # Error loading design
-# End time: 09:51:25 on Nov 14,2025, Elapsed time: 0:00:02
-# Errors: 2, Warnings: 3
-# Deleting all library units
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:34 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 09:51:34 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:35 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 09:51:35 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:51:35 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 09:51:35 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 09:51:36 on Nov 14,2025
+# End time: 12:49:59 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 13:45:15 on Nov 18,2025
 # Loading libssl.so
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
 # Loading sv_std.std
-# Loading work.Traffic_Light_Testbench(fast)
-# Loading work.Traffic_Light(fast)
+# Loading work.MU0_Alu_Testbench(fast)
+# Loading work.MU0_Alu(fast)
 # Loading GLIB.glbl(fast)
 add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/lightseq
+sim:/MU0_Alu_Testbench/X
 add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/clock
+sim:/MU0_Alu_Testbench/Y
 add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/reset
+sim:/MU0_Alu_Testbench/M
 add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/start
-run -all
-# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(75)
-#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
-# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 75
+sim:/MU0_Alu_Testbench/Q
 # Causality operation skipped due to absence of debug database file
-# Deleting all library units
-# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:20:44 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:20:44 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:20:44 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:20:44 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:20:44 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 10:20:45 on Nov 14,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
 run -all
+# ** Note: $stop    : ./src/Ex3/MU0_Alu_Testbench.sv(199)
+#    Time: 3100 ns  Iteration: 0  Instance: /MU0_Alu_Testbench
+# Break in Module MU0_Alu_Testbench at ./src/Ex3/MU0_Alu_Testbench.sv line 199
+quit -sim
+# End time: 13:50:22 on Nov 18,2025, Elapsed time: 0:05:07
+# Errors: 0, Warnings: 2, Suppressed Warnings: 2
 # Deleting all library units
-# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
+# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:41 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
+# Start time: 13:50:25 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
+# -- Compiling module MU0_Memory
 # 
 # Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Memory
+# End time: 13:50:25 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:41 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
+# Start time: 13:50:25 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
+# -- Compiling module MU0_Control
 # 
 # Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Control
+# End time: 13:50:25 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:41 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
+# Start time: 13:50:25 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
+# -- Compiling module MU0_Mux16
 # 
 # Top level modules:
-# 	Traffic_Light
-# End time: 10:21:41 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Mux16
+# End time: 13:50:25 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
-# Break key hit
-# Simulation stop requested.
-# End time: 10:21:50 on Nov 14,2025, Elapsed time: 0:30:14
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# WLF meta update error: 
-# Error while executing: run
-# Usage: run {[<timesteps>[<time_units>]] | -all | -continue | -final | -finish | -init | -next | -over [<n>]} | {-step [<n>] [-current] [-out] [-over [<n>]] [-this "this ==<class_handle>]}
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:26 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
+# -- Compiling module MU0
+# 
+# Top level modules:
+# 	MU0
+# End time: 13:50:26 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:26 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
+# -- Compiling module MU0_Flags
+# 
+# Top level modules:
+# 	MU0_Flags
+# End time: 13:50:26 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:26 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
+# -- Compiling module MU0_Board
+# 
+# Top level modules:
+# 	MU0_Board
+# End time: 13:50:26 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:26 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
+# -- Compiling module MU0_Mux12_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux12_Testbench
+# End time: 13:50:26 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
+# -- Compiling module MU0_Reg16_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg16_Testbench
+# End time: 13:50:27 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
+# -- Compiling module MU0_Datapath
+# 
+# Top level modules:
+# 	MU0_Datapath
+# End time: 13:50:27 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
+# -- Compiling module MU0_Mux12
+# 
+# Top level modules:
+# 	MU0_Mux12
+# End time: 13:50:27 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
+# -- Compiling module MU0_Mux16_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux16_Testbench
+# End time: 13:50:27 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
+# -- Compiling module MU0_Reg12_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg12_Testbench
+# End time: 13:50:27 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:27 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
+# -- Compiling module MU0_Reg16
+# 
+# Top level modules:
+# 	MU0_Reg16
+# End time: 13:50:28 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:28 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
+# -- Compiling module MU0_Reg12
+# 
+# Top level modules:
+# 	MU0_Reg12
+# End time: 13:50:28 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:28 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
+# -- Compiling module MU0_Alu_Testbench
+# 
+# Top level modules:
+# 	MU0_Alu_Testbench
+# End time: 13:50:28 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:50:28 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
+# -- Compiling module MU0_Alu
+###### ./src/Ex3/MU0_Alu.sv(42): end
+# ** Error: (vlog-13069) ./src/Ex3/MU0_Alu.sv(42): near "end": syntax error, unexpected end.
+# End time: 13:50:28 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
 # Deleting all library units
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex2".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000750e2f8c500000123".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000075b05030100000121".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000759413d3500000120".
+# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074e06e5ec00000122".
+# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:58 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
+# Start time: 13:51:36 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
+# -- Compiling module MU0_Memory
 # 
 # Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:21:58 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Memory
+# End time: 13:51:36 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:58 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
+# Start time: 13:51:36 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
+# -- Compiling module MU0_Control
 # 
 # Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:21:59 on Nov 14,2025, Elapsed time: 0:00:01
+# 	MU0_Control
+# End time: 13:51:36 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:21:59 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
+# Start time: 13:51:36 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
+# -- Compiling module MU0_Mux16
 # 
 # Top level modules:
-# 	Traffic_Light
-# End time: 10:21:59 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000751da408a00000634".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs000000074b99838200000635".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000751da408d00000632".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/.nfs0000000758ec108700000633".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex2".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:22:02 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Mux16
+# End time: 13:51:36 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:22:02 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
+# Start time: 13:51:36 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
+# -- Compiling module MU0
 # 
 # Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0
+# End time: 13:51:36 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:22:02 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
+# Start time: 13:51:36 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
+# -- Compiling module MU0_Flags
 # 
 # Top level modules:
-# 	Traffic_Light
-# End time: 10:22:02 on Nov 14,2025, Elapsed time: 0:00:00
+# 	MU0_Flags
+# End time: 13:51:37 on Nov 18,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
-run -all
-# No Design Loaded!
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 10:22:18 on Nov 14,2025
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:37 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
+# -- Compiling module MU0_Board
+# 
+# Top level modules:
+# 	MU0_Board
+# End time: 13:51:37 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:37 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
+# -- Compiling module MU0_Mux12_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux12_Testbench
+# End time: 13:51:37 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:37 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
+# -- Compiling module MU0_Reg16_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg16_Testbench
+# End time: 13:51:37 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:37 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
+# -- Compiling module MU0_Datapath
+# 
+# Top level modules:
+# 	MU0_Datapath
+# End time: 13:51:38 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:38 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
+# -- Compiling module MU0_Mux12
+# 
+# Top level modules:
+# 	MU0_Mux12
+# End time: 13:51:38 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:38 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
+# -- Compiling module MU0_Mux16_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux16_Testbench
+# End time: 13:51:38 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:38 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
+# -- Compiling module MU0_Reg12_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg12_Testbench
+# End time: 13:51:38 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:38 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
+# -- Compiling module MU0_Reg16
+# 
+# Top level modules:
+# 	MU0_Reg16
+# End time: 13:51:38 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:38 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
+# -- Compiling module MU0_Reg12
+# 
+# Top level modules:
+# 	MU0_Reg12
+# End time: 13:51:39 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:39 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
+# -- Compiling module MU0_Alu_Testbench
+# 
+# Top level modules:
+# 	MU0_Alu_Testbench
+# End time: 13:51:39 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:39 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
+# -- Compiling module MU0_Alu
+# 
+# Top level modules:
+# 	MU0_Alu
+# End time: 13:51:39 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 13:51:39 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
+# -- Compiling module MU0_Testbench
+# 
+# Top level modules:
+# 	MU0_Testbench
+# End time: 13:51:39 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 13:51:50 on Nov 18,2025
 # Loading libssl.so
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
-# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" in read mode.
-# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex2/@_opt/_deps" - file open failed.
+# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" in read mode.
+# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" - file open failed.
 # No such file or directory. (errno = ENOENT)
 # ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
 # No such file or directory. (errno = ENOENT)
 # Vopt Compiler exiting
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
 # Error loading design
-# End time: 10:22:20 on Nov 14,2025, Elapsed time: 0:00:02
+# End time: 13:51:50 on Nov 18,2025, Elapsed time: 0:00:00
 # Errors: 2, Warnings: 3
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 10:22:30 on Nov 14,2025
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 13:51:58 on Nov 18,2025
 # Loading libssl.so
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
 # Loading sv_std.std
-# Loading work.Traffic_Light_Testbench(fast)
-# Loading work.Traffic_Light(fast)
+# Loading work.MU0_Alu_Testbench(fast)
+# Loading work.MU0_Alu(fast)
 # Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/X
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/X
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/M
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Q
 run -all
-# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
-#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
-# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
+# ** Note: $stop    : ./src/Ex3/MU0_Alu_Testbench.sv(199)
+#    Time: 3100 ns  Iteration: 0  Instance: /MU0_Alu_Testbench
+# Break in Module MU0_Alu_Testbench at ./src/Ex3/MU0_Alu_Testbench.sv line 199
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Y
 run -all
-# Break key hit
-# Break in Module Traffic_Light_Testbench in file ./src/Ex2/Traffic_Light_Testbench.sv
-run -all
-# Deleting all library units
-# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16020.
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:24:32 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:24:32 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:24:32 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 10:24:32 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# Break key hit
-# Simulation stop requested.
-# End time: 10:24:44 on Nov 14,2025, Elapsed time: 0:02:14
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# WLF meta update error: 
-# Error while executing: run
-# Usage: run {[<timesteps>[<time_units>]] | -all | -continue | -final | -finish | -init | -next | -over [<n>]} | {-step [<n>] [-current] [-out] [-over [<n>]] [-this "this ==<class_handle>]}
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Board GLIB.glbl -L BoardLib -L Ex1 
-# Start time: 10:24:50 on Nov 14,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
-# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.Traffic_Light_Board(fast)
-# Loading work.Traffic_Light(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading GLIB.glbl(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (5) for port 'S7_leds'. The port definition is at: ./src/BoardLib/BoardV3.v(25).
-#    Time: 0 ps  Iteration: 0  Instance: /Traffic_Light_Board/BoardI1 File: ./src/Ex2/Traffic_Light_Board.sv Line: 55
-# End time: 10:24:56 on Nov 14,2025, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 3, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Board GLIB.glbl -L BoardLib 
-# Start time: 10:26:38 on Nov 14,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
-# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.Traffic_Light_Board(fast)
-# Loading work.Traffic_Light(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading GLIB.glbl(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (5) for port 'S7_leds'. The port definition is at: ./src/BoardLib/BoardV3.v(25).
-#    Time: 0 ps  Iteration: 0  Instance: /Traffic_Light_Board/BoardI1 File: ./src/Ex2/Traffic_Light_Board.sv Line: 55
-add wave -position insertpoint  \
-sim:/Traffic_Light_Board/Reset
-add wave -position insertpoint  \
-sim:/Traffic_Light_Board/Simple_buttons
-add wave -position insertpoint  \
-sim:/Traffic_Light_Board/clock
-add wave -position insertpoint  \
-sim:/Traffic_Light_Board/Clk
-# Deleting all library units
-# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt2".  Locker is q11304eg@e-c11kilf16020.
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:31:55 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Board.sv 
-# -- Compiling module Traffic_Light_Board
-# 
-# Top level modules:
-# 	Traffic_Light_Board
-# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:31:55 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light_Testbench.sv 
-# -- Compiling module Traffic_Light_Testbench
-# 
-# Top level modules:
-# 	Traffic_Light_Testbench
-# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 10:31:55 on Nov 14,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex2/Traffic_Light.sv 
-# -- Compiling module Traffic_Light
-# 
-# Top level modules:
-# 	Traffic_Light
-# End time: 10:31:55 on Nov 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-add wave -position insertpoint  \
-sim:/Traffic_Light_Board/Columns_pin
-# End time: 10:43:50 on Nov 14,2025, Elapsed time: 0:17:12
-# Errors: 0, Warnings: 3, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 10:43:50 on Nov 14,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 1 FSM in module "Traffic_Light(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.Traffic_Light_Testbench(fast)
-# Loading work.Traffic_Light(fast)
-# Loading GLIB.glbl(fast)
-add wave -position insertpoint sim:/Traffic_Light_Testbench/top/*
-run -all
-# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
-#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
-# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Break key hit
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Break key hit
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
-# Next activity is in 50 ns.
-run -over
-run -over
-run -over
 quit -sim
-quit -sim
-# End time: 10:47:14 on Nov 14,2025, Elapsed time: 0:03:24
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex2.Traffic_Light_Testbench GLIB.glbl 
-# Start time: 10:47:34 on Nov 14,2025
+# End time: 13:52:52 on Nov 18,2025, Elapsed time: 0:00:54
+# Errors: 0, Warnings: 2, Suppressed Warnings: 2
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 13:53:00 on Nov 18,2025
 # Loading libssl.so
 # ** Note: (vsim-8009) Loading existing optimized design _opt
 # Loading sv_std.std
-# Loading work.Traffic_Light_Testbench(fast)
-# Loading work.Traffic_Light(fast)
+# Loading work.MU0_Alu_Testbench(fast)
+# Loading work.MU0_Alu(fast)
 # Loading GLIB.glbl(fast)
 add wave -position insertpoint  \
-sim:/Traffic_Light_Testbench/lightseq \
-sim:/Traffic_Light_Testbench/clock \
-sim:/Traffic_Light_Testbench/reset \
-sim:/Traffic_Light_Testbench/start
+sim:/MU0_Alu_Testbench/X
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Y
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/M
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Q
 run -all
-# ** Note: $stop    : ./src/Ex2/Traffic_Light_Testbench.sv(76)
-#    Time: 2400 ns  Iteration: 0  Instance: /Traffic_Light_Testbench
-# Break in Module Traffic_Light_Testbench at ./src/Ex2/Traffic_Light_Testbench.sv line 76
+# ** Note: $stop    : ./src/Ex3/MU0_Alu_Testbench.sv(199)
+#    Time: 3100 ns  Iteration: 0  Instance: /MU0_Alu_Testbench
+# Break in Module MU0_Alu_Testbench at ./src/Ex3/MU0_Alu_Testbench.sv line 199
+quit -sim
+# End time: 14:11:17 on Nov 18,2025, Elapsed time: 0:18:17
+# Errors: 0, Warnings: 0
+# Deleting all library units
+# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:56 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
+# -- Compiling module MU0_Memory
+# 
+# Top level modules:
+# 	MU0_Memory
+# End time: 14:38:57 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:57 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
+# -- Compiling module MU0_Control
+# 
+# Top level modules:
+# 	MU0_Control
+# End time: 14:38:57 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:57 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
+# -- Compiling module MU0_Mux16
+# 
+# Top level modules:
+# 	MU0_Mux16
+# End time: 14:38:57 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:57 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
+# -- Compiling module MU0
+# 
+# Top level modules:
+# 	MU0
+# End time: 14:38:57 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:57 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
+# -- Compiling module MU0_Flags
+# 
+# Top level modules:
+# 	MU0_Flags
+# End time: 14:38:58 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:58 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
+# -- Compiling module MU0_Board
+# 
+# Top level modules:
+# 	MU0_Board
+# End time: 14:38:58 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:58 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
+# -- Compiling module MU0_Mux12_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux12_Testbench
+# End time: 14:38:58 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:58 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
+# -- Compiling module MU0_Reg16_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg16_Testbench
+# End time: 14:38:58 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:58 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
+# -- Compiling module MU0_Datapath
+# 
+# Top level modules:
+# 	MU0_Datapath
+# End time: 14:38:58 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
+# -- Compiling module MU0_Mux12
+# 
+# Top level modules:
+# 	MU0_Mux12
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
+# -- Compiling module MU0_Mux16_Testbench
+# 
+# Top level modules:
+# 	MU0_Mux16_Testbench
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
+# -- Compiling module MU0_Reg12_Testbench
+# 
+# Top level modules:
+# 	MU0_Reg12_Testbench
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
+# -- Compiling module MU0_Reg16
+# 
+# Top level modules:
+# 	MU0_Reg16
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
+# -- Compiling module MU0_Reg12
+# 
+# Top level modules:
+# 	MU0_Reg12
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:38:59 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
+# -- Compiling module MU0_Alu_Testbench
+# 
+# Top level modules:
+# 	MU0_Alu_Testbench
+# End time: 14:38:59 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:39:00 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
+# -- Compiling module MU0_Alu
+# 
+# Top level modules:
+# 	MU0_Alu
+# End time: 14:39:00 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 14:39:00 on Nov 18,2025
+# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
+# -- Compiling module MU0_Testbench
+# 
+# Top level modules:
+# 	MU0_Testbench
+# End time: 14:39:00 on Nov 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 14:39:04 on Nov 18,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" in read mode.
+# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" - file open failed.
+# No such file or directory. (errno = ENOENT)
+# ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
+# No such file or directory. (errno = ENOENT)
+# Vopt Compiler exiting
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
+# Error loading design
+# End time: 14:39:05 on Nov 18,2025, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 3
+# vsim -voptargs="+acc" Ex3.MU0_Alu_Testbench GLIB.glbl 
+# Start time: 14:39:11 on Nov 18,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.MU0_Alu_Testbench(fast)
+# Loading work.MU0_Alu(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/X
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Y
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/M
+add wave -position insertpoint  \
+sim:/MU0_Alu_Testbench/Q
+run -all
+# ** Note: $stop    : ./src/Ex3/MU0_Alu_Testbench.sv(202)
+#    Time: 3100 ns  Iteration: 0  Instance: /MU0_Alu_Testbench
+# Break in Module MU0_Alu_Testbench at ./src/Ex3/MU0_Alu_Testbench.sv line 202
+quit -sim
+# End time: 14:43:04 on Nov 18,2025, Elapsed time: 0:03:53
+# Errors: 0, Warnings: 2, Suppressed Warnings: 2
+vsim -voptargs=+acc Ex3.MU0_Mux12
+# vsim -voptargs="+acc" Ex3.MU0_Mux12 
+# Start time: 14:43:19 on Nov 18,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.MU0_Mux12(fast)
+add wave -position insertpoint  \
+sim:/MU0_Mux12/Q
+add wave -position insertpoint  \
+sim:/MU0_Mux12/A \
+sim:/MU0_Mux12/B \
+sim:/MU0_Mux12/S
+run -all
+run -all
+quit -sim
+# End time: 14:44:52 on Nov 18,2025, Elapsed time: 0:01:33
+# Errors: 0, Warnings: 2
+vsim -voptargs=+acc Ex3.MU0_Mux12
+# vsim -voptargs="+acc" Ex3.MU0_Mux12 
+# Start time: 14:45:17 on Nov 18,2025
+# Loading libssl.so
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading sv_std.std
+# Loading work.MU0_Mux12(fast)
+add wave -position insertpoint  \
+sim:/MU0_Mux12/A \
+sim:/MU0_Mux12/B \
+sim:/MU0_Mux12/S \
+sim:/MU0_Mux12/Q
+run -continue
+run -all
+quit -sim
+# End time: 14:46:54 on Nov 18,2025, Elapsed time: 0:01:37
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc Ex3.MU0_Mux12_Testbench
+# vsim -voptargs="+acc" Ex3.MU0_Mux12_Testbench 
+# Start time: 14:48:52 on Nov 18,2025
+# Loading libssl.so
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading sv_std.std
+# Loading work.MU0_Mux12_Testbench(fast)
+# Loading work.MU0_Mux12(fast)
+quit -sim
+# End time: 15:09:45 on Nov 18,2025, Elapsed time: 0:20:53
+# Errors: 0, Warnings: 2, Suppressed Warnings: 1

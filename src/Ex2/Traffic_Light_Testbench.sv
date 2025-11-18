@@ -9,6 +9,9 @@
 // quality of the comments given.
 //
 // Add your comments:
+//
+//
+//
 
 `timescale  1ns / 100ps //Clock frequency 1/100ns = 10 MHz 
 
