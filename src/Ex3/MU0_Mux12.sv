@@ -29,8 +29,8 @@ output logic [11:0] Q);
 always_comb
 begin
 case(S)
-1b'0: Q = A; // If S is logic 0 (false), Q is connected to A
-1b'1: Q = B; // If S is logic 1 (true), Q is connected to B.
+1'b0: Q = A; // If S is logic 0 (false), Q is connected to A
+1'b1: Q = B; // If S is logic 1 (true), Q is connected to B.
 
 endcase
 end
