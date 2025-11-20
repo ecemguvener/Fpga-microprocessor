@@ -6,9 +6,9 @@
 // Need to complete the test stimulus.
 //
 // Comments:
-//
-//
-//
+//This is for testing my MU0_Mux12. Testbench for the 2-to-1 12-bit MUX.
+//Ecem Guvener.
+//Last updated November 2025.
 
 // Do not touch the following lines as they required for simulation 
 `timescale  1ns / 100ps 
@@ -41,8 +41,32 @@ initial
 begin
 // Enter you stimulus below this line
 // -------------------------------------------------------
+// This is where the testing for 
 
+//CHANGE HERE!!!!!!
+always
+begin 
+    A = 12'hxxxx; // Unknown mode
+    B = 12'hxxxx; 
+    S = 2'bxx;
+	Q = A
+    // Expect Q = A
 
+    #100; 
+    M = 0; // Q = Y mode
+    X = 16'hxxxx; 
+    Y = 16'h0000;
+    // Expect Q = 16'h0000
+    
+    #100;  // Large positive  
+    X = 16'hxxxx; 
+    Y = 16'h7FFF; 
+    // Expect Q = 16'h7FFF
+    
+    #100; // Small negative
+    X = 16'hxxxx; 
+    Y = 16'hFFFF;
+    // Expect Q = 16'hFFFF
 
 
 
