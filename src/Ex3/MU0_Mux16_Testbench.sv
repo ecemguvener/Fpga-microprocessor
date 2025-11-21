@@ -7,8 +7,8 @@
 //
 // Comments:
 //
-//
-//
+// This is for testing ~ Testbench for the 2-to-1 16 bit MUX. This is where the testing for 2-to-1 16-bit MUX implementation getting tested to see if the output Q changes with various different S, A and B values. 
+// Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 // Do not touch the following lines as they required for simulation 
 `timescale  1ns / 100ps 
@@ -42,6 +42,35 @@ begin
 // Enter you stimulus below this line
 // -------------------------------------------------------
 
+// 3 values for control signal, 2 for each signal. 
+    A = 12'hxxx; // Unknown mode
+    B = 12'hxxx; 
+    S = 1'bx;
+//Q is expected to X 
+
+#100 //100 ns
+ 	A = 12'haaa;  
+    B = 12'hbbb; 
+    S = 1'b0;
+    // Expect Q = A
+
+#100 //100 ns
+ 	A = 12'haaa;  
+    B = 12'hbbb; 
+    S = 1'b1;
+    // Expect Q = B
+
+#100 //100 ns
+ 	A = 12'hxxx; 
+    B = 12'hbbb; 
+    S = 1'b1;
+    // Expect Q = B
+
+#100 //100 ns
+ 	A = 12'hxxx;  
+    B = 12'hbbb; 
+    S = 1'b0;
+    // Expect Q = A
 
 
 

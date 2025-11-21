@@ -42,10 +42,7 @@ begin
 // Enter you stimulus below this line
 // -------------------------------------------------------
 // This is where the testing for 
-
-//CHANGE HERE!!!!!!
-always
-begin 
+ 
 //Testing all combintaions
 // 3 values for control signal, 2 for each signal. 
     A = 12'hxxx; // Unknown mode
@@ -70,8 +67,6 @@ begin
     B = 12'hbbb; 
     S = 1'b1;
     // Expect Q = B
-
-
 // -------------------------------------------------------
 // Please make sure your stimulus is above this line
 

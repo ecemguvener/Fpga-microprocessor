@@ -6,9 +6,8 @@
 // Implement using behavioural Verilog
 //
 // Comments:
-// Using behavioural, always_comb, 2-to-1 12-bit MUX implementation below. 
-// ECEM GUVENER
-// Last updated November 2025
+// Below code is the implementation of the 2-to-1 12-bit MUX implementation via using behavioural -> always_comb. Implementing the logic of Q with A, B and S. 
+// Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
@@ -31,6 +30,7 @@ begin
 case(S)
 1'b0: Q = A; // If S is logic 0 (false), Q is connected to A
 1'b1: Q = B; // If S is logic 1 (true), Q is connected to B.
+default: Q = 16'hxxx; //Default set to unknown 
 
 endcase
 end

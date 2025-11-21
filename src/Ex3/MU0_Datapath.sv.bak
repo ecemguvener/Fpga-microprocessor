@@ -7,12 +7,9 @@
 // Use the names used in the lab instructions.
 //
 // Comments:
+// This code implements connecting the MU0 components together by instantiating. 
+//Last updated November 2025 by ECEM GUVENER. 
 //
-//
-//
-
-
-//Incomplete
 
 
 
@@ -43,28 +40,38 @@ output logic [15:0] Acc);
 // Define internal signals using names from the datapath schematic
 logic [15:0] X;
 logic [15:0] IR;
-
+logic [15:0] Y;
+logic [15:0] ALU;
 
 // Instantiate Datapath components
 
 //MU0 registers
+//Connecting the inputs from ALU, clock reset, pc_en signal. The conetnt inside PC is updated depending on the signals mentioned:
+MU0_Reg12 PCReg ();
 
+//Connecting the inputs from ALU, clock reset, pc_en signal. The content inside Acc is updated depending on signals mentioned. 
+MU0_Reg16 AccReg ();
 
+//clock reset, pc_en signal. The conetnt inside PC is updated depending on the signals mentioned: Output is the Q. 
+MU0_Reg16 IRReg ();
 
 
 // MU0 multiplexors
 
+MU0_Mux16 XMux ();
 
+MU0_Mux12 AddrMux ();
+
+MU0_Mux12 YMux ();
 
 
 // MU0 ALU
-
+MU0_Alu MU0_ALU ();
 
 
 
 // MU0 Flag generation
-
-
+MU0_Flags FLAGS ();
 
 
 // The following connects X and Dout together, there's no need for you to do so

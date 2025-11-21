@@ -1,501 +1,504 @@
 m255
 K4
 z2
-!s12c _opt
-Z0 !s99 nomlopt
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
 !s11f vlog 2023.4 2023.10, Oct  9 2023
 !s112 1.1
 !i10d 8192
 !i10e 25
 !i10f 100
 cModel Technology
-Z1 d/home/q11304eg/Questa/COMP12111
+Z2 d/home/q11304eg/Questa/COMP12111
 T_opt
-!s110 1763653843
-VfF9ESCgUz=b:kN::J:3ik0
-04 19 4 work MU0_Mux12_Testbench fast 0
-=1-000ae431a4f1-691f38d2-c3a05-1217ca
-R0
+!s110 1763736953
+V:dWmNzi:zK=S`5iE947_=2
+04 19 4 work MU0_Reg16_Testbench fast 0
+04 4 4 GLIB glbl fast 0
+=1-000ae431a4f1-69207d78-858ff-2fa450
+R1
 !s12f OEM100
 !s12b OEM100
 !s124 OEM100
-o-quiet -auto_acc_if_foreign -work Ex3 -gblso libssl.so -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3
+o-quiet -auto_acc_if_foreign -work Ex3 -gblso libssl.so -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3 +acc
 tCvgOpt 0
 n@_opt
 OL;O;2023.4;77
 vMU0
 2./src/Ex3/MU0.sv
-Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z3 !s110 1763653824
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1763736900
 !i10b 1
 !s100 7Q]mC_OzPZ^:_:jkmb0ca3
 IN6_1W3<]JRRQYTIanz3Ak1
 S1
-R1
+R2
 w1763475192
 8./src/Ex3/MU0.sv
 F./src/Ex3/MU0.sv
 !i122 3
 L0 19 63
-Z4 VDg1SIo80bB@j0V0VzS_@n1
-Z5 OL;L;2023.4;77
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2023.4;77
 r1
 !s85 0
 31
-Z6 !s108 1763653824.000000
+Z7 !s108 1763736900.000000
 !s107 ./src/Ex3/MU0.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0.sv|
 !s101 -O0
 !i113 0
-Z7 !s102 -cover bcsxf
-Z8 o-O0 -lint -cover bcsxf
-Z9 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
+Z8 !s102 -cover bcsxf
+Z9 o-O0 -lint -cover bcsxf
+Z10 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
 n@m@u0
 vMU0_Alu
 2./src/Ex3/MU0_Alu.sv
-R2
-Z10 !s110 1763653827
+R3
+Z11 !s110 1763736903
 !i10b 1
-!s100 oN8K19<I5_4c2m5cT2RAk1
-IU^ojHo?481KGE_ZkNCY0[3
+!s100 BXz@Dh0]mS56Fo_@_33ol3
+IdR1Y_i=9?C[m>L9M1^Vc_3
 S1
-R1
-w1763475067
+R2
+w1763736897
 8./src/Ex3/MU0_Alu.sv
 F./src/Ex3/MU0_Alu.sv
 !i122 15
-L0 16 29
-R4
+L0 17 29
 R5
+R6
 r1
 !s85 0
 31
-Z11 !s108 1763653827.000000
+Z12 !s108 1763736903.000000
 !s107 ./src/Ex3/MU0_Alu.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Alu.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@alu
 vMU0_Alu_Testbench
 2./src/Ex3/MU0_Alu_Testbench.sv
-R2
-R10
+R3
+R11
 !i10b 1
 !s100 6[c1Vbd5]DMlR4TTR14BU0
 IUJ@[aODg:k=PjCX<G_B4^3
 S1
-R1
+R2
 w1763475183
 8./src/Ex3/MU0_Alu_Testbench.sv
 F./src/Ex3/MU0_Alu_Testbench.sv
 !i122 14
 L0 21 188
-R4
 R5
+R6
 r1
 !s85 0
 31
-R11
+R12
 !s107 ./src/Ex3/MU0_Alu_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Alu_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@alu_@testbench
 vMU0_Board
 2./src/Ex3/MU0_Board.sv
-R2
 R3
+Z13 !s110 1763736901
 !i10b 1
 !s100 ah]0J;6mS9nW>m9H3::if0
 I=EMA_2WG2RA?lXVD[[Kn90
 S1
-R1
+R2
 w1763475172
 8./src/Ex3/MU0_Board.sv
 F./src/Ex3/MU0_Board.sv
 !i122 5
 L0 17 125
-R4
 R5
+R6
 r1
 !s85 0
 31
-R6
+Z14 !s108 1763736901.000000
 !s107 ./src/Ex3/MU0_Board.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Board.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@board
 vMU0_Control
 2./src/Ex3/MU0_Control.sv
-R2
-Z12 !s110 1763653823
+R3
+R4
 !i10b 1
 !s100 09TWeBkYXNz0Ib<i9KKok3
 IggJ8>Fm`m]Km9_=^IZM3Z2
 S1
-R1
+R2
 w1763475169
 8./src/Ex3/MU0_Control.sv
 F./src/Ex3/MU0_Control.sv
 !i122 1
 L0 20 53
-R4
 R5
+R6
 r1
 !s85 0
 31
-Z13 !s108 1763653823.000000
+R7
 !s107 ./src/Ex3/MU0_Control.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Control.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@control
 vMU0_Datapath
 2./src/Ex3/MU0_Datapath.sv
-R2
-Z14 !s110 1763653825
+R3
+R13
 !i10b 1
 !s100 BHz]h3BSDOAhliTE1lNDm2
 I9^fQ89N_gj@KLEAbY?A[K0
 S1
-R1
+R2
 w1763479639
 8./src/Ex3/MU0_Datapath.sv
 F./src/Ex3/MU0_Datapath.sv
 !i122 8
 L0 23 54
-R4
 R5
+R6
 r1
 !s85 0
 31
-Z15 !s108 1763653825.000000
+R14
 !s107 ./src/Ex3/MU0_Datapath.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Datapath.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@datapath
 vMU0_Flags
 2./src/Ex3/MU0_Flags.sv
-R2
 R3
+R13
 !i10b 1
 !s100 N^Xc_7A55FNB?RZ13F]=@1
 IY_I_C:aU[h54N_71KKDB;1
 S1
-R1
+R2
 w1763475180
 8./src/Ex3/MU0_Flags.sv
 F./src/Ex3/MU0_Flags.sv
 !i122 4
 L0 17 15
-R4
 R5
+R6
 r1
 !s85 0
 31
-R6
+R7
 !s107 ./src/Ex3/MU0_Flags.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Flags.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@flags
 vMU0_Memory
 2./src/Ex3/MU0_Memory.sv
-R2
-R12
+R3
+R4
 !i10b 1
 !s100 2iGCXfEG@@dFU4b0WNkml0
 IT6Ol6z22nMaAI]ZHdgef<0
 S1
-R1
+R2
 w1763475186
 8./src/Ex3/MU0_Memory.sv
 F./src/Ex3/MU0_Memory.sv
 !i122 0
 L0 62 328
-R4
 R5
+R6
 r1
 !s85 0
 31
-R13
+R7
 !s107 ./src/Ex3/MU0_Memory.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Memory.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@memory
 vMU0_Mux12
 2./src/Ex3/MU0_Mux12.sv
-R2
-R14
+R3
+Z15 !s110 1763736902
 !i10b 1
-!s100 O;<TFF4mk1@@ObYV<f65g3
-I6I4T`o2;JI6YNjkTz`mzZ0
+!s100 XdIRD7POEZQK50?d6[l>o2
+IVLkaGE?eG2XCJLQNTlHH00
 S1
-R1
-w1763653819
+R2
+w1763729605
 8./src/Ex3/MU0_Mux12.sv
 F./src/Ex3/MU0_Mux12.sv
 !i122 9
-Z16 L0 19 19
-R4
+L0 18 20
 R5
+R6
 r1
 !s85 0
 31
-R15
+R14
 !s107 ./src/Ex3/MU0_Mux12.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Mux12.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@mux12
 vMU0_Mux12_Testbench
 2./src/Ex3/MU0_Mux12_Testbench.sv
-R2
-R14
+R3
+R13
 !i10b 1
-!s100 NizNB[^7>[[e^[`Y:0]K_2
-Ig2E;0[1_YRz<XS^X`a9f53
+!s100 fNDOC@Xb5d:eYZAQ2Tc;<1
+ITJGLIJifKPXaHkB9:c@;53
 S1
-R1
-w1763652854
+R2
+w1763728977
 8./src/Ex3/MU0_Mux12_Testbench.sv
 F./src/Ex3/MU0_Mux12_Testbench.sv
 !i122 6
-L0 16 62
-R4
+L0 15 66
 R5
+R6
 r1
 !s85 0
 31
-R6
+R14
 !s107 ./src/Ex3/MU0_Mux12_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Mux12_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@mux12_@testbench
 vMU0_Mux16
 2./src/Ex3/MU0_Mux16.sv
-R2
 R3
+R4
 !i10b 1
-!s100 YSjVkb0B[2[hQX@V`jR<D0
-IlCYfRYeXeIK15E>I_VJ]o2
+!s100 A1n;=Ca4]UkTzl[IihhN^3
+I5JTT3iGSYDoXhBgQ;;f?A0
 S1
-R1
-Z17 w1760950449
+R2
+w1763729635
 8./src/Ex3/MU0_Mux16.sv
 F./src/Ex3/MU0_Mux16.sv
 !i122 2
-R16
-R4
+L0 19 21
 R5
+R6
 r1
 !s85 0
 31
-R6
+R7
 !s107 ./src/Ex3/MU0_Mux16.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Mux16.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@mux16
 vMU0_Mux16_Testbench
 2./src/Ex3/MU0_Mux16_Testbench.sv
-R2
-R14
+R3
+R15
 !i10b 1
-!s100 8MV?K4_YMi@Kfl64Q1R6c0
-I;Ok=PzBU9c[eN;FP:`fQi2
+!s100 g`n1_C8mz5N]LPGni2bZj3
+IeQ?e0[7O>6Cl5D5ReK=703
 S1
-R1
-R17
+R2
+w1763728815
 8./src/Ex3/MU0_Mux16_Testbench.sv
 F./src/Ex3/MU0_Mux16_Testbench.sv
 !i122 10
-L0 16 41
-R4
+L0 16 70
 R5
+R6
 r1
 !s85 0
 31
-R15
+Z16 !s108 1763736902.000000
 !s107 ./src/Ex3/MU0_Mux16_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Mux16_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@mux16_@testbench
 vMU0_Reg12
 2./src/Ex3/MU0_Reg12.sv
-R2
-Z18 !s110 1763653826
+R3
+R11
 !i10b 1
-!s100 6hD[zaFH4`BTFZ3zOoM=@1
-I^CVo7[MjId?Jgm;P;5S4O2
+!s100 7ZGGzzOZcQYNRZQzE8UA>3
+Ifb6LkjX<4_D5iloOgQ5@81
 S1
-R1
-R17
+R2
+w1763736846
 8./src/Ex3/MU0_Reg12.sv
 F./src/Ex3/MU0_Reg12.sv
 !i122 13
-R16
-R4
+L0 18 24
 R5
+R6
 r1
 !s85 0
 31
-Z19 !s108 1763653826.000000
+R12
 !s107 ./src/Ex3/MU0_Reg12.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Reg12.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@reg12
 vMU0_Reg12_Testbench
 2./src/Ex3/MU0_Reg12_Testbench.sv
-R2
-R18
+R3
+R15
 !i10b 1
 !s100 nB?T9[[b]fo;a>3QzeSjW2
 I7CG?JZ<<Gz6N=Kec<<5Z<3
 S1
-R1
-R17
+R2
+w1760950449
 8./src/Ex3/MU0_Reg12_Testbench.sv
 F./src/Ex3/MU0_Reg12_Testbench.sv
 !i122 11
 L0 17 46
-R4
 R5
+R6
 r1
 !s85 0
 31
-R19
+R16
 !s107 ./src/Ex3/MU0_Reg12_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Reg12_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@reg12_@testbench
 vMU0_Reg16
 2./src/Ex3/MU0_Reg16.sv
-R2
-R18
+R3
+R15
 !i10b 1
-!s100 `L15Y6@khH_SJUTHiY8eh0
-I_i6F@Mc8=90Q]d]1W@T0`1
+!s100 XKY9EGRlc3>7zH>14fG?61
+IaM00oELD1FL[jJ3Y564Uj0
 S1
-R1
-R17
+R2
+w1763736825
 8./src/Ex3/MU0_Reg16.sv
 F./src/Ex3/MU0_Reg16.sv
 !i122 12
-R16
-R4
+L0 19 29
 R5
+R6
 r1
 !s85 0
 31
-R19
+R16
 !s107 ./src/Ex3/MU0_Reg16.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Reg16.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@reg16
 vMU0_Reg16_Testbench
 2./src/Ex3/MU0_Reg16_Testbench.sv
-R2
-R14
+R3
+R13
 !i10b 1
-!s100 Z7oWFOVeH[@kNXZWnM6Qk1
-IFj0G<Zbo`5>oglk<SPaI42
+!s100 <z@V4zWj[]mamV7WUz1]h3
+IezRVahC[Rka80U03l=Kh@3
 S1
-R1
-R17
+R2
+w1763736792
 8./src/Ex3/MU0_Reg16_Testbench.sv
 F./src/Ex3/MU0_Reg16_Testbench.sv
 !i122 7
-L0 16 46
-R4
+L0 15 84
 R5
+R6
 r1
 !s85 0
 31
-R15
+R14
 !s107 ./src/Ex3/MU0_Reg16_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Reg16_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@reg16_@testbench
 vMU0_Testbench
 2./src/Ex3/MU0_Testbench.sv
-R2
-R10
+R3
+R11
 !i10b 1
 !s100 LI0b<[j0j93AVd?]7jf5G2
 IF4HHZzL0InGNoCmaV=oB73
 S1
-R1
+R2
 w1763475953
 8./src/Ex3/MU0_Testbench.sv
 F./src/Ex3/MU0_Testbench.sv
 !i122 16
 L0 23 70
-R4
 R5
+R6
 r1
 !s85 0
 31
-R11
+R12
 !s107 ./src/Ex3/MU0_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex3/MU0_Testbench.sv|
 !s101 -O0
 !i113 0
-R7
 R8
 R9
+R10
 n@m@u0_@testbench
