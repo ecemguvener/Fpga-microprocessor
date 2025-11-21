@@ -76,14 +76,28 @@ MU0_Memory MEM1 (
 
 
 // set up the clock
-
+// Clk setup
+initial Clk = 1'b0; 
+always //Always do below code forever:
+begin
+#50 // 50 ns 
+Clk = ~ Clk; //Inverting the clock 
+end
+//Total period is 100 ns as 50 for -ve Clk and +ve Clk. 
 
 
 // Perform a reset action of MU0
 initial
 begin
+Reset = 1'b0; //Initialising the reset 
 
+#100
+Reset = 1'b1;
+#100
 
+Reset = 1'b0; // Reset going back low. 
+
+#4000 // 40 clock cycles
 
 #100 $stop(); // stop the simulation - could tie this to the Halted signal going high
 end

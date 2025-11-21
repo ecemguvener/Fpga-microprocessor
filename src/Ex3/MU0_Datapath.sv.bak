@@ -8,7 +8,7 @@
 //
 // Comments:
 // This code implements connecting the MU0 components together by instantiating. 
-//Last updated November 2025 by ECEM GUVENER. 
+// Last updated November 2025 by ECEM GUVENER. 
 //
 
 
@@ -47,31 +47,40 @@ logic [15:0] ALU;
 
 //MU0 registers
 //Connecting the inputs from ALU, clock reset, pc_en signal. The conetnt inside PC is updated depending on the signals mentioned:
-MU0_Reg12 PCReg ();
+MU0_Reg12 PCReg (.D(ALU[11:0]), .Clk(Clk), .Reset(Reset), .En(En), .Q(PC) );
 
 //Connecting the inputs from ALU, clock reset, pc_en signal. The content inside Acc is updated depending on signals mentioned. 
-MU0_Reg16 AccReg ();
+MU0_Reg16 AccReg (.D(ALU[15:0]), .Clk(Clk), .Reset(Reset), .En(Acc_En), .Q(Acc[15:0])); // Getting from Top instiatintion from the 16 bit register file. 
+
+//D input
+//Q output
 
 //clock reset, pc_en signal. The conetnt inside PC is updated depending on the signals mentioned: Output is the Q. 
-MU0_Reg16 IRReg ();
-
+MU0_Reg16 IRReg (.D(Din[15:0]), .Clk(Clk), .Reset(Reset), .En(IR_En), .Q(IR[15:0]) );
+//D input Datain 
+//Q output IR
 
 // MU0 multiplexors
 
-MU0_Mux16 XMux ();
+MU0_Mux16 XMux (.A(Acc[15:0]), .B({4'b0000, PC[11:0]}), .S(X_sel), .Q(X) );
+// 0 -> A acc
+// 1 -> B pc
 
-MU0_Mux12 AddrMux ();
+MU0_Mux12 AddrMux (.A(PC[11:0]), .B(IR[11:0]), .S(Addr_sel), .Q(Address[11:0]) );
+// 0 -> A pc 
+// 1 -> B IR
 
-MU0_Mux12 YMux ();
-
+MU0_Mux12 YMux (.A(Din[15:0]), .B(IR[15:0]), .S(Y_sel), .Q(Y[15:0]) );
+// 0 -> A Din
+// 1 -> B IR
 
 // MU0 ALU
-MU0_Alu MU0_ALU ();
+MU0_Alu MU0_ALU (.X(X), .Y(Y), .M(M[1:0]), .Q(ALU));
 
 
 
 // MU0 Flag generation
-MU0_Flags FLAGS ();
+MU0_Flags FLAGS (.Acc(Acc), .Z(Z), .N(N));
 
 
 // The following connects X and Dout together, there's no need for you to do so

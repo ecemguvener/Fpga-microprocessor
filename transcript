@@ -18,1246 +18,231 @@
 # /home/q11304eg/Questa/COMP12111
 # .main_pane
 # fpgaLoad
-# after#467
+# after#488
 # Info: Startup continues, no compilation required.
 # Deleting all library units
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:44 on Nov 21,2025
+# Start time: 16:39:52 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
 # -- Compiling module MU0_Memory
 # 
 # Top level modules:
 # 	MU0_Memory
-# End time: 12:05:44 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:52 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:44 on Nov 21,2025
+# Start time: 16:39:52 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
 # -- Compiling module MU0_Control
 # 
 # Top level modules:
 # 	MU0_Control
-# End time: 12:05:45 on Nov 21,2025, Elapsed time: 0:00:01
+# End time: 16:39:53 on Nov 21,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:45 on Nov 21,2025
+# Start time: 16:39:53 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
 # -- Compiling module MU0_Mux16
 # 
 # Top level modules:
 # 	MU0_Mux16
-# End time: 12:05:45 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:53 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:45 on Nov 21,2025
+# Start time: 16:39:53 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
 # -- Compiling module MU0
 # 
 # Top level modules:
 # 	MU0
-# End time: 12:05:45 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:53 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:45 on Nov 21,2025
+# Start time: 16:39:53 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
 # -- Compiling module MU0_Flags
 # 
 # Top level modules:
 # 	MU0_Flags
-# End time: 12:05:45 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:53 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:45 on Nov 21,2025
+# Start time: 16:39:53 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
 # -- Compiling module MU0_Board
 # 
 # Top level modules:
 # 	MU0_Board
-# End time: 12:05:46 on Nov 21,2025, Elapsed time: 0:00:01
+# End time: 16:39:54 on Nov 21,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:46 on Nov 21,2025
+# Start time: 16:39:54 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
 # -- Compiling module MU0_Mux12_Testbench
 # 
 # Top level modules:
 # 	MU0_Mux12_Testbench
-# End time: 12:05:46 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:54 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:46 on Nov 21,2025
+# Start time: 16:39:54 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
 # -- Compiling module MU0_Reg16_Testbench
 # 
 # Top level modules:
 # 	MU0_Reg16_Testbench
-# End time: 12:05:46 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:54 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:46 on Nov 21,2025
+# Start time: 16:39:54 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
 # -- Compiling module MU0_Datapath
 # 
 # Top level modules:
 # 	MU0_Datapath
-# End time: 12:05:47 on Nov 21,2025, Elapsed time: 0:00:01
+# End time: 16:39:54 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:47 on Nov 21,2025
+# Start time: 16:39:54 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
 # -- Compiling module MU0_Mux12
 # 
 # Top level modules:
 # 	MU0_Mux12
-# End time: 12:05:47 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:47 on Nov 21,2025
+# Start time: 16:39:55 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
 # -- Compiling module MU0_Mux16_Testbench
 # 
 # Top level modules:
 # 	MU0_Mux16_Testbench
-# End time: 12:05:47 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:47 on Nov 21,2025
+# Start time: 16:39:55 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
 # -- Compiling module MU0_Reg12_Testbench
 # 
 # Top level modules:
 # 	MU0_Reg12_Testbench
-# End time: 12:05:47 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:48 on Nov 21,2025
+# Start time: 16:39:55 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
 # -- Compiling module MU0_Reg16
 # 
 # Top level modules:
 # 	MU0_Reg16
-# End time: 12:05:48 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:48 on Nov 21,2025
+# Start time: 16:39:55 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
 # -- Compiling module MU0_Reg12
 # 
 # Top level modules:
 # 	MU0_Reg12
-# End time: 12:05:48 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:48 on Nov 21,2025
+# Start time: 16:39:55 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
 # -- Compiling module MU0_Alu_Testbench
 # 
 # Top level modules:
 # 	MU0_Alu_Testbench
-# End time: 12:05:48 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:55 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:48 on Nov 21,2025
+# Start time: 16:39:56 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
 # -- Compiling module MU0_Alu
 # 
 # Top level modules:
 # 	MU0_Alu
-# End time: 12:05:48 on Nov 21,2025, Elapsed time: 0:00:00
+# End time: 16:39:56 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:48 on Nov 21,2025
+# Start time: 16:39:56 on Nov 21,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
 # -- Compiling module MU0_Testbench
 # 
 # Top level modules:
 # 	MU0_Testbench
-# End time: 12:05:49 on Nov 21,2025, Elapsed time: 0:00:01
+# End time: 16:39:56 on Nov 21,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
-vsim -voptargs=+acc Ex3.MU0_Mux12_Testbench
-# vsim -voptargs="+acc" Ex3.MU0_Mux12_Testbench 
-# Start time: 12:06:30 on Nov 21,2025
+# vsim -voptargs="+acc" Ex3.MU0_Testbench GLIB.glbl 
+# Start time: 16:40:14 on Nov 21,2025
 # Loading libssl.so
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+###### ./src/Ex3/MU0_Testbench.sv(43): MU0 MU01 (
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2685) [TFMPC] - Too few port connections for 'MU01'.  Expected 12, found 7.
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'regC'.
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'cc'.
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'fetch'.
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'srcC'.
+# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'Rd'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=8.
 # Loading sv_std.std
-# Loading work.MU0_Mux12_Testbench(fast)
-# Loading work.MU0_Mux12(fast)
-add wave -position insertpoint  \
-sim:/MU0_Mux12_Testbench/A \
-sim:/MU0_Mux12_Testbench/B \
-sim:/MU0_Mux12_Testbench/S \
-sim:/MU0_Mux12_Testbench/Q
-run -all
-# ** Note: $stop    : ./src/Ex3/MU0_Mux12_Testbench.sv(73)
-#    Time: 400 ns  Iteration: 0  Instance: /MU0_Mux12_Testbench
-# Break in Module MU0_Mux12_Testbench at ./src/Ex3/MU0_Mux12_Testbench.sv line 73
-# Causality operation skipped due to absence of debug database file
-quit -sim
-# End time: 12:17:40 on Nov 21,2025, Elapsed time: 0:11:10
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# Deleting all library units
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 12:44:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 12:44:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 12:44:25 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 12:44:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 12:44:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 12:44:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 12:44:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 12:44:26 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:26 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 12:44:26 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:26 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 12:44:26 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:26 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 12:44:26 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:26 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 12:44:27 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:27 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-# 
-# Top level modules:
-# 	MU0_Reg16
-# End time: 12:44:27 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:27 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
-# -- Compiling module MU0_Reg12
-# 
-# Top level modules:
-# 	MU0_Reg12
-# End time: 12:44:27 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:27 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
-# -- Compiling module MU0_Alu_Testbench
-# 
-# Top level modules:
-# 	MU0_Alu_Testbench
-# End time: 12:44:27 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:27 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
-# -- Compiling module MU0_Alu
-# 
-# Top level modules:
-# 	MU0_Alu
-# End time: 12:44:28 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:44:28 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
-# -- Compiling module MU0_Testbench
-# 
-# Top level modules:
-# 	MU0_Testbench
-# End time: 12:44:28 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex3.MU0_Mux12_Testbench GLIB.glbl 
-# Start time: 12:44:37 on Nov 21,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" in read mode.
-# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" - file open failed.
-# No such file or directory. (errno = ENOENT)
-# ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
-# No such file or directory. (errno = ENOENT)
-# Vopt Compiler exiting
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
-# Error loading design
-# End time: 12:44:39 on Nov 21,2025, Elapsed time: 0:00:02
-# Errors: 2, Warnings: 3
-# vsim -voptargs="+acc" Ex3.MU0_Mux16_Testbench GLIB.glbl 
-# Start time: 12:45:08 on Nov 21,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.MU0_Mux16_Testbench(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading GLIB.glbl(fast)
-add wave -position insertpoint  \
-sim:/MU0_Mux16_Testbench/A \
-sim:/MU0_Mux16_Testbench/B \
-sim:/MU0_Mux16_Testbench/S \
-sim:/MU0_Mux16_Testbench/Q
-run -all
-# ** Note: $stop    : ./src/Ex3/MU0_Mux16_Testbench.sv(81)
-#    Time: 500 ns  Iteration: 0  Instance: /MU0_Mux16_Testbench
-# Break in Module MU0_Mux16_Testbench at ./src/Ex3/MU0_Mux16_Testbench.sv line 81
-quit -sim
-# End time: 12:51:56 on Nov 21,2025, Elapsed time: 0:06:48
-# Errors: 0, Warnings: 2, Suppressed Warnings: 2
-# Deleting all library units
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:08 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:35:08 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:08 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:35:08 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:08 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:35:08 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:08 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:35:08 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:08 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:35:09 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:09 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:35:09 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:09 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:35:09 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:35:09 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-###### ./src/Ex3/MU0_Reg16_Testbench.sv(47): end
-# ** Error: (vlog-13069) ./src/Ex3/MU0_Reg16_Testbench.sv(47): near "end": syntax error, unexpected end, expecting ';'.
-# End time: 14:35:09 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0, Suppressed Warnings: 1
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074aaae1f10000054e".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24f00000551".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs00000007520f7f200000054f".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24d00000550".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:23 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:51:23 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:51:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:51:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:51:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:51:24 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:24 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:51:25 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:51:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:51:25 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-###### ./src/Ex3/MU0_Reg16_Testbench.sv(47): end
-# ** Error: (vlog-13069) ./src/Ex3/MU0_Reg16_Testbench.sv(47): near "end": syntax error, unexpected end, expecting ';'.
-# End time: 14:51:25 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0, Suppressed Warnings: 1
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074aaae1f10000054e".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24f00000551".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs00000007520f7f200000054f".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24d00000550".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:17 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:53:17 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:17 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:53:17 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:17 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:53:18 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:18 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:53:18 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:18 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:53:18 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:18 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:53:18 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:18 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:53:18 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:19 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 14:53:19 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:19 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 14:53:19 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:19 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 14:53:19 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:19 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 14:53:19 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:19 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 14:53:20 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:20 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-###### ./src/Ex3/MU0_Reg16.sv(38): Q <= 12'h0000;//Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge.  
-# ** Warning: ./src/Ex3/MU0_Reg16.sv(38): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
-###### ./src/Ex3/MU0_Reg16.sv(54): endmodule  
-# ** Error: (vlog-13069) ./src/Ex3/MU0_Reg16.sv(54): near "endmodule": syntax error, unexpected endmodule.
-# End time: 14:53:20 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 1
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074aaae1f10000054e".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24f00000551".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs00000007520f7f200000054f".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24d00000550".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:49 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:53:49 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:49 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:53:49 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:49 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:50 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:50 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:50 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:50 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:50 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 14:53:50 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:51 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 14:53:51 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:51 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 14:53:51 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:51 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 14:53:51 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:51 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 14:53:51 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:51 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-###### ./src/Ex3/MU0_Reg16.sv(38): Q <= 12'h0000;//Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge.  
-# ** Warning: ./src/Ex3/MU0_Reg16.sv(38): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
-# 
-# Top level modules:
-# 	MU0_Reg16
-# End time: 14:53:52 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:53:52 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
-# -- Compiling module MU0_Reg12
-###### ./src/Ex3/MU0_Reg12.sv(51): endmodule 
-# ** Error: (vlog-13069) ./src/Ex3/MU0_Reg12.sv(51): near "endmodule": syntax error, unexpected endmodule.
-# End time: 14:53:52 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074aaae1f10000054e".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24f00000551".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs00000007520f7f200000054f".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24d00000550".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:09 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:54:10 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:10 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:54:10 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:10 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:54:10 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:10 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:54:10 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:10 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:11 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:11 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:11 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:11 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:11 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 14:54:11 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:12 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 14:54:12 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:12 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 14:54:12 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:12 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-###### ./src/Ex3/MU0_Reg16.sv(38): Q <= 12'h0000;//Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge.  
-# ** Warning: ./src/Ex3/MU0_Reg16.sv(38): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
-# 
-# Top level modules:
-# 	MU0_Reg16
-# End time: 14:54:12 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:12 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
-# -- Compiling module MU0_Reg12
-# 
-# Top level modules:
-# 	MU0_Reg12
-# End time: 14:54:13 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:13 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
-# -- Compiling module MU0_Alu_Testbench
-# 
-# Top level modules:
-# 	MU0_Alu_Testbench
-# End time: 14:54:13 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:54:13 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
-# -- Compiling module MU0_Alu
-###### ./src/Ex3/MU0_Alu.sv(24):  /PC ignores msb 4 bits as PC is 12 bits, so [11:0] stored in PC.  
-# ** Error: (vlog-13069) ./src/Ex3/MU0_Alu.sv(24): near "/": syntax error, unexpected '/'.
-# End time: 14:54:13 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0
-# Deleting all library units
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs000000074aaae1f10000054e".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24f00000551".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs00000007520f7f200000054f".
-# Error 31: Unable to unlink file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/.nfs0000000751ffe24d00000550".
-# Error 133: Unable to remove directory "/home/q11304eg/Questa/COMP12111/Ex3".
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:00 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 14:55:00 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:00 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 14:55:00 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:00 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 14:55:00 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:00 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 14:55:00 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:00 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 14:55:01 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:01 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 14:55:01 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:01 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 14:55:01 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:01 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 14:55:01 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:01 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 14:55:01 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:01 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 14:55:02 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:02 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 14:55:02 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:02 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 14:55:02 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:02 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-###### ./src/Ex3/MU0_Reg16.sv(38): Q <= 12'h0000;//Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge.  
-# ** Warning: ./src/Ex3/MU0_Reg16.sv(38): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
-# 
-# Top level modules:
-# 	MU0_Reg16
-# End time: 14:55:03 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:03 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
-# -- Compiling module MU0_Reg12
-# 
-# Top level modules:
-# 	MU0_Reg12
-# End time: 14:55:03 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:03 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
-# -- Compiling module MU0_Alu_Testbench
-# 
-# Top level modules:
-# 	MU0_Alu_Testbench
-# End time: 14:55:03 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:03 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
-# -- Compiling module MU0_Alu
-# 
-# Top level modules:
-# 	MU0_Alu
-# End time: 14:55:03 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 14:55:03 on Nov 21,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
-# -- Compiling module MU0_Testbench
-# 
-# Top level modules:
-# 	MU0_Testbench
-# End time: 14:55:03 on Nov 21,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex3.MU0_Reg16_Testbench GLIB.glbl 
-# Start time: 14:55:15 on Nov 21,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Error: (vopt-7) Failed to open  file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" in read mode.
-# ** Warning: (vopt-56) Problem with optimized design dependency file "/home/q11304eg/Questa/COMP12111/Ex3/@_opt/_deps" - file open failed.
-# No such file or directory. (errno = ENOENT)
-# ** Fatal: (vopt-8) Problem while reading dependency file "_deps".
-# No such file or directory. (errno = ENOENT)
-# Vopt Compiler exiting
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=3.
-# Error loading design
-# End time: 14:55:16 on Nov 21,2025, Elapsed time: 0:00:01
-# Errors: 2, Warnings: 3
-# vsim -voptargs="+acc" Ex3.MU0_Reg16_Testbench GLIB.glbl 
-# Start time: 14:55:52 on Nov 21,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.MU0_Reg16_Testbench(fast)
+# Loading work.MU0_Testbench(fast)
+# Loading work.MU0(fast)
+# Loading work.MU0_Datapath(fast)
+# Loading work.MU0_Reg12(fast)
 # Loading work.MU0_Reg16(fast)
+# Loading work.MU0_Mux16(fast)
+# Loading work.MU0_Mux12(fast)
+# Loading work.MU0_Alu(fast)
+# Loading work.MU0_Flags(fast)
+# Loading work.MU0_Control(fast)
+# Loading unisims.AND4B3(fast)
+# Loading unisims.AND4B1(fast)
+# Loading unisims.AND4(fast)
+# Loading unisims.AND4B2(fast)
+# Loading unisims.BUF(fast)
+# Loading unisims.FDC(fast)
+# Loading unisims.AND2(fast)
+# Loading unisims.INV(fast)
+# Loading unisims.AND2B1(fast)
+# Loading unisims.OR4(fast)
+# Loading unisims.OR2B1(fast)
+# Loading unisims.OR2(fast)
+# Loading unisims.OR3(fast)
+# Loading work.MU0_Memory(fast)
 # Loading GLIB.glbl(fast)
-add wave -position insertpoint sim:/MU0_Reg16_Testbench/*
+# Loading unisims.AND3B2(fast)
+# Loading unisims.AND3B1(fast)
+# Loading unisims.AND3(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'A'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(19).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
+# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'B'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(20).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
+# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'Q'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(22).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
+add wave -position insertpoint sim:/MU0_Testbench/*
 run -all
-# ** Note: $stop    : ./src/Ex3/MU0_Reg16_Testbench.sv(94)
-#    Time: 600 ns  Iteration: 0  Instance: /MU0_Reg16_Testbench
-# Break in Module MU0_Reg16_Testbench at ./src/Ex3/MU0_Reg16_Testbench.sv line 94
-quit -sim
-# End time: 14:57:47 on Nov 21,2025, Elapsed time: 0:01:55
-# Errors: 0, Warnings: 2, Suppressed Warnings: 2
+# ** Note: $stop    : ./src/Ex3/MU0_Testbench.sv(102)
+#    Time: 4300 ns  Iteration: 0  Instance: /MU0_Testbench
+# Break in Module MU0_Testbench at ./src/Ex3/MU0_Testbench.sv line 102

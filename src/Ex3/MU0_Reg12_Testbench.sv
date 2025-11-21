@@ -41,17 +41,52 @@ $stop;      tells the simulator to stop
 */
 
 // Clk setup
-
+initial Clk = 1'b0; 
+always //Always do below code forever:
+begin
+#50 // 50 ns 
+Clk = ~ Clk; //Inverting the clock 
+end
+//Total period is 100 ns as 50 for -ve Clk and +ve Clk. 
 
 initial
 begin
 // Enter you stimulus below this line
 // -------------------------------------------------------
+// Testing all combinations for the inputs D, Reset, En and ouput Q. 
+//If Reset == 1, Q = 0
+//If Reset == 0 and En == 1, Q = D 
+//If Reset == 0 and En == 0 , Q = Q
 
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b1;
+//Q is expected to be 0. 
 
+#100
+    D = 16'haaa;
+	Reset = 1'b0;
+  	En = 1'b1;
+//Q expected to be D = 16'haaa
 
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b0;
+//Q expected to be 0 
 
+#100
+    D = 16'haaa;
+	Reset = 1'b0;
+  	En = 1'b0;
+//Expecting Q to be Q. So , Q = 0.     
 
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b1;
+//Expecting Q to reset to 0. 
 // -------------------------------------------------------
 // Please make sure your stimulus is above this line
 

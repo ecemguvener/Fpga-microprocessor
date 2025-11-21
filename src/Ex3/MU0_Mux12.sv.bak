@@ -30,6 +30,7 @@ begin
 case(S)
 1'b0: Q = A; // If S is logic 0 (false), Q is connected to A
 1'b1: Q = B; // If S is logic 1 (true), Q is connected to B.
+//default: Q = 12'hxxx; //Default set to unknown 
 
 endcase
 end

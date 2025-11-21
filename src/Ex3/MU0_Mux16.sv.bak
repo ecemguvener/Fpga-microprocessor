@@ -25,13 +25,13 @@ output logic  [15:0]  Q
 
 
 // Combinatorial logic for 2to1 multiplexor
-// S is select, A channel0, B channel1
 
 always_comb
 begin
 case(S)
 1'b0: Q = A; // If S is logic 0 (false), Q = A
 1'b1: Q = B; // If S is logic 1 (true), Q = B.
+//default: Q = 16'hxxxx; //Default set to unknown 
 
 endcase
 end

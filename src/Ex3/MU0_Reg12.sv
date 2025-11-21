@@ -25,15 +25,13 @@ output logic   [11:0] Q
 
 // behavioural code - clock driven
 
-always_ff@(posedge Reset, posedge Clk)
+always_ff@(posedge Clk, posedge Reset)
 //Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
 begin
 if (Reset)
-begin
 Q <= 12'h000; //When reset is high, Q reseted to 0(cleared).  
 //Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge. 
 //Looks at D, then updates Q from D's value. 
-end
 else if (En)//else not used as cannot assign the specific value of the clc which means the condition will happen every clock edge when reset = 0. 
 //When En == 0 (low), it keeps its previous value 0(no assignment)
 Q <= D;

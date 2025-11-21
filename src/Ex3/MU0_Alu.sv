@@ -37,9 +37,10 @@ begin
 case(M) 
 2'b00: Q = Y; 
 2'b01: Q = X + Y;
-2'b10: Q = X + 1;
+2'b10: Q = X + 1'b1;
 //2'b11: Q = X - Y instead using complement: Making the y negative and adding 2 numbers + 1. 
-2'b11: Q = X + ~Y + 1;
+2'b11: Q = X + ~Y + 1'b1;
+default: Q = 16'hxxxx;
 endcase
 end
 endmodule 
