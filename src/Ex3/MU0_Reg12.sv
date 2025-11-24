@@ -30,7 +30,7 @@ output logic   [11:0] Q
 //If Reset == 0 and En == 1, Q = D 
 //If Reset == 0 and En == 0 , Q = Q 
 
-always_ff @(posedge Clk or posedge Reset)
+always_ff @(posedge Clk, posedge Reset)
 //Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
 begin
 if (Reset)
@@ -41,7 +41,7 @@ else if (En)//else not used as cannot assign the specific value of the clk which
 //When En == 0 (low), it keeps its previous value 0(no assignment)
 Q <= D;
 else 
-	Q<= Q; //When En == 0 (low), it keeps its previous value, Q= Q. 
+Q <= Q; //When En == 0 (low), it keeps its previous value, Q= Q. 
 end
 endmodule 
 

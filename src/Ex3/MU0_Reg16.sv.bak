@@ -7,7 +7,8 @@
 //
 // Comments:
 //
-// 16-bit Register implementation using behavioural code - clock driven - Asyncronous reset which uses Reset ,Clk, En, D and Q. 
+// Functionaity: 16-bit Register implementation using behavioural code - clock driven - Asyncronous reset which uses Reset ,Clk, En, D and Q. 
+// Modifications: Behavioural code for clock and reset 
 // Version Nov 2025 - Last update November 2025 by ECEM GUVENER
 
 // Do not touch the following line it is required for simulation 
@@ -30,8 +31,8 @@ output logic  [15:0] Q
 //If Reset == 0 and En == 0 , Q = Q 
 
 
-always_ff @(posedge Clk or posedge Reset)
-			//Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
+always_ff @(posedge Clk or posedge Reset) //Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
+			
 begin
 if (Reset)
 Q <= 16'h0000;//Non blocking assignment used as register to update at the same time on the clock edge, using the old values before the edge.  

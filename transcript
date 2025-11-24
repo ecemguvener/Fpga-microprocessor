@@ -18,709 +18,176 @@
 # /home/q11304eg/Questa/COMP12111
 # .main_pane
 # fpgaLoad
-# after#478
+# after#505
 # Info: Startup continues, no compilation required.
 # Deleting all library units
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:10:59 on Nov 24,2025
+# Start time: 12:48:16 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
 # -- Compiling module MU0_Memory
 # 
 # Top level modules:
 # 	MU0_Memory
-# End time: 09:10:59 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:16 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:00 on Nov 24,2025
+# Start time: 12:48:16 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
 # -- Compiling module MU0_Control
 # 
 # Top level modules:
 # 	MU0_Control
-# End time: 09:11:00 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:16 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:00 on Nov 24,2025
+# Start time: 12:48:17 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
 # -- Compiling module MU0_Mux16
 # 
 # Top level modules:
 # 	MU0_Mux16
-# End time: 09:11:00 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:17 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:00 on Nov 24,2025
+# Start time: 12:48:17 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
 # -- Compiling module MU0
 # 
 # Top level modules:
 # 	MU0
-# End time: 09:11:01 on Nov 24,2025, Elapsed time: 0:00:01
+# End time: 12:48:18 on Nov 24,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:01 on Nov 24,2025
+# Start time: 12:48:18 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
 # -- Compiling module MU0_Flags
 # 
 # Top level modules:
 # 	MU0_Flags
-# End time: 09:11:01 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:18 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:01 on Nov 24,2025
+# Start time: 12:48:18 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
 # -- Compiling module MU0_Board
 # 
 # Top level modules:
 # 	MU0_Board
-# End time: 09:11:01 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:18 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:01 on Nov 24,2025
+# Start time: 12:48:19 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
 # -- Compiling module MU0_Mux12_Testbench
 # 
 # Top level modules:
 # 	MU0_Mux12_Testbench
-# End time: 09:11:01 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:19 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:02 on Nov 24,2025
+# Start time: 12:48:19 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
 # -- Compiling module MU0_Reg16_Testbench
 # 
 # Top level modules:
 # 	MU0_Reg16_Testbench
-# End time: 09:11:02 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:19 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:02 on Nov 24,2025
+# Start time: 12:48:19 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
 # -- Compiling module MU0_Datapath
 # 
 # Top level modules:
 # 	MU0_Datapath
-# End time: 09:11:02 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:19 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:02 on Nov 24,2025
+# Start time: 12:48:19 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
 # -- Compiling module MU0_Mux12
 # 
 # Top level modules:
 # 	MU0_Mux12
-# End time: 09:11:03 on Nov 24,2025, Elapsed time: 0:00:01
+# End time: 12:48:20 on Nov 24,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:03 on Nov 24,2025
+# Start time: 12:48:20 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
 # -- Compiling module MU0_Mux16_Testbench
 # 
 # Top level modules:
 # 	MU0_Mux16_Testbench
-# End time: 09:11:04 on Nov 24,2025, Elapsed time: 0:00:01
+# End time: 12:48:20 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:04 on Nov 24,2025
+# Start time: 12:48:20 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
 # -- Compiling module MU0_Reg12_Testbench
 # 
 # Top level modules:
 # 	MU0_Reg12_Testbench
-# End time: 09:11:04 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:20 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:04 on Nov 24,2025
+# Start time: 12:48:20 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
 # -- Compiling module MU0_Reg16
 # 
 # Top level modules:
 # 	MU0_Reg16
-# End time: 09:11:04 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:21 on Nov 24,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:04 on Nov 24,2025
+# Start time: 12:48:21 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
 # -- Compiling module MU0_Reg12
 # 
 # Top level modules:
 # 	MU0_Reg12
-# End time: 09:11:05 on Nov 24,2025, Elapsed time: 0:00:01
+# End time: 12:48:21 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:05 on Nov 24,2025
+# Start time: 12:48:21 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
 # -- Compiling module MU0_Alu_Testbench
 # 
 # Top level modules:
 # 	MU0_Alu_Testbench
-# End time: 09:11:05 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:21 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:05 on Nov 24,2025
+# Start time: 12:48:22 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
 # -- Compiling module MU0_Alu
 # 
 # Top level modules:
 # 	MU0_Alu
-# End time: 09:11:06 on Nov 24,2025, Elapsed time: 0:00:01
+# End time: 12:48:22 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:11:06 on Nov 24,2025
+# Start time: 12:48:22 on Nov 24,2025
 # vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
 # -- Compiling module MU0_Testbench
 # 
 # Top level modules:
 # 	MU0_Testbench
-# End time: 09:11:06 on Nov 24,2025, Elapsed time: 0:00:00
+# End time: 12:48:22 on Nov 24,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex3.MU0_Testbench GLIB.glbl 
-# Start time: 09:12:12 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-###### ./src/Ex3/MU0_Testbench.sv(43): MU0 MU01 (
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2685) [TFMPC] - Too few port connections for 'MU01'.  Expected 12, found 7.
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'regC'.
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'cc'.
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'fetch'.
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'srcC'.
-# ** Warning: ./src/Ex3/MU0_Testbench.sv(43): (vopt-2718) [TFMPC] - Missing connection for port 'Rd'.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=8.
-# Loading sv_std.std
-# Loading work.MU0_Testbench(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'A'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(19).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'B'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(20).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'Q'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(22).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-add wave -position insertpoint  \
-sim:/MU0_Testbench/Clk \
-sim:/MU0_Testbench/Reset \
-sim:/MU0_Testbench/Din \
-sim:/MU0_Testbench/Wr \
-sim:/MU0_Testbench/Address \
-sim:/MU0_Testbench/Dout \
-sim:/MU0_Testbench/Halted
-# End time: 09:12:32 on Nov 24,2025, Elapsed time: 0:00:20
-# Errors: 0, Warnings: 11, Suppressed Warnings: 2
-# vsim -voptargs="+acc" Ex3.MU0_Testbench GLIB.glbl 
-# Start time: 09:12:32 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-8009) Loading existing optimized design _opt
-# Loading sv_std.std
-# Loading work.MU0_Testbench(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'A'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(19).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'B'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(20).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-# ** Warning: (vsim-3015) [PCDPC] - Port size (12) does not match connection size (16) for port 'Q'. The port definition is at: ./src/Ex3/MU0_Mux12.sv(22).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Testbench/MU01/Datapath/YMux File: ./src/Ex3/MU0_Datapath.sv Line: 73
-add wave -position insertpoint  \
-sim:/MU0_Testbench/Clk \
-sim:/MU0_Testbench/Reset \
-sim:/MU0_Testbench/Din \
-sim:/MU0_Testbench/Wr \
-sim:/MU0_Testbench/Address \
-sim:/MU0_Testbench/Dout \
-sim:/MU0_Testbench/Halted
-run -all
-# ** Note: $stop    : ./src/Ex3/MU0_Testbench.sv(102)
-#    Time: 4300 ns  Iteration: 0  Instance: /MU0_Testbench
-# Break in Module MU0_Testbench at ./src/Ex3/MU0_Testbench.sv line 102
-# Deleting all library units
-# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is q11304eg@e-c11kilf16042.
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:15 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Memory.sv 
-# -- Compiling module MU0_Memory
-# 
-# Top level modules:
-# 	MU0_Memory
-# End time: 09:37:15 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:15 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Control.sv 
-# -- Compiling module MU0_Control
-# 
-# Top level modules:
-# 	MU0_Control
-# End time: 09:37:16 on Nov 24,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:16 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16.sv 
-# -- Compiling module MU0_Mux16
-# 
-# Top level modules:
-# 	MU0_Mux16
-# End time: 09:37:16 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:16 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0.sv 
-# -- Compiling module MU0
-# 
-# Top level modules:
-# 	MU0
-# End time: 09:37:16 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:17 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Flags.sv 
-# -- Compiling module MU0_Flags
-# 
-# Top level modules:
-# 	MU0_Flags
-# End time: 09:37:17 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:17 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Board.sv 
-# -- Compiling module MU0_Board
-# 
-# Top level modules:
-# 	MU0_Board
-# End time: 09:37:17 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:17 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12_Testbench.sv 
-# -- Compiling module MU0_Mux12_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux12_Testbench
-# End time: 09:37:17 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:17 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16_Testbench.sv 
-# -- Compiling module MU0_Reg16_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg16_Testbench
-# End time: 09:37:18 on Nov 24,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:18 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Datapath.sv 
-# -- Compiling module MU0_Datapath
-# 
-# Top level modules:
-# 	MU0_Datapath
-# End time: 09:37:18 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:18 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux12.sv 
-# -- Compiling module MU0_Mux12
-# 
-# Top level modules:
-# 	MU0_Mux12
-# End time: 09:37:18 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:18 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Mux16_Testbench.sv 
-# -- Compiling module MU0_Mux16_Testbench
-# 
-# Top level modules:
-# 	MU0_Mux16_Testbench
-# End time: 09:37:19 on Nov 24,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:19 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12_Testbench.sv 
-# -- Compiling module MU0_Reg12_Testbench
-# 
-# Top level modules:
-# 	MU0_Reg12_Testbench
-# End time: 09:37:19 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:19 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg16.sv 
-# -- Compiling module MU0_Reg16
-# 
-# Top level modules:
-# 	MU0_Reg16
-# End time: 09:37:19 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:19 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Reg12.sv 
-# -- Compiling module MU0_Reg12
-# 
-# Top level modules:
-# 	MU0_Reg12
-# End time: 09:37:19 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:20 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu_Testbench.sv 
-# -- Compiling module MU0_Alu_Testbench
-# 
-# Top level modules:
-# 	MU0_Alu_Testbench
-# End time: 09:37:20 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:20 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Alu.sv 
-# -- Compiling module MU0_Alu
-# 
-# Top level modules:
-# 	MU0_Alu
-# End time: 09:37:20 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 09:37:20 on Nov 24,2025
-# vlog -reportprogress 300 -lint -cover bcsxf ./src/Ex3/MU0_Testbench.sv 
-# -- Compiling module MU0_Testbench
-# 
-# Top level modules:
-# 	MU0_Testbench
-# End time: 09:37:20 on Nov 24,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0, Suppressed Warnings: 1
-# End time: 09:37:30 on Nov 24,2025, Elapsed time: 0:24:58
-# Errors: 0, Warnings: 3
-# vsim -voptargs="+acc" Ex3.MU0_Testbench GLIB.glbl 
-# Start time: 09:37:30 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.MU0_Testbench(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-add wave -position insertpoint  \
-sim:/MU0_Testbench/Clk \
-sim:/MU0_Testbench/Reset \
-sim:/MU0_Testbench/Din \
-sim:/MU0_Testbench/Wr \
-sim:/MU0_Testbench/Address \
-sim:/MU0_Testbench/Dout \
-sim:/MU0_Testbench/Halted
-run -all
-# ** Note: $stop    : ./src/Ex3/MU0_Testbench.sv(102)
-#    Time: 4300 ns  Iteration: 0  Instance: /MU0_Testbench
-# Break in Module MU0_Testbench at ./src/Ex3/MU0_Testbench.sv line 102
-# End time: 09:41:08 on Nov 24,2025, Elapsed time: 0:03:38
-# Errors: 0, Warnings: 2
-# vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib -L Ex1 
-# Start time: 09:41:08 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
-# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.MU0_Board(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-# End time: 09:41:22 on Nov 24,2025, Elapsed time: 0:00:14
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib -L Ex1 
-# Start time: 09:41:34 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-8009) Loading existing optimized design _opt1
-# Loading sv_std.std
-# Loading work.MU0_Board(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-# End time: 09:41:42 on Nov 24,2025, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib 
-# Start time: 09:43:30 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vopt-143) Recognized 2 FSMs in module "AckieV2(fast)".
-# ** Note: (vopt-143) Recognized 2 FSMs in module "Uart_S7(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Keyboard(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Segments_Scan(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "Board_reset(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading sv_std.std
-# Loading work.MU0_Board(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-# End time: 09:47:02 on Nov 24,2025, Elapsed time: 0:03:32
-# Errors: 0, Warnings: 2, Suppressed Warnings: 1
-# vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib 
-# Start time: 09:47:02 on Nov 24,2025
-# Loading libssl.so
-# ** Note: (vsim-8009) Loading existing optimized design _opt2
-# Loading sv_std.std
-# Loading work.MU0_Board(fast)
-# Loading BoardLib.BoardV3(fast)
-# Loading BoardLib.Board_reset(fast)
-# Loading unisims.ICAPE2(fast)
-# Loading unisims.SIM_CONFIGE2(fast)
-# Loading BoardLib.Clocks(fast)
-# Loading BoardLib.Keyboard(fast)
-# Loading BoardLib.Segments_Scan(fast)
-# Loading BoardLib.Uart_S7(fast)
-# Loading BoardLib.AckieV2(fast)
-# Loading work.MU0(fast)
-# Loading work.MU0_Datapath(fast)
-# Loading work.MU0_Reg12(fast)
-# Loading work.MU0_Reg16(fast)
-# Loading work.MU0_Mux16(fast)
-# Loading work.MU0_Mux12(fast)
-# Loading work.MU0_Alu(fast)
-# Loading work.MU0_Flags(fast)
-# Loading work.MU0_Control(fast)
-# Loading unisims.AND4B3(fast)
-# Loading unisims.AND4B1(fast)
-# Loading unisims.AND4(fast)
-# Loading unisims.AND4B2(fast)
-# Loading unisims.BUF(fast)
-# Loading unisims.FDC(fast)
-# Loading unisims.AND2(fast)
-# Loading unisims.INV(fast)
-# Loading unisims.AND2B1(fast)
-# Loading unisims.OR4(fast)
-# Loading unisims.OR2B1(fast)
-# Loading unisims.OR2(fast)
-# Loading unisims.OR3(fast)
-# Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
-# Loading GLIB.glbl(fast)
-# Loading unisims.AND3B2(fast)
-# Loading unisims.AND3B1(fast)
-# Loading unisims.AND3(fast)
-run -over

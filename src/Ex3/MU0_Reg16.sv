@@ -31,7 +31,7 @@ output logic  [15:0] Q
 //If Reset == 0 and En == 0 , Q = Q 
 
 
-always_ff @(posedge Clk or posedge Reset) //Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
+always_ff @(posedge Clk, posedge Reset) //Asyncronous reset applied only to reset, all other operations still clocked. Meaning if reset goes from 0 to 1 anytime betwen clock edges, reset is performed(Not dependant to clock.)
 			
 begin
 if (Reset)

@@ -5,7 +5,7 @@
 //
 // Comments:
 //Functionality: Implementation of the ALU with all operations with 2 bits which corresponds to 4 different operations seen below. 
-//Modifications:  Behavioural description for the ALU.
+//Modifications: Behavioural description for the ALU.
 //Last updated November 2025 by ECEM GUVENER
 
 

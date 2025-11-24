@@ -16,7 +16,7 @@
 
 module MU0_Alu (
                input  logic  [15:0]  X, //Input from XMux(ACCReg) which is 16 bits 
-               input  logic  [15:0]  Y, // Input from YMux(PCReg)
+               input  logic  [15:0]  Y, //Input from YMux(PCReg)
                input  logic  [1:0]   M, //Control  bit signal that ALU depends on which is a signal that identifies the operation required from ALU. 
                output logic  [15:0]  Q //Connected to Xmux and AddrMux. The result produced by the operation defined by M on the inputs X and Y
 	       );

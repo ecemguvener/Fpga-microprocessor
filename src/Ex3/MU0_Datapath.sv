@@ -7,9 +7,9 @@
 // Use the names used in the lab instructions.
 //
 // Comments:
-// This code implements connecting the MU0 components together by instantiating. 
+// Functionality: This code implements connecting the MU0 components together by instantiating. 
+// Modification: Added(connected) the components of MU0 registers, MU0 multiplexors, MU0 ALU and MU0 Flag. 
 // Last updated November 2025 by ECEM GUVENER. 
-//
 
 
 
