@@ -62,15 +62,16 @@ MU0_Reg16 IRReg (.D(Din[15:0]), .Clk(Clk), .Reset(Reset), .En(IR_En), .Q(IR[15:0
 
 // MU0 multiplexors
 
-MU0_Mux16 XMux (.A(Acc[15:0]), .B({4'b0000, PC[11:0]}), .S(X_sel), .Q(X) );
+MU0_Mux16 XMux (.A(Acc[15:0]), .B({4'b0000, PC[11:0]}), .S(X_sel), .Q(X));
 // 0 -> A acc
 // 1 -> B pc
-//MAking the input B 16 bits as its org 12 bits. Adding 4 0s to MSB. 
+//Making the input B 16 bits as its org 12 bits. Adding 4 0s to MSB. 
+
 MU0_Mux12 AddrMux (.A(PC[11:0]), .B(IR[11:0]), .S(Addr_sel), .Q(Address[11:0]) );
 // 0 -> A pc 
 // 1 -> B IR
 
-MU0_Mux12 YMux (.A(Din[15:0]), .B(IR[15:0]), .S(Y_sel), .Q(Y[15:0]) );
+MU0_Mux16 YMux (.A(Din[15:0]), .B(IR[15:0]), .S(Y_sel), .Q(Y[15:0]) );
 // 0 -> A Din
 // 1 -> B IR
 

@@ -99,9 +99,6 @@ Reset = 1'b0; // Reset going back low.
 
 #4000 // 40 clock cycles
 
-
-
-
 #100 $stop(); // stop the simulation - could tie this to the Halted signal going high
 end
  

@@ -53,41 +53,40 @@ initial
 begin
 // Enter you stimulus below this line
 // -------------------------------------------------------
-// 3 values for control signal, 2 for each signal. 
-    A = 12'hxxx; // Unknown mode
-    B = 12'hxxx; 
-    S = 1'bx;
-//Q is expected to X 
+// Testing all combinations for the inputs D, Reset, En and ouput Q. 
+//If Reset == 1, Q = 0
+//If Reset == 0 and En == 1, Q = D 
+//If Reset == 0 and En == 0 , Q = Q
 
-#100 //100 ns
- 	A = 12'haaa;  
-    B = 12'hbbb; 
-    S = 1'b0;
-    // Expect Q = A
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b1;
+//Q is expected to be 0. 
 
-#100 //100 ns
- 	A = 12'haaa;  
-    B = 12'hbbb; 
-    S = 1'b1;
-    // Expect Q = B
+#100
+    D = 16'haaa;
+	Reset = 1'b0;
+  	En = 1'b1;
+//Q expected to be D = 16'haaa
 
-#100 //100 ns
- 	A = 12'hxxx; 
-    B = 12'hbbb; 
-    S = 1'b1;
-    // Expect Q = B
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b0;
+//Q expected to be 0 
 
-#100 //100 ns
- 	A = 12'hxxx;  
-    B = 12'hbbb; 
-    S = 1'b0;
-    // Expect Q = A
+#100
+    D = 16'haaa;
+	Reset = 1'b0;
+  	En = 1'b0;
+//Expecting Q to be Q. So , Q = 0.     
 
-
-
-
-
-
+#100
+    D = 16'haaa;
+	Reset = 1'b1;
+  	En = 1'b1;
+//Expecting Q to reset to 0. 
 // -------------------------------------------------------
 // Please make sure your stimulus is above this line
 

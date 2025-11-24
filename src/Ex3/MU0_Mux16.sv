@@ -7,7 +7,8 @@
 //
 // Comments:
 //
-// Below code is the implementation of the 2-to-1 16-bit MUX implementation via using behavioural -> always_comb. Implementing the logic of Q with A, B and S. 
+// Functionality: Below code is the implementation of the 2-to-1 16-bit MUX implementation via using behavioural -> always_comb. Implementing the logic of Q with A, B and S. 
+// Modifications: Added combinatorial logic for 2to1 multiplexor by using the inputs A, B. 
 // Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 // Do not touch the following line it is required for simulation 

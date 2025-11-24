@@ -6,7 +6,8 @@
 // Need to complete the test stimulus.
 //
 // Comments:
-// This is for testing ~ Testbench for the 16 bit register. It is to see if/how the output Q changes with various different inputs D, Reset, En and ouput Q. 
+// Functionality: This is for testing ~ Testbench for the 16 bit register. It is to see if how the output Q changes with various different inputs D, Reset, En. 
+// Modifications: Added various different testing for different combinations of inputs D, Reset, En and ouput Q. 
 // Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 // Do not touch the following lines as they required for simulation 

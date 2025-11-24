@@ -6,13 +6,9 @@
 // Need to complete the test stimulus.
 //
 // Comments:
-//
-//
-//
-
-
-
-//INcomplete
+// Functionality: This is for testing ~ Testbench for the MU0 processor by instantiating the MU0 processor and it's memory.  
+// Modifications: Added testbench which drives the clock and reset signals.
+// Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 
 

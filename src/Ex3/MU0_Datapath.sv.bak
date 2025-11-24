@@ -47,10 +47,10 @@ logic [15:0] ALU;
 
 //MU0 registers
 //Connecting the inputs from ALU, clock reset, pc_en signal. The conetnt inside PC is updated depending on the signals mentioned:
-MU0_Reg12 PCReg (.D(ALU[11:0]), .Clk(Clk), .Reset(Reset), .En(En), .Q(PC) );
+MU0_Reg12 PCReg (.D(ALU[11:0]), .Clk(Clk), .Reset(Reset), .En(PC_En), .Q(PC[11:0]) );
 
 //Connecting the inputs from ALU, clock reset, pc_en signal. The content inside Acc is updated depending on signals mentioned. 
-MU0_Reg16 AccReg (.D(ALU[15:0]), .Clk(Clk), .Reset(Reset), .En(Acc_En), .Q(Acc[15:0])); // Getting from Top instiatintion from the 16 bit register file. 
+MU0_Reg16 ACCReg (.D(ALU[15:0]), .Clk(Clk), .Reset(Reset), .En(Acc_En), .Q(Acc[15:0])); // Getting from Top instiatintion from the 16 bit register file. 
 
 //D input
 //Q output
@@ -65,7 +65,7 @@ MU0_Reg16 IRReg (.D(Din[15:0]), .Clk(Clk), .Reset(Reset), .En(IR_En), .Q(IR[15:0
 MU0_Mux16 XMux (.A(Acc[15:0]), .B({4'b0000, PC[11:0]}), .S(X_sel), .Q(X) );
 // 0 -> A acc
 // 1 -> B pc
-
+//MAking the input B 16 bits as its org 12 bits. Adding 4 0s to MSB. 
 MU0_Mux12 AddrMux (.A(PC[11:0]), .B(IR[11:0]), .S(Addr_sel), .Q(Address[11:0]) );
 // 0 -> A pc 
 // 1 -> B IR

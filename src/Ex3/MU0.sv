@@ -9,10 +9,6 @@
 
 
 
-//Completed design 
-
-
-
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps 
 

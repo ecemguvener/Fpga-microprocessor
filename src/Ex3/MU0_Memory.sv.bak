@@ -7,6 +7,13 @@
 // Address range 12'hFEE to 12'hFFF are address decoded registers to give access to the
 // 1st year engineering lab board peripherals
 
+
+
+
+//Complete
+
+
+
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
  

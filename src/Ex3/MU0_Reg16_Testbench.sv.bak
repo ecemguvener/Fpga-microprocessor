@@ -43,7 +43,7 @@ initial Clk = 1'b0;
 always //Always do below code forever:
 begin
 #50 // 50 ns 
-Clk = ~ Clk//Inverting the clock 
+Clk = ~ Clk; //Inverting the clock 
 end
 //Total period is 100 ns as 50 for -ve Clk and +ve Clk. 
 

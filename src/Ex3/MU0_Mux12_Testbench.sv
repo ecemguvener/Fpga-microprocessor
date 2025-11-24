@@ -6,7 +6,8 @@
 // Need to complete the test stimulus.
 //
 // Comments:
-// This is for testing ~ Testbench for the 2-to-1 12-bit MUX. This is where the testing for 2-to-1 12-bit MUX implementation getting tested to see if the output Q changes with various different S, A and B values. 
+// Functionality: This is for testing ~ Testbench for the 2-to-1 12-bit MUX. This is where the testing for 2-to-1 12-bit MUX implementation getting tested to see if the output Q changes with various different S, A and B values. 
+// Modifications: Added various different testing for different combinations of A, B and the control signal S. 
 // Version Nov 2025 / Last updated November 2025 by Ecem Guvener.
 
 // Do not touch the following lines as they required for simulation 
