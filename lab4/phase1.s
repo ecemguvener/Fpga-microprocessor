@@ -39,7 +39,7 @@ RIGHT
     LDA GREEN
     STA TRAFFIC
 
-RDL
+RDL ;Delays for right user key inputs 
     LDA DEL
 RDL2
     SUB ONE
@@ -51,7 +51,7 @@ WRONG
     LDA AMBER
     STA TRAFFIC
 
-WDL
+WDL ; Delays for wrong key
     LDA DEL
 WDL2
     SUB ONE
