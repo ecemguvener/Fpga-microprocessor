@@ -1,0 +1,96 @@
+KMD
+00000000:       ; TRAFFIC EQU &FFF      ; traffic lights on the board
+00000000:       ; KEYPAD  EQU &FF2      ; keypad buttons
+00000000:       ; 
+00000000:       ; ORG &000
+00000000: 4010  ; JMP START             ; jump to the start of the program
+00000001:       ; 
+00000010:       ; ORG &010
+00000010:       ; START
+00000010:       ;     ; turn on the RED light
+00000010: 0103  ;     LDA RED
+00000011: 1FFF  ;     STA TRAFFIC
+00000012:       ; 
+00000012:       ;     ; wait a little so the player sees it
+00000012:       ; D1
+00000012: 0102  ;     LDA DEL
+00000013:       ; D1L
+00000013: 3101  ;     SUB ONE
+00000014: 6013  ;     JNE D1L
+00000015:       ; 
+00000015:       ;     ; turn the lights off
+00000015: 0100  ;     LDA ZERO
+00000016: 1FFF  ;     STA TRAFFIC
+00000017:       ; 
+00000017:       ;     ; wait until the player presses ANY key
+00000017:       ; WAIT
+00000017: 0FF2  ;     LDA KEYPAD        ; read keypad
+00000018: 3100  ;     SUB ZERO          ; check if it’s not zero
+00000019: 601B  ;     JNE CHECK         ; if a key is pressed → go check it
+0000001A: 4017  ;     JMP WAIT          ; otherwise keep waiting
+0000001B:       ; 
+0000001B:       ; CHECK
+0000001B:       ;     ; check if the key pressed is the correct one
+0000001B: 3106  ;     SUB CORRECTKEY
+0000001C: 6024  ;     JNE WRONG         ; if not equal → wrong key
+0000001D: 401E  ;     JMP RIGHT         ; otherwise → correct key
+0000001E:       ; 
+0000001E:       ; RIGHT
+0000001E:       ;     ; flash green to show the pressed key is correct, yayyy
+0000001E: 0104  ;     LDA GREEN
+0000001F: 1FFF  ;     STA TRAFFIC
+00000020:       ; 
+00000020:       ; RDL
+00000020: 0102  ;     LDA DEL
+00000021:       ; RDL2
+00000021: 3101  ;     SUB ONE
+00000022: 6021  ;     JNE RDL2          ; small delay for flash
+00000023: 4010  ;     JMP START         ; start again going back to the start by looping back 
+00000024:       ; 
+00000024:       ; WRONG
+00000024:       ;     ; flash amber to show the pressed key is wrong!!
+00000024: 0105  ;     LDA AMBER
+00000025: 1FFF  ;     STA TRAFFIC
+00000026:       ; 
+00000026:       ; WDL
+00000026: 0102  ;     LDA DEL
+00000027:       ; WDL2
+00000027: 3101  ;     SUB ONE
+00000028: 6027  ;     JNE WDL2          ; small delay for flash
+00000029: 4010  ;     JMP START         ; restart game
+0000002A:       ; 
+00000100:       ; ORG &100
+00000100: 0000  ; ZERO        DEFW 0
+00000101: 0001  ; ONE         DEFW 1
+00000102: 00FF  ; DEL         DEFW &00FF     ; delay length
+00000103:       ; 
+00000103: 0080  ; RED         DEFW &0080     ; red light pattern
+00000104: 0020  ; GREEN       DEFW &0020     ; green light pattern
+00000105: 0040  ; AMBER       DEFW &0040     ; amber light pattern
+00000106:       ; 
+00000106:       ; ; change this to the REAL keypad value you want
+00000106:       ; ; press a key → look at KEYPAD in Bennett → put value here
+00000106: 0002  ; CORRECTKEY  DEFW &0002     ; example: key “1”
+00000107:       ; 
+
+Symbol Table: Labels
+: TRAFFIC                           00000FFF  Value
+: KEYPAD                            00000FF2  Value
+: START                             00000010  Local --
+: D1                                00000012  Local --
+: D1L                               00000013  Local --
+: WAIT                              00000017  Local --
+: CHECK                             0000001B  Local --
+: RIGHT                             0000001E  Local --
+: RDL                               00000020  Local --
+: RDL2                              00000021  Local --
+: WRONG                             00000024  Local --
+: WDL                               00000026  Local --
+: WDL2                              00000027  Local --
+: ZERO                              00000100  Local --
+: ONE                               00000101  Local --
+: DEL                               00000102  Local --
+: RED                               00000103  Local --
+: GREEN                             00000104  Local --
+: AMBER                             00000105  Local --
+: CORRECTKEY                        00000106  Local --

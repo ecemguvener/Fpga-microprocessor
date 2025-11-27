@@ -12,7 +12,7 @@
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Control.sv
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Datapath.sv
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Flags.sv
- read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Memory.sv
+ read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Memory(1).sv
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Mux12.sv
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Mux16.sv
  read_verilog /home/q11304eg/Questa/COMP12111/src/Ex3/MU0_Reg12.sv

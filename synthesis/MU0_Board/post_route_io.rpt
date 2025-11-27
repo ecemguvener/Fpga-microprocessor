@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version              : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date                      : Mon Nov 24 09:42:41 2025
-| Host                      : e-c11kilf16042 running 64-bit Ubuntu 24.04.3 LTS
+| Date                      : Thu Nov 27 12:02:54 2025
+| Host                      : e-c11kilf16022 running 64-bit Ubuntu 24.04.3 LTS
 | Command                   : report_io -file post_route_io.rpt
 | Design                    : MU0_Board
 | Device                    : xc7s25
