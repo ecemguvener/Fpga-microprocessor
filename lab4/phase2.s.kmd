@@ -1,0 +1,135 @@
+KMD
+00000000:       ; TRAFFIC EQU &FFF      ; traffic lights on the board
+00000000:       ; KEYPAD  EQU &FF2      ; keypad buttons
+00000000:       ; BUZZER  EQU &FFD      ; buzzer control
+00000000:       ; BUSY    EQU &FF3      ; buzzer busy flag
+00000000:       ; 
+00000000:       ; ORG &000
+00000000: 4010  ; JMP START             ; jump to the start of the program
+00000001:       ; 
+00000010:       ; ORG &010
+00000010:       ; START
+00000010:       ;     ; turn on the RED light
+00000010: 0103  ;     LDA RED
+00000011: 1FFF  ;     STA TRAFFIC
+00000012:       ; 
+00000012:       ;     ; wait a little so the player sees it
+00000012:       ; D1
+00000012: 0102  ;     LDA DEL
+00000013:       ; D1L
+00000013: 3101  ;     SUB ONE
+00000014: 6013  ;     JNE D1L
+00000015:       ; 
+00000015:       ;     ; turn the lights off
+00000015: 0100  ;     LDA ZERO
+00000016: 1FFF  ;     STA TRAFFIC
+00000017:       ; 
+00000017:       ;     ; wait until the player presses ANY key
+00000017:       ; WAIT
+00000017: 0FF2  ;     LDA KEYPAD        ; read keypad
+00000018: 3100  ;     SUB ZERO          ; check if it's not zero
+00000019: 601B  ;     JNE CHECK         ; if a key is pressed → go check it
+0000001A: 4017  ;     JMP WAIT          ; otherwise keep waiting
+0000001B:       ; 
+0000001B:       ; CHECK
+0000001B:       ;     ; check if the key pressed is the correct one
+0000001B: 3108  ;     SUB CORRECTKEY
+0000001C: 602C  ;     JNE WRONG         ; if not equal → wrong key
+0000001D: 401E  ;     JMP RIGHT         ; otherwise → correct key
+0000001E:       ; 
+0000001E:       ; RIGHT
+0000001E:       ;     ; flash green to show the pressed key is correct, yayyy
+0000001E: 0104  ;     LDA GREEN
+0000001F: 1FFF  ;     STA TRAFFIC
+00000020:       ; 
+00000020:       ;     ; play winning beep
+00000020:       ; WINBEEP_WAIT
+00000020: 0FF3  ;     LDA BUSY          ; wait until buzzer not busy
+00000021: 3100  ;     SUB ZERO
+00000022: 6020  ;     JNE WINBEEP_WAIT
+00000023: 0106  ;     LDA WINBEEP       ; load winning sound
+00000024: 1FFD  ;     STA BUZZER        ; play it
+00000025:       ; WINPLAY
+00000025: 0FF3  ;     LDA BUSY          ; wait for buzzer to finish
+00000026: 3100  ;     SUB ZERO
+00000027: 6025  ;     JNE WINPLAY
+00000028:       ; 
+00000028:       ; RDL ;Delays for right user key inputs 
+00000028: 0102  ;     LDA DEL
+00000029:       ; RDL2
+00000029: 3101  ;     SUB ONE
+0000002A: 6029  ;     JNE RDL2          ; small delay for flash
+0000002B: 4010  ;     JMP START         ; start again going back to the start by looping back 
+0000002C:       ; 
+0000002C:       ; WRONG
+0000002C:       ;     ; flash amber to show the pressed key is wrong!!
+0000002C: 0105  ;     LDA AMBER
+0000002D: 1FFF  ;     STA TRAFFIC
+0000002E:       ; 
+0000002E:       ;     ; play fail beep
+0000002E:       ; FAIL_WAIT
+0000002E: 0FF3  ;     LDA BUSY          ; wait until buzzer ready
+0000002F: 3100  ;     SUB ZERO
+00000030: 602E  ;     JNE FAIL_WAIT
+00000031: 0107  ;     LDA FAILBEEP      ; load fail sound
+00000032: 1FFD  ;     STA BUZZER        ; play it
+00000033:       ; FAILPLAY
+00000033: 0FF3  ;     LDA BUSY          ; wait until done
+00000034: 3100  ;     SUB ZERO
+00000035: 6033  ;     JNE FAILPLAY
+00000036:       ; 
+00000036:       ; WDL ; Delays for wrong key
+00000036: 0102  ;     LDA DEL
+00000037:       ; WDL2
+00000037: 3101  ;     SUB ONE
+00000038: 6037  ;     JNE WDL2          ; small delay for flash
+00000039: 4010  ;     JMP START         ; restart game
+0000003A:       ; 
+00000100:       ; ORG &100
+00000100: 0000  ; ZERO        DEFW 0
+00000101: 0001  ; ONE         DEFW 1
+00000102: 00FF  ; DEL         DEFW &00FF     ; delay length
+00000103:       ; 
+00000103: 0080  ; RED         DEFW &0080     ; red light pattern
+00000104: 0020  ; GREEN       DEFW &0020     ; green light pattern
+00000105: 0040  ; AMBER       DEFW &0040     ; amber light pattern
+00000106:       ; 
+00000106:       ; ; WIN: High-pitched "BEEP!" (mode=1, duration=4, octave=6, note=5)
+00000106: 8465  ; WINBEEP     DEFW &8465     ; (1<<15) + (4<<8) + (6<<4) + 5
+00000107:       ; ; LOSE: Lower somber "boop" (mode=1, duration=4, octave=4, note=1)
+00000107: 8441  ; FAILBEEP    DEFW &8441     ; (1<<15) + (4<<8) + (4<<4) + 1
+00000108:       ; 
+00000108:       ; ; change this to the REAL keypad value you want
+00000108:       ; ; press a key → look at KEYPAD in Bennett → put value here
+00000108: 0002  ; CORRECTKEY  DEFW &0002     ; example: key "1"
+00000109:       ; 
+
+Symbol Table: Labels
+: TRAFFIC                           00000FFF  Value
+: KEYPAD                            00000FF2  Value
+: BUZZER                            00000FFD  Value
+: BUSY                              00000FF3  Value
+: START                             00000010  Local --
+: D1                                00000012  Local --
+: D1L                               00000013  Local --
+: WAIT                              00000017  Local --
+: CHECK                             0000001B  Local --
+: RIGHT                             0000001E  Local --
+: WINBEEP_WAIT                      00000020  Local --
+: WINPLAY                           00000025  Local --
+: RDL                               00000028  Local --
+: RDL2                              00000029  Local --
+: WRONG                             0000002C  Local --
+: FAIL_WAIT                         0000002E  Local --
+: FAILPLAY                          00000033  Local --
+: WDL                               00000036  Local --
+: WDL2                              00000037  Local --
+: ZERO                              00000100  Local --
+: ONE                               00000101  Local --
+: DEL                               00000102  Local --
+: RED                               00000103  Local --
+: GREEN                             00000104  Local --
+: AMBER                             00000105  Local --
+: WINBEEP                           00000106  Local --
+: FAILBEEP                          00000107  Local --
+: CORRECTKEY                        00000108  Local --

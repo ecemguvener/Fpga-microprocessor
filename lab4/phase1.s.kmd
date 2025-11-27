@@ -40,7 +40,7 @@ KMD
 0000001E: 0104  ;     LDA GREEN
 0000001F: 1FFF  ;     STA TRAFFIC
 00000020:       ; 
-00000020:       ; RDL
+00000020:       ; RDL ;Delays for right user key inputs 
 00000020: 0102  ;     LDA DEL
 00000021:       ; RDL2
 00000021: 3101  ;     SUB ONE
@@ -52,7 +52,7 @@ KMD
 00000024: 0105  ;     LDA AMBER
 00000025: 1FFF  ;     STA TRAFFIC
 00000026:       ; 
-00000026:       ; WDL
+00000026:       ; WDL ; Delays for wrong key
 00000026: 0102  ;     LDA DEL
 00000027:       ; WDL2
 00000027: 3101  ;     SUB ONE
