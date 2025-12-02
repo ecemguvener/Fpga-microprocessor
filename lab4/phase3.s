@@ -3,7 +3,7 @@
 
 ;Phase 2: In this phase I have added 2 types of sounds which indicates memory game winning and losing cases. 
 
-;Phase 3 
+;Phase 3: Added all the characters needed to display winning: WON and losing: LOST on 
 TRAFFIC EQU &FFF      ; traffic lights on the board
 KEYPAD  EQU &FF2      ; keypad buttons
 BUZZER  EQU &FFD      ; buzzer control
@@ -46,15 +46,16 @@ RIGHT
     ; flash green to show the pressed key is correct, yayyy
     LDA GREEN
     STA TRAFFIC
+
+
+    ; play winning beep
+WINBEEP_WAIT ; Waiting for buzzer to be free , loads win beep which then sends it to buzzer and waits until sound ednss.
     LDA W
     STA DIGIT1
     LDA O
     STA DIGIT2
     LDA N
     STA DIGIT3
-
-    ; play winning beep
-WINBEEP_WAIT ; Waiting for buzzer to be free , loads win beep which then sends it to buzzer and waits until sound ednss.
     LDA BUSY          ; wait until buzzer not busy
     SUB ZERO
     JNE WINBEEP_WAIT
@@ -79,6 +80,14 @@ WRONG
 
     ; play fail beep
 FAIL_WAIT
+    LDA L
+    STA DIGIT1
+    LDA O
+    STA DIGIT2
+    LDA S
+    STA DIGIT3
+    LDA T
+    STA DIGIT4
     LDA BUSY          ; wait until buzzer ready
     SUB ZERO
     JNE FAIL_WAIT
@@ -115,50 +124,56 @@ CORRECTKEY  DEFW &0002     ; example: key "1"
 
 ;To show digits on LED:
 ;Digits are from Digit 5, 4, 3, 2, 1
+;BINARY IS FROM RIGHT TO LEFT !!!!!!
 
 ;To make the word WON
 ;Character  W: 
 ;f + e + d + i + l + b + c
-;binary: 
-NUMBER 001001000111110
-;011111000100100S
-;hex: 0x3E24
+;binary: 0001001000111110
+;hex: 0x123E
+;Saved it as digit 1 for readability! 
 DIGIT1 EQU &FFA
-W DEFW 0x3E24
+W DEFW 0x123E
 
 ;Character O:
 ; a + f + e + d + b + c
-;111111000000000
-;hex: 0x7E00
+;binary: 000000000111111
+;hex: 0x3F
 DIGIT2 EQU &FF9
-O DEFW 0x7E00
-
+O DEFW 0x3F
 
 ;Character N:
 ;f + e + h + m + b + c
-;binary: 011011001000011(Adding dp as will indicate .,period.)
-;hex: 0x3643
-
-DIGIT3 EQU &FF7
-N DEFW 0x3643
+;binary: 0110000100110110 (Adding dp as will indicate .,period.)
+;hex: 0x6136
+DIGIT3 EQU &FF8
+N DEFW 0x6136
 
 ;To make the word LOST
 ;Character L:
 ;f + e + d
-;binary: 000111000000000
-;hexX: 0x0E00
+;binary:0000000000111000 
+;hexX: 0x0038
+DIGIT1 EQU &FFA
+L DEFW 0x0038
 
 ;Character O: 
 ; a + f + e + d + b + c
-;binary: 011111000100100
-;hex: 0x3E24
+;binary: 000000000111111
+;hex: 0x3F
 
 ;Character S:
 ;a + f + g1 + g2 + c + d 
-;binary: 101101110000000
-;hex: 0x5B80
+;binary: 000000011101101
+;hex: 0xED
+DIGIT3 EQU &FF8
+S DEFW 0xED
 
 ;Character T:
 ;a + i + l 
-;binary: 100000000100101(Adding dp as will indicate .,period.)
-;hex: 0x20121
+;binary: 0101001000000001(Adding dp as will indicate .,period.)
+;hex: 0x5201
+DIGIT4 EQU &FF9
+                                                                                                      T DEFW 0x5201
+
+CLEAR DEFW &0000

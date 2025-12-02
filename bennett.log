@@ -1934,3 +1934,254 @@
  - 858305 [info] Writing sector 50 total size 65537
  - 858305 [info] Board said: P
  - 858305 [info] Starting warm boot 
+ - 3736682 [info] Starting STUMP Loader
+ - 3736682 [info] No serial port specified
+ - 3736682 [info] Searching for ports...
+ - 3736682 [info] Found ttyS4
+ - 3736682 [info] Found ttyS1
+ - 3736682 [info] Found ttyS10
+ - 3736682 [info] Found ttyS11
+ - 3736682 [info] Found ttyS12
+ - 3736682 [info] Found ttyS13
+ - 3736682 [info] Found ttyS14
+ - 3736682 [info] Found ttyS15
+ - 3736682 [info] Found ttyS16
+ - 3736682 [info] Found ttyS17
+ - 3736682 [info] Found ttyS18
+ - 3736682 [info] Found ttyS19
+ - 3736682 [info] Found ttyS2
+ - 3736682 [info] Found ttyS20
+ - 3736682 [info] Found ttyS21
+ - 3736682 [info] Found ttyS22
+ - 3736682 [info] Found ttyS23
+ - 3736682 [info] Found ttyS24
+ - 3736682 [info] Found ttyS25
+ - 3736682 [info] Found ttyS26
+ - 3736682 [info] Found ttyS27
+ - 3736682 [info] Found ttyS28
+ - 3736682 [info] Found ttyS29
+ - 3736682 [info] Found ttyS3
+ - 3736682 [info] Found ttyS30
+ - 3736682 [info] Found ttyS31
+ - 3736682 [info] Found ttyS5
+ - 3736682 [info] Found ttyS6
+ - 3736682 [info] Found ttyS7
+ - 3736682 [info] Found ttyS8
+ - 3736682 [info] Found ttyS9
+ - 3736682 [info] Found ttyS0
+ - 3736682 [info] Using ttyS4
+ - 3736682 [info] Port ttyS4
+ - 3736682 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 3743937 [info] Starting STUMP Loader
+ - 3743937 [info] No serial port specified
+ - 3743937 [info] Searching for ports...
+ - 3743937 [info] Found ttyS4
+ - 3743937 [info] Found ttyS1
+ - 3743937 [info] Found ttyS10
+ - 3743937 [info] Found ttyS11
+ - 3743937 [info] Found ttyS12
+ - 3743937 [info] Found ttyS13
+ - 3743937 [info] Found ttyS14
+ - 3743937 [info] Found ttyS15
+ - 3743937 [info] Found ttyS16
+ - 3743937 [info] Found ttyS17
+ - 3743937 [info] Found ttyS18
+ - 3743937 [info] Found ttyS19
+ - 3743937 [info] Found ttyS2
+ - 3743937 [info] Found ttyS20
+ - 3743937 [info] Found ttyS21
+ - 3743937 [info] Found ttyS22
+ - 3743937 [info] Found ttyS23
+ - 3743937 [info] Found ttyS24
+ - 3743937 [info] Found ttyS25
+ - 3743937 [info] Found ttyS26
+ - 3743937 [info] Found ttyS27
+ - 3743937 [info] Found ttyS28
+ - 3743937 [info] Found ttyS29
+ - 3743937 [info] Found ttyS3
+ - 3743937 [info] Found ttyS30
+ - 3743937 [info] Found ttyS31
+ - 3743937 [info] Found ttyS5
+ - 3743937 [info] Found ttyS6
+ - 3743937 [info] Found ttyS7
+ - 3743937 [info] Found ttyS8
+ - 3743937 [info] Found ttyS9
+ - 3743937 [info] Found ttyS0
+ - 3743937 [info] Using ttyS4
+ - 3743937 [info] Port ttyS4
+ - 3743937 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 3748266 [info] Starting STUMP Loader
+ - 3748266 [info] No serial port specified
+ - 3748266 [info] Searching for ports...
+ - 3748266 [info] Found ttyS4
+ - 3748266 [info] Found ttyS1
+ - 3748266 [info] Found ttyS10
+ - 3748266 [info] Found ttyS11
+ - 3748266 [info] Found ttyS12
+ - 3748266 [info] Found ttyS13
+ - 3748266 [info] Found ttyS14
+ - 3748266 [info] Found ttyS15
+ - 3748266 [info] Found ttyS16
+ - 3748266 [info] Found ttyS17
+ - 3748266 [info] Found ttyS18
+ - 3748266 [info] Found ttyS19
+ - 3748266 [info] Found ttyS2
+ - 3748266 [info] Found ttyS20
+ - 3748266 [info] Found ttyS21
+ - 3748266 [info] Found ttyS22
+ - 3748266 [info] Found ttyS23
+ - 3748266 [info] Found ttyS24
+ - 3748266 [info] Found ttyS25
+ - 3748266 [info] Found ttyS26
+ - 3748266 [info] Found ttyS27
+ - 3748266 [info] Found ttyS28
+ - 3748266 [info] Found ttyS29
+ - 3748266 [info] Found ttyS3
+ - 3748266 [info] Found ttyS30
+ - 3748266 [info] Found ttyS31
+ - 3748266 [info] Found ttyS5
+ - 3748266 [info] Found ttyS6
+ - 3748266 [info] Found ttyS7
+ - 3748266 [info] Found ttyS8
+ - 3748266 [info] Found ttyS9
+ - 3748266 [info] Found ttyS0
+ - 3748266 [info] Using ttyS4
+ - 3748266 [info] Port ttyS4
+ - 3748266 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 3750109 [info] Starting STUMP Loader
+ - 3750109 [info] No serial port specified
+ - 3750109 [info] Searching for ports...
+ - 3750109 [info] Found ttyS4
+ - 3750109 [info] Found ttyS1
+ - 3750109 [info] Found ttyS10
+ - 3750109 [info] Found ttyS11
+ - 3750109 [info] Found ttyS12
+ - 3750109 [info] Found ttyS13
+ - 3750109 [info] Found ttyS14
+ - 3750109 [info] Found ttyS15
+ - 3750109 [info] Found ttyS16
+ - 3750109 [info] Found ttyS17
+ - 3750109 [info] Found ttyS18
+ - 3750109 [info] Found ttyS19
+ - 3750109 [info] Found ttyS2
+ - 3750109 [info] Found ttyS20
+ - 3750109 [info] Found ttyS21
+ - 3750109 [info] Found ttyS22
+ - 3750109 [info] Found ttyS23
+ - 3750109 [info] Found ttyS24
+ - 3750109 [info] Found ttyS25
+ - 3750109 [info] Found ttyS26
+ - 3750109 [info] Found ttyS27
+ - 3750109 [info] Found ttyS28
+ - 3750109 [info] Found ttyS29
+ - 3750109 [info] Found ttyS3
+ - 3750109 [info] Found ttyS30
+ - 3750109 [info] Found ttyS31
+ - 3750109 [info] Found ttyS5
+ - 3750109 [info] Found ttyS6
+ - 3750109 [info] Found ttyS7
+ - 3750109 [info] Found ttyS8
+ - 3750109 [info] Found ttyS9
+ - 3750109 [info] Found ttyS0
+ - 3750109 [info] Using ttyS4
+ - 3750109 [info] Port ttyS4
+ - 3750109 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 3751964 [info] Starting STUMP Loader
+ - 3751964 [info] No serial port specified
+ - 3751964 [info] Searching for ports...
+ - 3751964 [info] Found ttyUSB0
+ - 3751964 [info] Found ttyS4
+ - 3751964 [info] Found ttyS1
+ - 3751964 [info] Found ttyS10
+ - 3751964 [info] Found ttyS11
+ - 3751964 [info] Found ttyS12
+ - 3751964 [info] Found ttyS13
+ - 3751964 [info] Found ttyS14
+ - 3751964 [info] Found ttyS15
+ - 3751964 [info] Found ttyS16
+ - 3751964 [info] Found ttyS17
+ - 3751964 [info] Found ttyS18
+ - 3751964 [info] Found ttyS19
+ - 3751964 [info] Found ttyS2
+ - 3751964 [info] Found ttyS20
+ - 3751964 [info] Found ttyS21
+ - 3751964 [info] Found ttyS22
+ - 3751964 [info] Found ttyS23
+ - 3751964 [info] Found ttyS24
+ - 3751964 [info] Found ttyS25
+ - 3751964 [info] Found ttyS26
+ - 3751964 [info] Found ttyS27
+ - 3751964 [info] Found ttyS28
+ - 3751964 [info] Found ttyS29
+ - 3751964 [info] Found ttyS3
+ - 3751964 [info] Found ttyS30
+ - 3751964 [info] Found ttyS31
+ - 3751964 [info] Found ttyS5
+ - 3751964 [info] Found ttyS6
+ - 3751964 [info] Found ttyS7
+ - 3751964 [info] Found ttyS8
+ - 3751964 [info] Found ttyS9
+ - 3751964 [info] Found ttyS0
+ - 3751964 [info] Using ttyUSB0
+ - 3751964 [info] Port ttyUSB0
+ - 3751964 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 3751964 [info] Sectors to upload: 19
+ - 3751964 [info] File size bytes: 1241804
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 32 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 33 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 34 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 35 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 36 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 37 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 38 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 39 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 40 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 41 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 42 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 43 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 44 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 45 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 46 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 47 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 48 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 49 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Board said: R
+ - 3751964 [info] Writing sector 50 total size 65537
+ - 3751964 [info] Board said: P
+ - 3751964 [info] Starting warm boot 
