@@ -18,12 +18,12 @@
 # /home/q11304eg/Questa/COMP12111
 # .main_pane
 # fpgaLoad
-# after#464
+# after#468
 # Info: Startup continues, no compilation required.
 # vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib -L Ex1 
-# Start time: 13:32:22 on Nov 27,2025
+# Start time: 12:51:58 on Dec 02,2025
 # Loading libssl.so
-# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
 # Loading sv_std.std
 # Loading work.MU0_Board(fast)
 # Loading BoardLib.BoardV3(fast)
@@ -58,27 +58,26 @@
 # Loading unisims.OR2(fast)
 # Loading unisims.OR3(fast)
 # Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
 # Loading GLIB.glbl(fast)
 # Loading unisims.AND3B2(fast)
 # Loading unisims.AND3B1(fast)
 # Loading unisims.AND3(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit5'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(67).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit4'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(68).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit3'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(69).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit2'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(70).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit1'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(71).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit0'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(72).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# End time: 13:32:26 on Nov 27,2025, Elapsed time: 0:00:04
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit5'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(67).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit4'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(68).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit3'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(69).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit2'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(70).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit1'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(71).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit0'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(72).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# End time: 12:52:06 on Dec 02,2025, Elapsed time: 0:00:08
 # Errors: 0, Warnings: 6
 # vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib 
-# Start time: 13:34:52 on Nov 27,2025
+# Start time: 12:59:53 on Dec 02,2025
 # Loading libssl.so
 # ** Note: (vsim-8009) Loading existing optimized design _opt1
 # Loading sv_std.std
@@ -115,20 +114,19 @@
 # Loading unisims.OR2(fast)
 # Loading unisims.OR3(fast)
 # Loading work.MU0_Memory(fast)
-# Loading Ex1.Display_Decoder(fast)
 # Loading GLIB.glbl(fast)
 # Loading unisims.AND3B2(fast)
 # Loading unisims.AND3B1(fast)
 # Loading unisims.AND3(fast)
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit5'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(67).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit4'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(68).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit3'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(69).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit2'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(70).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit1'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(71).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
-# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (4) for port 'digit0'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(72).
-#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 112
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit5'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(67).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit4'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(68).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit3'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(69).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit2'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(70).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit1'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(71).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
+# ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit0'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(72).
+#    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108

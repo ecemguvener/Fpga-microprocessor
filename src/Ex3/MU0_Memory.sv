@@ -7,10 +7,6 @@
 // Address range 12'hFEE to 12'hFFF are address decoded registers to give access to the
 // 1st year engineering lab board peripherals
 
-
-
-
-
 // Do not touch the following line it is required for simulation 
 `timescale 1ns/100ps
  
@@ -68,12 +64,12 @@ module MU0_Memory(
 		              input  wire        WEn1,		// Ackie/perentie memory write enable, active high
                   output reg  [10:0] traffic_lights,	// Six taffic light leds 
                   output reg         buzzer_pulses,	// Piezo buzzer 
-                  output reg  [3:0]  digit5,		// BCD data for seven segment display, seven segment decoder required
-                  output reg  [3:0]  digit4,		// BCD data for seven segment display, seven segment decoder required
-                  output reg  [3:0]  digit3,		// BCD data for seven segment display, seven segment decoder required
-                  output reg  [3:0]  digit2,		// BCD data for seven segment display, seven segment decoder required 
-                  output reg  [3:0]  digit1,		// BCD data for seven segment display, seven segment decoder required
-                  output reg  [3:0]  digit0,		// BCD data for seven segment display, seven segment decoder required
+                  output reg  [13:0]  digit5,		// BCD data for seven segment display, seven segment decoder required
+                  output reg  [13:0]  digit4,		// BCD data for seven segment display, seven segment decoder required
+                  output reg  [13:0]  digit3,		// BCD data for seven segment display, seven segment decoder required
+                  output reg  [13:0]  digit2,		// BCD data for seven segment display, seven segment decoder required 
+                  output reg  [13:0]  digit1,		// BCD data for seven segment display, seven segment decoder required
+                  output reg  [13:0]  digit0,		// BCD data for seven segment display, seven segment decoder required
                   output reg  [1:0]  s7_leds,		// 2 leds on S7mini board
                   input  wire [15:0] keypad,		// 16 button keypad
                   input  wire [7:0]  buttons_AtoH,	// A to H buttons		
@@ -187,24 +183,24 @@ always @(posedge Clk)
   if(WEn1)
    case(address1)
     12'hFFF : traffic_lights <= write_data1[10:0];
-    12'hFFA : digit5 <= write_data1[3:0];
-    12'hFF9 : digit4 <= write_data1[3:0];
-    12'hFF8 : digit3 <= write_data1[3:0];
-    12'hFF7 : digit2 <= write_data1[3:0];
-    12'hFF6 : digit1 <= write_data1[3:0];
-    12'hFF5 : digit0 <= write_data1[3:0];
+    12'hFFA : digit5 <= write_data1[13:0];
+    12'hFF9 : digit4 <= write_data1[13:0];
+    12'hFF8 : digit3 <= write_data1[13:0];
+    12'hFF7 : digit2 <= write_data1[13:0];
+    12'hFF6 : digit1 <= write_data1[13:0];
+    12'hFF5 : digit0 <= write_data1[13:0];
     12'hFF4 : s7_leds <= write_data1[1:0];
    endcase
   if(WEn0)
    if((WEn1 == 0) | (address0 != address1)) // Just make sure that Ackie(WEn1) is not trying to write to same peripheral
     case(address0)
      12'hFFF : traffic_lights <= write_data0[10:0];
-     12'hFFA : digit5 <= write_data0[3:0];
-     12'hFF9 : digit4 <= write_data0[3:0];
-     12'hFF8 : digit3 <= write_data0[3:0];
-     12'hFF7 : digit2 <= write_data0[3:0];
-     12'hFF6 : digit1 <= write_data0[3:0];
-     12'hFF5 : digit0 <= write_data0[3:0];
+     12'hFFA : digit5 <= write_data0[13:0];
+     12'hFF9 : digit4 <= write_data0[13:0];
+     12'hFF8 : digit3 <= write_data0[13:0];
+     12'hFF7 : digit2 <= write_data0[13:0];
+     12'hFF6 : digit1 <= write_data0[13:0];
+     12'hFF5 : digit0 <= write_data0[13:0];
      12'hFF4 : s7_leds <= write_data0[1:0];
     endcase    
  end
@@ -384,3 +380,5 @@ always @(*)
 		     
    
 endmodule
+
+

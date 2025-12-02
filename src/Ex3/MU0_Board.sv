@@ -5,10 +5,6 @@
 // to the peripherals on the 1st year experimental board
 //
 
-
-
-
-
 `timescale 1ns / 100ps 
  
 
@@ -34,28 +30,28 @@ input logic [5:0]  keycol_pin
 
 
 // Buses in the design
-logic  [3:0]  digit5;
+logic  [14:0]  digit5;
 logic  [15:0]  breakpoint_adr;
 logic  [15:0]  mem_din;
 logic  [14:0]  Display_Digit1;
 logic  [14:0]  Display_Digit0;
 logic  [11:0]  dac_data;
 logic  [15:0]  mem_dout;
-logic  [3:0]  digit1;
+logic  [14:0]  digit1;
 logic  [23:0]  buttons;
 logic  [15:0]  proc_din;
 logic  [14:0]  Display_Digit2;
 logic  [15:0]  mu0_dout;
-logic  [3:0]  digit3;
+logic  [14:0]  digit3;
 logic  [10:0]  traffic_lights;
 logic  [11:0]  mem_addr;
-logic  [3:0]  digit2;
-logic  [3:0]  digit0;
+logic  [14:0]  digit2;
+logic  [14:0]  digit0;
 logic  [3:0]  Simple_buttons;
 logic  [14:0]  Display_Digit3;
 logic  [14:0]  Display_Digit5;
 logic  [1:0]  s7_leds;
-logic  [3:0]  digit4;
+logic  [14:0]  digit4;
 logic  [15:0]  mu0_din;
 logic  [14:0]  Display_Digit4;
 logic  [3:0]  proc_cc;
@@ -114,9 +110,9 @@ MU0_Memory MEM1 ( .keypad(buttons[15:0]),
      .buttons_AtoH(buttons[23:16]), .s7_leds(s7_leds[1:0]),
      .traffic_lights(traffic_lights[10:0]),
      .breakpoint_mem_adr(breakpoint_adr[15:0]),
-     .buzzer_pulses(buzzer_pulses), .digit0(digit0[3:0]),
-     .digit1(digit1[3:0]), .digit2(digit2[3:0]), .digit3(digit3[3:0]),
-     .digit4(digit4[3:0]), .digit5(digit5[3:0]),
+     .buzzer_pulses(buzzer_pulses), .digit0(digit0),
+     .digit1(digit1), .digit2(digit2), .digit3(digit3),
+     .digit4(digit4), .digit5(digit5),
      .WEnAckie_bp(bp_mem_write_en), .bp_mem_detected(bp_detected),
      .bp_mem_data_ackie_read(bp_mem_data_read),
      .bp_mem_data_ackie_write(bp_mem_data_write), .Clk(Clk_25MHz),
@@ -125,16 +121,16 @@ MU0_Memory MEM1 ( .keypad(buttons[15:0]),
      .WEn1(mem_wen), .WEn0(writeEn0), .read_data1(mem_din[15:0]),
      .read_data0(mu0_din[15:0]));
      
-Display_Decoder Display0 ( digit0[3:0], Display_Digit0[14:0]);
-Display_Decoder Display1 ( digit1[3:0], Display_Digit1[14:0]);
-Display_Decoder Display2 ( digit3[3:0], Display_Digit3[14:0]);
-Display_Decoder Display3 ( digit2[3:0], Display_Digit2[14:0]);
-Display_Decoder Display4 ( digit4[3:0], Display_Digit4[14:0]);
-Display_Decoder Display5 ( digit5[3:0], Display_Digit5[14:0]);
+assign Display_Digit0[14:0] = digit0;
+assign Display_Digit1[14:0]= digit1;
+assign Display_Digit2[14:0]= digit2;
+assign Display_Digit3[14:0]= digit3;
+assign Display_Digit4[14:0]= digit4;
+assign Display_Digit5[14:0]= digit5;
 
 assign proc_cc[3:2] = 2'b00;
 assign dac_data = 12'b0000_0000_0000;
 assign dac_we = 1'b1; // Disable D2A
 
 endmodule
- 
+

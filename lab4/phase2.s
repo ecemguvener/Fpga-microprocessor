@@ -1,7 +1,7 @@
 ;My programs current functionality is:
 ;Phase 1: In this phase the coe code only uses 1 key that interacts with the board via if the key pressed is correct it flashes green traffic lights but if its wrong such as any other key pressed other than 1 it outputs/flashes red and amber on the board(Right side of the board traffic lights).
 
-;Phase 2: In this phase I have added 
+;Phase 2: In this phase I have added 2 types of sounds which indicates memory game winning and losing cases. 
 
 TRAFFIC EQU &FFF      ; traffic lights on the board
 KEYPAD  EQU &FF2      ; keypad buttons
@@ -98,9 +98,11 @@ RED         DEFW &0080     ; red light pattern
 GREEN       DEFW &0020     ; green light pattern
 AMBER       DEFW &0040     ; amber light pattern
 
-; WIN: High-pitched "BEEP!" (mode=1, duration=4, octave=6, note=5)
+; WIN CASE YAY High-pitched BEEP (mode=1, duration=4, octave=6, note=5)
 WINBEEP     DEFW &8465     ; (1<<15) + (4<<8) + (6<<4) + 5
-; LOSE: Lower somber "boop" (mode=1, duration=4, octave=4, note=1)
+; LOST CASE Lower BEEP more like a boop sound   (mode=1, duration=4, octave=4, note=1)
 FAILBEEP    DEFW &8441     ; (1<<15) + (4<<8) + (4<<4) + 1
 
 CORRECTKEY  DEFW &0002     ; example: key "1"
+
+

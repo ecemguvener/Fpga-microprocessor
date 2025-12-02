@@ -11,13 +11,13 @@ Z0 d/home/q11304eg/Questa/COMP12111
 vTraffic_Light
 2./src/Ex2/Traffic_Light.sv
 Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z2 !s110 1763120200
+Z2 !s110 1764326986
 !i10b 1
 !s100 lkPZa8ne;]AWbFU;c5e5Z1
 Ih9GYnWQ<Z=0nP`VEKfNC;1
 S1
 R0
-w1763115375
+w1763479227
 8./src/Ex2/Traffic_Light.sv
 F./src/Ex2/Traffic_Light.sv
 !i122 2
@@ -27,7 +27,7 @@ Z4 OL;L;2023.4;77
 r1
 !s85 0
 31
-Z5 !s108 1763120200.000000
+Z5 !s108 1764326986.000000
 !s107 ./src/Ex2/Traffic_Light.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light.sv|
 !s101 -O0
@@ -45,7 +45,7 @@ R2
 I>8GV27Po<Z65`83PzlMZI0
 S1
 R0
-w1763115538
+w1763479725
 8./src/Ex2/Traffic_Light_Board.sv
 F./src/Ex2/Traffic_Light_Board.sv
 !i122 0
@@ -55,7 +55,7 @@ R4
 r1
 !s85 0
 31
-!s108 1763120199.000000
+!s108 1764326985.000000
 !s107 ./src/Ex2/Traffic_Light_Board.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex2/Traffic_Light_Board.sv|
 !s101 -O0
@@ -69,15 +69,15 @@ vTraffic_Light_Testbench
 R1
 R2
 !i10b 1
-!s100 D>hz2Cc2Bb<M2D72oh0>I2
-IQ13^>3_LkUPR;G<B^Wi<P3
+!s100 [[2F<5lff]>OWCGAGGKV92
+IN<icn5LHDn1P_Q3U:ZU=l2
 S1
 R0
-w1763115465
+w1763479734
 8./src/Ex2/Traffic_Light_Testbench.sv
 F./src/Ex2/Traffic_Light_Testbench.sv
 !i122 1
-L0 16 64
+L0 19 64
 R3
 R4
 r1

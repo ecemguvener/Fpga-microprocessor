@@ -1,4 +1,12 @@
 KMD
+00000000:       ; ;My programs current functionality is:
+00000000:       ; ;Phase 1: In this phase the coe code only uses 1 key that interacts with the board via if the key pre
+                ; ssed is correct it flashes green traffic lights but if its wrong such as any other key pressed other 
+                ; than 1 it outputs/flashes red and amber on the board(R
+00000000:       ; 
+00000000:       ; ;Phase 2: In this phase I have added 2 types of sounds which indicates memory game winning and losing
+                ;  cases. 
+00000000:       ; 
 00000000:       ; TRAFFIC EQU &FFF      ; traffic lights on the board
 00000000:       ; KEYPAD  EQU &FF2      ; keypad buttons
 00000000:       ; BUZZER  EQU &FFD      ; buzzer control
@@ -35,7 +43,9 @@ KMD
 0000001B:       ;     ; check if the key pressed is the correct one
 0000001B: 3108  ;     SUB CORRECTKEY
 0000001C: 602C  ;     JNE WRONG         ; if not equal → wrong key
-0000001D: 401E  ;     JMP RIGHT         ; otherwise → correct key
+0000001D: 401E  ;     JMP RIGHT         ;In this phase the coe code only uses 1 key that interacts with the board via i
+                ; f the key pressed is correct it flashes green traffic lights but if its wrong such as any other key p
+                ; ressed other than 1 it outputs/flashes red and amber o
 0000001E:       ; 
 0000001E:       ; RIGHT
 0000001E:       ;     ; flash green to show the pressed key is correct, yayyy
@@ -94,13 +104,11 @@ KMD
 00000104: 0020  ; GREEN       DEFW &0020     ; green light pattern
 00000105: 0040  ; AMBER       DEFW &0040     ; amber light pattern
 00000106:       ; 
-00000106:       ; ; WIN: High-pitched "BEEP!" (mode=1, duration=4, octave=6, note=5)
+00000106:       ; ; WIN CASE YAY High-pitched BEEP (mode=1, duration=4, octave=6, note=5)
 00000106: 8465  ; WINBEEP     DEFW &8465     ; (1<<15) + (4<<8) + (6<<4) + 5
-00000107:       ; ; LOSE: Lower somber "boop" (mode=1, duration=4, octave=4, note=1)
+00000107:       ; ; LOST CASE Lower BEEP more like a boop sound   (mode=1, duration=4, octave=4, note=1)
 00000107: 8441  ; FAILBEEP    DEFW &8441     ; (1<<15) + (4<<8) + (4<<4) + 1
 00000108:       ; 
-00000108:       ; ; change this to the REAL keypad value you want
-00000108:       ; ; press a key → look at KEYPAD in Bennett → put value here
 00000108: 0002  ; CORRECTKEY  DEFW &0002     ; example: key "1"
 00000109:       ; 
 

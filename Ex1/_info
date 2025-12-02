@@ -1,129 +1,94 @@
 m255
 K4
 z2
-Z0 !s12c _opt1
-Z1 !s99 nomlopt
-R0
-R1
-!s12c _opt
-R1
 !s11f vlog 2023.4 2023.10, Oct  9 2023
 !s112 1.1
 !i10d 8192
 !i10e 25
 !i10f 100
 cModel Technology
-Z2 d/home/q11304eg/Questa/COMP12111
-T_opt
-!s110 1760958185
-V[6Ye^i@T7@P5I[dJ3C^OJ3
-Z3 04 21 4 work Display_Decoder_Board fast 0
-Z4 04 4 4 GLIB glbl fast 0
-=1-000ae431a4f1-68f616e8-630f5-74843
-R1
-Z5 !s12f OEM100
-Z6 !s12b OEM100
-Z7 !s124 OEM100
-o-quiet -auto_acc_if_foreign -work Ex1 -gblso libssl.so -L BoardLib -L Ex1 -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3 +acc
-Z8 tCvgOpt 0
-n@_opt
-Z9 OL;O;2023.4;77
-R2
-T_opt1
-!s110 1760958950
-V;KWkzVFKeIC3=klAd8bGZ2
-R3
-R4
-=1-000ae431a4f1-68f619e6-2422-7e184
-R1
-R5
-R6
-R7
-o-quiet -auto_acc_if_foreign -work Ex1 -gblso libssl.so -L BoardLib -L unisims -L BoardLib -L Ex1 -L Ex2 -L Ex3 +acc
-R8
-n@_opt1
-R9
+Z0 d/home/q11304eg/Questa/COMP12111
 vDisplay_Decoder
 2./src/Ex1/Display_Decoder.sv
-Z10 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z11 !s110 1760958166
+Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 !s110 1764326984
 !i10b 1
 !s100 mDj41Xe38IZChQM5W@bnc1
 Iik8k?TTm[^nn;:N]WPCdg3
 S1
-R2
+R0
 w1760957143
 8./src/Ex1/Display_Decoder.sv
 F./src/Ex1/Display_Decoder.sv
 !i122 1
 L0 19 25
-Z12 VDg1SIo80bB@j0V0VzS_@n1
-Z13 OL;L;2023.4;77
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2023.4;77
 r1
 !s85 0
 31
-Z14 !s108 1760958166.000000
+Z5 !s108 1764326984.000000
 !s107 ./src/Ex1/Display_Decoder.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex1/Display_Decoder.sv|
 !s101 -O0
 !i113 0
-Z15 !s102 -cover bcsxf
-Z16 o-O0 -lint -cover bcsxf
-Z17 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
+Z6 !s102 -cover bcsxf
+Z7 o-O0 -lint -cover bcsxf
+Z8 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
 n@display_@decoder
 vDisplay_Decoder_Board
 2./src/Ex1/Display_Decoder_Board.sv
-R10
-R11
+R1
+!s110 1764326985
 !i10b 1
 !s100 PcD9;U;BAM[BNmjhi0Y7^0
 II@EQ:B]FL<IHfYK5W94gW1
 S1
-R2
+R0
 w1760958109
 8./src/Ex1/Display_Decoder_Board.sv
 F./src/Ex1/Display_Decoder_Board.sv
 !i122 2
 L0 20 94
-R12
-R13
+R3
+R4
 r1
 !s85 0
 31
-R14
+!s108 1764326985.000000
 !s107 ./src/Ex1/Display_Decoder_Board.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex1/Display_Decoder_Board.sv|
 !s101 -O0
 !i113 0
-R15
-R16
-R17
+R6
+R7
+R8
 n@display_@decoder_@board
 vDisplay_Decoder_Testbench
 2./src/Ex1/Display_Decoder_Testbench.sv
-R10
-R11
-!i10b 1
-!s100 =ZdZR:>:BNXYncm^X^dHf1
-IHQlCPl<IcZJbTOSSSN02O0
-S1
+R1
 R2
-w1760954597
+!i10b 1
+!s100 =MWZKdQOF[A6e;6jVS1BE2
+IITY37OzHnf<E4QazfM0?U1
+S1
+R0
+w1761920631
 8./src/Ex1/Display_Decoder_Testbench.sv
 F./src/Ex1/Display_Decoder_Testbench.sv
 !i122 0
 L0 20 72
-R12
-R13
+R3
+R4
 r1
 !s85 0
 31
-R14
+R5
 !s107 ./src/Ex1/Display_Decoder_Testbench.sv|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Ex1/Display_Decoder_Testbench.sv|
 !s101 -O0
 !i113 0
-R15
-R16
-R17
+R6
+R7
+R8
 n@display_@decoder_@testbench
