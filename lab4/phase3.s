@@ -14,6 +14,37 @@ JMP START             ; jump to the start of the program
 
 ORG &010
 START
+; COUNTDOWN 3
+LDA ZERO
+STA DIGIT2
+STA DIGIT3
+STA DIGIT4
+LDA THREE
+STA DIGIT1
+
+LDA DEL           ; use big delay
+CD3_LOOP
+SUB ONE
+JNE CD3_LOOP
+
+; COUNTDOWN 2
+LDA TWO
+STA DIGIT1
+
+LDA DEL           ; use big delay
+CD2_LOOP
+SUB ONE
+JNE CD2_LOOP
+
+; COUNTDOWN 1
+LDA ONE_CHAR
+STA DIGIT1
+
+LDA DEL          ; use big delay
+CD1_LOOP
+SUB ONE
+JNE CD1_LOOP
+
     ; turn on the RED light
     LDA RED
     STA TRAFFIC
@@ -130,7 +161,7 @@ WDL2
 ORG &100
 ZERO        DEFW 0
 ONE         DEFW 1
-DEL         DEFW &00FF     ; delay length
+DEL         DEFW &FFFF     ; delay length
 
 RED         DEFW &048C     ; red light pattern
 GREEN       DEFW &0131     ; green light pattern

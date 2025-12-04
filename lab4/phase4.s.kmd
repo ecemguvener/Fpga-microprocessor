@@ -1,0 +1,295 @@
+KMD
+00000000:       ; ; =======================================================
+00000000:       ; ; HARDWARE ADDRESSES
+00000000:       ; ; =======================================================
+00000000:       ; TRAFFIC EQU &FFF
+00000000:       ; KEYPAD  EQU &FF2
+00000000:       ; BUZZER  EQU &FFD
+00000000:       ; BUSY    EQU &FF3
+00000000:       ; 
+00000000:       ; DIGIT1  EQU &FFA
+00000000:       ; DIGIT2  EQU &FF9
+00000000:       ; DIGIT3  EQU &FF8
+00000000:       ; DIGIT4  EQU &FF7
+00000000:       ; 
+00000000:       ; ; =======================================================
+00000000:       ; ; PROGRAM ENTRY
+00000000:       ; ; =======================================================
+00000000:       ; ORG &000
+00000000: 4010  ; JMP START
+00000001:       ; 
+00000001:       ; ; =======================================================
+00000001:       ; ; MAIN GAME: SPEED PRESS CHALLENGE
+00000001:       ; ; =======================================================
+00000010:       ; ORG &010
+00000010:       ; START
+00000010:       ; 
+00000010:       ; ; -------------------------------------------------------
+00000010:       ; ; COUNTDOWN "3"
+00000010:       ; ; -------------------------------------------------------
+00000010: 0100  ; LDA ZERO
+00000011: 1FF9  ; STA DIGIT2
+00000012: 1FF8  ; STA DIGIT3
+00000013: 1FF7  ; STA DIGIT4
+00000014: 010A  ; LDA THREE
+00000015: 1FFA  ; STA DIGIT1
+00000016:       ; 
+00000016:       ; CD3_DELAY
+00000016: 0102  ; LDA DEL
+00000017:       ; CD3_D2
+00000017: 3101  ; SUB ONE
+00000018: 6017  ; JNE CD3_D2
+00000019:       ; 
+00000019:       ; ; -------------------------------------------------------
+00000019:       ; ; COUNTDOWN "2"
+00000019:       ; ; -------------------------------------------------------
+00000019: 010B  ; LDA TWO
+0000001A: 1FFA  ; STA DIGIT1
+0000001B:       ; 
+0000001B:       ; CD2_DELAY
+0000001B: 0102  ; LDA DEL
+0000001C:       ; CD2_D2
+0000001C: 3101  ; SUB ONE
+0000001D: 601C  ; JNE CD2_D2
+0000001E:       ; 
+0000001E:       ; ; -------------------------------------------------------
+0000001E:       ; ; COUNTDOWN "1"
+0000001E:       ; ; -------------------------------------------------------
+0000001E: 010C  ; LDA ONE_CHAR
+0000001F: 1FFA  ; STA DIGIT1
+00000020:       ; 
+00000020:       ; CD1_DELAY
+00000020: 0102  ; LDA DEL
+00000021:       ; CD1_D2
+00000021: 3101  ; SUB ONE
+00000022: 6021  ; JNE CD1_D2
+00000023:       ; 
+00000023:       ; ; -------------------------------------------------------
+00000023:       ; ; SHOW "GO!"
+00000023:       ; ; -------------------------------------------------------
+00000023: 0100  ; LDA ZERO
+00000024: 1FFA  ; STA DIGIT1
+00000025: 1FF9  ; STA DIGIT2
+00000026: 1FF8  ; STA DIGIT3
+00000027: 1FF7  ; STA DIGIT4
+00000028:       ; 
+00000028: 0113  ; LDA G_CHAR
+00000029: 1FFA  ; STA DIGIT1
+0000002A: 010E  ; LDA O
+0000002B: 1FF9  ; STA DIGIT2
+0000002C:       ; 
+0000002C:       ; ; GO SIGNAL — GREEN LIGHT
+0000002C: 0106  ; LDA GREEN
+0000002D: 1FFF  ; STA TRAFFIC
+0000002E:       ; 
+0000002E:       ; ; -------------------------------------------------------
+0000002E:       ; ; REACTION TIMER INITIALISE
+0000002E:       ; ; -------------------------------------------------------
+0000002E: 0103  ; LDA REACT_TIMER
+0000002F: 1104  ; STA TIMELEFT
+00000030:       ; 
+00000030:       ; ; -------------------------------------------------------
+00000030:       ; ; REACTION LOOP
+00000030:       ; ; -------------------------------------------------------
+00000030:       ; REACTION_LOOP
+00000030:       ; 
+00000030:       ; ; Check if key has been pressed
+00000030: 0FF2  ; LDA KEYPAD
+00000031: 3100  ; SUB ZERO
+00000032: 603A  ; JNE RIGHT          ; FAST → WIN
+00000033:       ; 
+00000033:       ; ; Decrease timer
+00000033: 0104  ; LDA TIMELEFT
+00000034: 3101  ; SUB ONE
+00000035: 1104  ; STA TIMELEFT
+00000036:       ; 
+00000036:       ; ; If still time left, continue
+00000036: 0104  ; LDA TIMELEFT
+00000037: 3100  ; SUB ZERO
+00000038: 6030  ; JNE REACTION_LOOP
+00000039:       ; 
+00000039:       ; ; Timer expired → LOSE
+00000039: 4053  ; JMP WRONG
+0000003A:       ; 
+0000003A:       ; ; =======================================================
+0000003A:       ; ; WIN → PLAYER PRESSED FAST ENOUGH
+0000003A:       ; ; =======================================================
+0000003A:       ; RIGHT
+0000003A:       ; ; flash green light
+0000003A: 0106  ; LDA GREEN
+0000003B: 1FFF  ; STA TRAFFIC
+0000003C:       ; 
+0000003C:       ; ; Clear digits
+0000003C: 0100  ; LDA ZERO
+0000003D: 1FFA  ; STA DIGIT1
+0000003E: 1FF9  ; STA DIGIT2
+0000003F: 1FF8  ; STA DIGIT3
+00000040: 1FF7  ; STA DIGIT4
+00000041:       ; 
+00000041:       ; ; Display WON
+00000041: 010D  ; LDA W
+00000042: 1FFA  ; STA DIGIT1
+00000043: 010E  ; LDA O
+00000044: 1FF9  ; STA DIGIT2
+00000045: 010F  ; LDA N
+00000046: 1FF8  ; STA DIGIT3
+00000047:       ; 
+00000047:       ; ; Wait for buzzer free
+00000047:       ; WINBEEP_WAIT
+00000047: 0FF3  ; LDA BUSY
+00000048: 3100  ; SUB ZERO
+00000049: 6047  ; JNE WINBEEP_WAIT
+0000004A:       ; 
+0000004A:       ; ; Play winning beep
+0000004A: 0108  ; LDA WINBEEP
+0000004B: 1FFD  ; STA BUZZER
+0000004C:       ; 
+0000004C:       ; ; Wait until done
+0000004C:       ; WINPLAY
+0000004C: 0FF3  ; LDA BUSY
+0000004D: 3100  ; SUB ZERO
+0000004E: 604C  ; JNE WINPLAY
+0000004F:       ; 
+0000004F:       ; ; Delay before restarting
+0000004F:       ; RDL
+0000004F: 0102  ; LDA DEL
+00000050:       ; RDL2
+00000050: 3101  ; SUB ONE
+00000051: 6050  ; JNE RDL2
+00000052:       ; 
+00000052: 4010  ; JMP START
+00000053:       ; 
+00000053:       ; ; =======================================================
+00000053:       ; ; LOSS → TOO SLOW
+00000053:       ; ; =======================================================
+00000053:       ; WRONG
+00000053:       ; ; Flash red
+00000053: 0105  ; LDA RED
+00000054: 1FFF  ; STA TRAFFIC
+00000055:       ; 
+00000055:       ; ; Clear digits
+00000055: 0100  ; LDA ZERO
+00000056: 1FFA  ; STA DIGIT1
+00000057: 1FF9  ; STA DIGIT2
+00000058: 1FF8  ; STA DIGIT3
+00000059: 1FF7  ; STA DIGIT4
+0000005A:       ; 
+0000005A:       ; ; Display LOST
+0000005A: 0110  ; LDA L
+0000005B: 1FFA  ; STA DIGIT1
+0000005C: 010E  ; LDA O
+0000005D: 1FF9  ; STA DIGIT2
+0000005E: 0111  ; LDA S
+0000005F: 1FF8  ; STA DIGIT3
+00000060: 0112  ; LDA T
+00000061: 1FF7  ; STA DIGIT4
+00000062:       ; 
+00000062:       ; ; Wait for buzzer ready
+00000062:       ; FAIL_WAIT
+00000062: 0FF3  ; LDA BUSY
+00000063: 3100  ; SUB ZERO
+00000064: 6062  ; JNE FAIL_WAIT
+00000065:       ; 
+00000065:       ; ; Play losing beep
+00000065: 0109  ; LDA FAILBEEP
+00000066: 1FFD  ; STA BUZZER
+00000067:       ; 
+00000067:       ; ; Wait until done
+00000067:       ; FAILPLAY
+00000067: 0FF3  ; LDA BUSY
+00000068: 3100  ; SUB ZERO
+00000069: 6067  ; JNE FAILPLAY
+0000006A:       ; 
+0000006A:       ; ; Delay before restart
+0000006A:       ; WDL
+0000006A: 0102  ; LDA DEL
+0000006B:       ; WDL2
+0000006B: 3101  ; SUB ONE
+0000006C: 606B  ; JNE WDL2
+0000006D:       ; 
+0000006D: 4010  ; JMP START
+0000006E:       ; 
+0000006E:       ; ; =======================================================
+0000006E:       ; ; CONSTANTS & CHARACTER DATA
+0000006E:       ; ; =======================================================
+00000100:       ; ORG &100
+00000100:       ; 
+00000100: 0000  ; ZERO        DEFW 0
+00000101: 0001  ; ONE         DEFW 1
+00000102: 00FF  ; DEL         DEFW &00FF
+00000103:       ; 
+00000103:       ; ; reaction window (lower = harder)
+00000103: 012C  ; REACT_TIMER DEFW 300
+00000104: 0000  ; TIMELEFT    DEFW 0
+00000105:       ; 
+00000105:       ; ; lights
+00000105: 048C  ; RED         DEFW &048C
+00000106: 0131  ; GREEN       DEFW &0131
+00000107: 2042  ; AMBER       DEFW &2042
+00000108:       ; 
+00000108:       ; ; sounds
+00000108: 8465  ; WINBEEP     DEFW &8465
+00000109: 8441  ; FAILBEEP    DEFW &8441
+0000010A:       ; 
+0000010A:       ; ; countdown digits
+0000010A: 004F  ; THREE       DEFW 0x4F
+0000010B: 005B  ; TWO         DEFW 0x5B
+0000010C: 0006  ; ONE_CHAR    DEFW 0x06
+0000010D:       ; 
+0000010D:       ; ; character patterns
+0000010D: 123E  ; W           DEFW 0x123E
+0000010E: 003F  ; O           DEFW 0x003F
+0000010F: 6136  ; N           DEFW 0x6136
+00000110: 0038  ; L           DEFW 0x0038
+00000111: 00ED  ; S           DEFW 0x00ED
+00000112: 5201  ; T           DEFW 0x5201
+00000113: 00DE  ; G_CHAR      DEFW 0x00DE
+00000114:       ; 
+
+Symbol Table: Labels
+: TRAFFIC                           00000FFF  Value
+: KEYPAD                            00000FF2  Value
+: BUZZER                            00000FFD  Value
+: BUSY                              00000FF3  Value
+: DIGIT1                            00000FFA  Value
+: DIGIT2                            00000FF9  Value
+: DIGIT3                            00000FF8  Value
+: DIGIT4                            00000FF7  Value
+: START                             00000010  Local --
+: CD3_DELAY                         00000016  Local --
+: CD3_D2                            00000017  Local --
+: CD2_DELAY                         0000001B  Local --
+: CD2_D2                            0000001C  Local --
+: CD1_DELAY                         00000020  Local --
+: CD1_D2                            00000021  Local --
+: REACTION_LOOP                     00000030  Local --
+: RIGHT                             0000003A  Local --
+: WINBEEP_WAIT                      00000047  Local --
+: WINPLAY                           0000004C  Local --
+: RDL                               0000004F  Local --
+: RDL2                              00000050  Local --
+: WRONG                             00000053  Local --
+: FAIL_WAIT                         00000062  Local --
+: FAILPLAY                          00000067  Local --
+: WDL                               0000006A  Local --
+: WDL2                              0000006B  Local --
+: ZERO                              00000100  Local --
+: ONE                               00000101  Local --
+: DEL                               00000102  Local --
+: REACT_TIMER                       00000103  Local --
+: TIMELEFT                          00000104  Local --
+: RED                               00000105  Local --
+: GREEN                             00000106  Local --
+: AMBER                             00000107  Local --
+: WINBEEP                           00000108  Local --
+: FAILBEEP                          00000109  Local --
+: THREE                             0000010A  Local --
+: TWO                               0000010B  Local --
+: ONE_CHAR                          0000010C  Local --
+: W                                 0000010D  Local --
+: O                                 0000010E  Local --
+: N                                 0000010F  Local --
+: L                                 00000110  Local --
+: S                                 00000111  Local --
+: T                                 00000112  Local --
+: G_CHAR                            00000113  Local --
