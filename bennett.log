@@ -2185,3 +2185,102 @@
  - 3751964 [info] Writing sector 50 total size 65537
  - 3751964 [info] Board said: P
  - 3751964 [info] Starting warm boot 
+ - 4182797 [info] Starting STUMP Loader
+ - 4182797 [info] No serial port specified
+ - 4182797 [info] Searching for ports...
+ - 4182797 [info] Found ttyUSB0
+ - 4182797 [info] Found ttyS4
+ - 4182797 [info] Found ttyS1
+ - 4182797 [info] Found ttyS10
+ - 4182797 [info] Found ttyS11
+ - 4182797 [info] Found ttyS12
+ - 4182797 [info] Found ttyS13
+ - 4182797 [info] Found ttyS14
+ - 4182797 [info] Found ttyS15
+ - 4182797 [info] Found ttyS16
+ - 4182797 [info] Found ttyS17
+ - 4182797 [info] Found ttyS18
+ - 4182797 [info] Found ttyS19
+ - 4182797 [info] Found ttyS2
+ - 4182797 [info] Found ttyS20
+ - 4182797 [info] Found ttyS21
+ - 4182797 [info] Found ttyS22
+ - 4182797 [info] Found ttyS23
+ - 4182797 [info] Found ttyS24
+ - 4182797 [info] Found ttyS25
+ - 4182797 [info] Found ttyS26
+ - 4182797 [info] Found ttyS27
+ - 4182797 [info] Found ttyS28
+ - 4182797 [info] Found ttyS29
+ - 4182797 [info] Found ttyS3
+ - 4182797 [info] Found ttyS30
+ - 4182797 [info] Found ttyS31
+ - 4182797 [info] Found ttyS5
+ - 4182797 [info] Found ttyS6
+ - 4182797 [info] Found ttyS7
+ - 4182797 [info] Found ttyS8
+ - 4182797 [info] Found ttyS9
+ - 4182797 [info] Found ttyS0
+ - 4182797 [info] Using ttyUSB0
+ - 4182797 [info] Port ttyUSB0
+ - 4182797 [info] File /home/q11304eg/Questa/COMP12111/synthesis/MU0_Board/MU0_Board.bin
+ - 4182797 [info] Sectors to upload: 19
+ - 4182797 [info] File size bytes: 1241804
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 32 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 33 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 34 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 35 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 36 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 37 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 38 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 39 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 40 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 41 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 42 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 43 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 44 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 45 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 46 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 47 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 48 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 49 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Board said: R
+ - 4182797 [info] Writing sector 50 total size 65537
+ - 4182797 [info] Board said: P
+ - 4182797 [info] Starting warm boot 

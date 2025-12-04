@@ -47,15 +47,24 @@ RIGHT
     LDA GREEN
     STA TRAFFIC
 
+;Resetting the digits so avoid getting overwritten. 
+    LDA ZERO
+    STA DIGIT1
+    STA DIGIT2
+    STA DIGIT3
+    STA DIGIT4
 
-    ; play winning beep
-WINBEEP_WAIT ; Waiting for buzzer to be free , loads win beep which then sends it to buzzer and waits until sound ednss.
+    ;Displaying WON on the digits when it's right 
     LDA W
     STA DIGIT1
     LDA O
     STA DIGIT2
     LDA N
     STA DIGIT3
+
+    ; play winning beep
+WINBEEP_WAIT ; Waiting for buzzer to be free , loads win beep which then sends it to buzzer and waits until sound ednss.
+
     LDA BUSY          ; wait until buzzer not busy
     SUB ZERO
     JNE WINBEEP_WAIT
@@ -78,8 +87,15 @@ WRONG
     LDA RED
     STA TRAFFIC
 
-    ; play fail beep
-FAIL_WAIT
+;Resetting the digits so avoid getting overwritten. 
+
+    LDA ZERO
+    STA DIGIT1
+    STA DIGIT2
+    STA DIGIT3
+    STA DIGIT4
+
+    ;Displaying LOST on the digits when it's right 
     LDA L
     STA DIGIT1
     LDA O
@@ -88,6 +104,9 @@ FAIL_WAIT
     STA DIGIT3
     LDA T
     STA DIGIT4
+
+    ; play fail beep
+FAIL_WAIT
     LDA BUSY          ; wait until buzzer ready
     SUB ZERO
     JNE FAIL_WAIT
@@ -104,6 +123,9 @@ WDL2
     SUB ONE
     JNE WDL2          ; small delay for flash
     JMP START         ; restart game
+
+
+
 
 ORG &100
 ZERO        DEFW 0
@@ -173,7 +195,6 @@ S DEFW 0xED
 ;a + i + l 
 ;binary: 0101001000000001(Adding dp as will indicate .,period.)
 ;hex: 0x5201
-DIGIT4 EQU &FF9
-                                                                                                      T DEFW 0x5201
+DIGIT4 EQU &FF7
+T DEFW 0x5201
 
-CLEAR DEFW &0000
