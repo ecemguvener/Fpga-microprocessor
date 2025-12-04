@@ -21,7 +21,7 @@
 # after#463
 # Info: Startup continues, no compilation required.
 # vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib -L Ex1 
-# Start time: 10:34:28 on Dec 04,2025
+# Start time: 14:14:24 on Dec 04,2025
 # Loading libssl.so
 # ** Note: (vsim-8009) Loading existing optimized design _opt2
 # Loading sv_std.std
@@ -74,10 +74,10 @@
 #    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
 # ** Warning: (vsim-3015) [PCDPC] - Port size (14) does not match connection size (15) for port 'digit0'. The port definition is at: ./src/Ex3/MU0_Memory(1).sv(72).
 #    Time: 0 ps  Iteration: 0  Instance: /MU0_Board/MEM1 File: ./src/Ex3/MU0_Board.sv Line: 108
-# End time: 10:34:33 on Dec 04,2025, Elapsed time: 0:00:05
+# End time: 14:14:29 on Dec 04,2025, Elapsed time: 0:00:05
 # Errors: 0, Warnings: 6
 # vsim -voptargs="+acc" Ex3.MU0_Board GLIB.glbl -L BoardLib 
-# Start time: 10:36:17 on Dec 04,2025
+# Start time: 14:17:19 on Dec 04,2025
 # Loading libssl.so
 # ** Note: (vsim-8009) Loading existing optimized design _opt1
 # Loading sv_std.std

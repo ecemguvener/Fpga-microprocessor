@@ -5,7 +5,7 @@
 
 ;Phase 3: Added all the characters needed to display winning: WON and losing: LOST
 
-;Phase 4: Added a 3,2,1 counter every time the user loses and wins also in the start too which gets displayed on the digits. 
+;Phase 4: Added a 3,2,1 counter every time the user loses and wins also in the start too which gets displayed on the digits.
 
 TRAFFIC EQU &FFF      ; traffic lights on the board
 KEYPAD  EQU &FF2      ; keypad buttons
