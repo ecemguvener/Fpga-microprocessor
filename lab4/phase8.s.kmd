@@ -1,0 +1,430 @@
+KMD
+00000000:       ; ;My programs current functionality is:
+00000000:       ; ;Phase 1: In this phase the coe code only uses 1 key that interacts with the board via if the key pre
+                ; ssed is correct it flashes green traffic lights but if its wrong such as any other key pressed other 
+                ; than 1 it outputs/flashes red and amber on the board(R
+00000000:       ; 
+00000000:       ; ;Phase 2: In this phase I have added 2 types of sounds which indicates memory game winning and losing
+                ;  cases. 
+00000000:       ; 
+00000000:       ; ;Phase 3: Added all the characters needed to display winning: WON and losing: LOST
+00000000:       ; 
+00000000:       ; ;Phase 4: Added a 3,2,1 counter every time the user loses and wins also in the start too which gets d
+                ; isplayed on the digits.
+00000000:       ; 
+00000000:       ; ;Phase 5: Adding reset so that it clear all digits, turn off all lights, stop any beep and jump back 
+                ; to start. 
+00000000:       ; 
+00000000:       ; ;Phase 6: Added loops to make the countdown values delayed. 
+00000000:       ; 
+00000000:       ; ;Phase 7: Added the traffic sequence red -> amber -> green.
+00000000:       ; 
+00000000:       ; ;Phase 8: Finally made the winning condition and traffic sequence work together. The sequence is red 
+                ; -> amber -> green. The winning condition is that when red pressed the user wins because the red traff
+                ; ic light indicates that the cars are stopped so the pe
+00000000:       ; 
+00000000:       ; ;Phase 9:
+00000000:       ; 
+00000000:       ; TRAFFIC EQU &FFF      ; traffic lights on the board
+00000000:       ; KEYPAD  EQU &FF2      ; keypad buttons
+00000000:       ; BUZZER  EQU &FFD      ; buzzer control
+00000000:       ; BUSY    EQU &FF3      ; buzzer busy flag
+00000000:       ; 
+00000000:       ; ORG &000
+00000000: 4010  ; JMP START             ; jump to the start of the program
+00000001:       ; 
+00000010:       ; ORG &010
+00000010:       ; START
+00000010:       ; 
+00000010:       ; ; COUNTDOWN 3
+00000010: 0106  ; LDA ZERO
+00000011: 1FF9  ; STA DIGIT2
+00000012: 1FF8  ; STA DIGIT3
+00000013: 1FF7  ; STA DIGIT4
+00000014: 0102  ; LDA THREE
+00000015: 1FFA  ; STA DIGIT1
+00000016:       ; 
+00000016: 0105  ; LDA BIGDELAY
+00000017:       ; LOOPINNER1
+00000017: 3107  ; SUB ONE
+00000018: 6017  ; JNE LOOPINNER1
+00000019:       ; 
+00000019: 0105  ; LDA BIGDELAY
+0000001A:       ; LOOPINNER2
+0000001A: 3107  ; SUB ONE
+0000001B: 601A  ; JNE LOOPINNER2
+0000001C:       ; 
+0000001C: 0105  ; LDA BIGDELAY
+0000001D:       ; LOOPINNER3
+0000001D: 3107  ; SUB ONE
+0000001E: 601D  ; JNE LOOPINNER3
+0000001F:       ; 
+0000001F:       ; 
+0000001F:       ; ; COUNTDOWN 2
+0000001F: 0103  ; LDA TWO
+00000020: 1FFA  ; STA DIGIT1
+00000021:       ; 
+00000021: 0105  ; LDA BIGDELAY
+00000022:       ; LOOPINNER4
+00000022: 3107  ; SUB ONE
+00000023: 6022  ; JNE LOOPINNER4
+00000024:       ; 
+00000024: 0105  ; LDA BIGDELAY
+00000025:       ; LOOPINNER5
+00000025: 3107  ; SUB ONE
+00000026: 6025  ; JNE LOOPINNER5
+00000027:       ; 
+00000027: 0105  ; LDA BIGDELAY
+00000028:       ; LOOPINNER6
+00000028: 3107  ; SUB ONE
+00000029: 6028  ; JNE LOOPINNER6
+0000002A:       ; 
+0000002A:       ; 
+0000002A:       ; 
+0000002A:       ; ; COUNTDOWN 1
+0000002A: 0104  ; LDA ONE_CHAR
+0000002B: 1FFA  ; STA DIGIT1
+0000002C:       ; 
+0000002C: 0105  ; LDA BIGDELAY
+0000002D:       ; LOOPINNER7
+0000002D: 3107  ; SUB ONE
+0000002E: 602D  ; JNE LOOPINNER7
+0000002F:       ; 
+0000002F: 0105  ; LDA BIGDELAY
+00000030:       ; LOOPINNER8
+00000030: 3107  ; SUB ONE
+00000031: 6030  ; JNE LOOPINNER8
+00000032:       ; 
+00000032: 0105  ; LDA BIGDELAY
+00000033:       ; LOOPINNER9
+00000033: 3107  ; SUB ONE
+00000034: 6033  ; JNE LOOPINNER9
+00000035:       ; 
+00000035:       ; 
+00000035:       ; ; TRAFFIC LIGHT TIMING GAME STARTS HERE 
+00000035:       ; ; RED → AMBER → GREEN
+00000035:       ; ; Player must press ONLY during RED
+00000035:       ; 
+00000035:       ; ;RED LIGHTS
+00000035: 0109  ; LDA RED
+00000036: 1FFF  ; STA TRAFFIC
+00000037: 0105  ; LDA BIGDELAY
+00000038:       ; RED_WAIT
+00000038:       ;     ; check for key press during RED
+00000038: 0FF2  ;     LDA KEYPAD
+00000039: 3106  ;     SUB ZERO
+0000003A: 606B  ;     JNE RIGHT     ; pressed during RED = WIN!
+0000003B:       ;     
+0000003B: 0105  ;     LDA BIGDELAY
+0000003C: 3107  ;     SUB ONE
+0000003D: 1105  ;     STA BIGDELAY
+0000003E: 6038  ;     JNE RED_WAIT
+0000003F:       ; 
+0000003F:       ; 
+0000003F:       ; ;AMBER LIGHTS
+0000003F: 010B  ; LDA AMBER
+00000040: 1FFF  ; STA TRAFFIC
+00000041: 0105  ; LDA BIGDELAY
+00000042:       ; AMBER_WAIT
+00000042:       ;     ; check for key press during AMBER
+00000042: 0FF2  ;     LDA KEYPAD
+00000043: 3106  ;     SUB ZERO
+00000044: 6084  ;     JNE WRONG     ; pressed during AMBER = LOSE!
+00000045:       ;     
+00000045: 0105  ;     LDA BIGDELAY
+00000046: 3107  ;     SUB ONE
+00000047: 1105  ;     STA BIGDELAY
+00000048: 6042  ;     JNE AMBER_WAIT
+00000049:       ; 
+00000049:       ; ;GREEN LIGHTS
+00000049: 010A  ; LDA GREEN
+0000004A: 1FFF  ; STA TRAFFIC
+0000004B:       ; 
+0000004B:       ; ; Wait for user to press ANY key during GREEN = LOSE
+0000004B:       ; GREENWAIT
+0000004B: 0FF2  ;     LDA KEYPAD
+0000004C: 3106  ;     SUB ZERO
+0000004D: 6084  ;     JNE WRONG          ; key pressed during GREEN = LOSE!
+0000004E: 404B  ;     JMP GREENWAIT      ; keep waiting for key press
+0000004F:       ;  
+0000004F:       ; ; turn on the RED light
+0000004F: 0109  ; LDA RED
+00000050: 1FFF  ; STA TRAFFIC
+00000051:       ;     ; turn on the RED light
+00000051: 0109  ;     LDA RED
+00000052: 1FFF  ;     STA TRAFFIC
+00000053:       ; 
+00000053:       ;     ; wait a little so the player sees it
+00000053:       ; D1
+00000053: 0108  ;     LDA DEL
+00000054:       ; D1L
+00000054: 3107  ;     SUB ONE
+00000055: 6054  ;     JNE D1L
+00000056:       ; 
+00000056:       ;     ; turn the lights off
+00000056: 0106  ;     LDA ZERO
+00000057: 1FFF  ;     STA TRAFFIC
+00000058:       ; 
+00000058:       ;     ; wait until the player presses ANY key
+00000058:       ; WAIT
+00000058: 0FF2  ;     LDA KEYPAD        ; read keypad
+00000059: 3106  ;     SUB ZERO          ; check if it's not zero
+0000005A: 6068  ;     JNE CHECK         ; if a key is pressed → go check it
+0000005B:       ;     
+0000005B:       ;     ;Reset 
+0000005B: 0FF0  ;     LDA &FF0           ; read simple buttons
+0000005C: 3107  ;     SUB ONE            ; is bit 0 (SW-A) = 1 ?
+0000005D: 6058  ;     JNE WAIT           ; if not pressed, keep waiting
+0000005E: 4060  ;     JMP RESET          ; if pressed → reset everything
+0000005F:       ;     
+0000005F:       ;     
+0000005F: 4058  ;     JMP WAIT          ; otherwise keep waiting
+00000060:       ; RESET
+00000060:       ;     ; clear all 7-segment digits
+00000060: 0106  ;     LDA ZERO
+00000061: 1FFA  ;     STA DIGIT1
+00000062: 1FF9  ;     STA DIGIT2
+00000063: 1FF8  ;     STA DIGIT3
+00000064: 1FF7  ;     STA DIGIT4
+00000065:       ;    
+00000065:       ; 
+00000065:       ;     ; turn off traffic lights
+00000065: 1FFF  ;     STA TRAFFIC
+00000066:       ; 
+00000066:       ;     ; (optional) stop buzzer if playing
+00000066: 1FFD  ;     STA BUZZER
+00000067:       ; 
+00000067: 4010  ;     JMP START        ; return to start of program
+00000068:       ;     
+00000068:       ; CHECK
+00000068:       ;     ; check if the key pressed is the correct one
+00000068: 310E  ;     SUB CORRECTKEY
+00000069: 6084  ;     JNE WRONG         ; if not equal → wrong key
+0000006A: 406B  ;     JMP RIGHT         ;In this phase the coe code only uses 1 key that interacts with the board via i
+                ; f the key pressed is correct it flashes green traffic lights but if its wrong such as any other key p
+                ; ressed other than 1 it outputs/flashes red and amber o
+0000006B:       ; 
+0000006B:       ; RIGHT
+0000006B:       ;     ; flash green to show the pressed key is correct, yayyy
+0000006B: 010A  ;     LDA GREEN
+0000006C: 1FFF  ;     STA TRAFFIC
+0000006D:       ; 
+0000006D:       ; ;Resetting the digits so avoid getting overwritten. 
+0000006D: 0106  ;     LDA ZERO
+0000006E: 1FFA  ;     STA DIGIT1
+0000006F: 1FF9  ;     STA DIGIT2
+00000070: 1FF8  ;     STA DIGIT3
+00000071: 1FF7  ;     STA DIGIT4
+00000072:       ; 
+00000072:       ;     ;Displaying WON on the digits when it's right 
+00000072: 010F  ;     LDA W
+00000073: 1FFA  ;     STA DIGIT1
+00000074: 0110  ;     LDA O
+00000075: 1FF9  ;     STA DIGIT2
+00000076: 0111  ;     LDA N
+00000077: 1FF8  ;     STA DIGIT3
+00000078:       ; 
+00000078:       ;     ; play winning beep
+00000078:       ; WINBEEP_WAIT ; Waiting for buzzer to be free , loads win beep which then sends it to buzzer and waits
+                ;  until sound ednss.
+00000078:       ; 
+00000078: 0FF3  ;     LDA BUSY          ; wait until buzzer not busy
+00000079: 3106  ;     SUB ZERO
+0000007A: 6078  ;     JNE WINBEEP_WAIT
+0000007B: 010C  ;     LDA WINBEEP       ; load winning sound
+0000007C: 1FFD  ;     STA BUZZER        ; play it
+0000007D:       ; WINPLAY
+0000007D: 0FF3  ;     LDA BUSY          ; wait for buzzer to finish
+0000007E: 3106  ;     SUB ZERO
+0000007F: 607D  ;     JNE WINPLAY
+00000080:       ; 
+00000080:       ; RDL ;Delays for right user key inputs 
+00000080: 0108  ;     LDA DEL
+00000081:       ; RDL2
+00000081: 3107  ;     SUB ONE
+00000082: 6081  ;     JNE RDL2          ; small delay for flash
+00000083: 4010  ;     JMP START         ; start again going back to the start by looping back 
+00000084:       ; 
+00000084:       ; WRONG
+00000084:       ;     ; flash amber to show the pressed key is wrong!!
+00000084: 0109  ;     LDA RED
+00000085: 1FFF  ;     STA TRAFFIC
+00000086:       ; 
+00000086:       ; ;Resetting the digits so avoid getting overwritten. 
+00000086:       ; 
+00000086: 0106  ;     LDA ZERO
+00000087: 1FFA  ;     STA DIGIT1
+00000088: 1FF9  ;     STA DIGIT2
+00000089: 1FF8  ;     STA DIGIT3
+0000008A: 1FF7  ;     STA DIGIT4
+0000008B:       ; 
+0000008B:       ;     ;Displaying LOST on the digits when it's right 
+0000008B: 0112  ;     LDA L
+0000008C: 1FFA  ;     STA DIGIT1
+0000008D: 0110  ;     LDA O
+0000008E: 1FF9  ;     STA DIGIT2
+0000008F: 0113  ;     LDA S
+00000090: 1FF8  ;     STA DIGIT3
+00000091: 0114  ;     LDA T
+00000092: 1FF7  ;     STA DIGIT4
+00000093:       ; 
+00000093:       ;     ; play fail beep
+00000093:       ; FAIL_WAIT
+00000093: 0FF3  ;     LDA BUSY          ; wait until buzzer ready
+00000094: 3106  ;     SUB ZERO
+00000095: 6093  ;     JNE FAIL_WAIT
+00000096: 010D  ;     LDA FAILBEEP      ; load fail sound
+00000097: 1FFD  ;     STA BUZZER        ; play it, storing it 
+00000098:       ; FAILPLAY
+00000098: 0FF3  ;     LDA BUSY          ; wait until done
+00000099: 3106  ;     SUB ZERO
+0000009A: 6098  ;     JNE FAILPLAY
+0000009B:       ; 
+0000009B:       ; WDL ; Delays for wrong key
+0000009B: 0108  ;     LDA DEL
+0000009C:       ; WDL2
+0000009C: 3107  ;     SUB ONE
+0000009D: 609C  ;     JNE WDL2          ; small delay for flash
+0000009E: 4010  ;     JMP START         ; restart game
+0000009F:       ; 
+0000009F:       ; 
+0000009F:       ; 
+0000009F:       ; 
+00000100:       ; ORG &100
+00000100: FFFF  ; WINDOW      DEFW &FFFF     ; reaction time length
+00000101: 0000  ; COUNTER     DEFW 0
+00000102:       ; 
+00000102: 004F  ; THREE DEFW 0X4F
+00000103: 005B  ; TWO DEFW 0X5B
+00000104: 0006  ; ONE_CHAR DEFW 0X06
+00000105: FFFF  ; BIGDELAY        DEFW    &FFFF ; bigger delay then DEL 
+00000106: 0000  ; ZERO        DEFW 0
+00000107: 0001  ; ONE         DEFW 1
+00000108: 0005  ; DEL         DEFW &0005     ; delay length
+00000109:       ; 
+00000109: 048C  ; RED         DEFW &048C     ; red light pattern
+0000010A: 0131  ; GREEN       DEFW &0131     ; green light pattern
+0000010B: 2042  ; AMBER       DEFW &2042     ; amber light pattern which I havent used yest.
+0000010C:       ; 
+0000010C:       ; ; WIN CASE YAY High-pitched BEEP (mode=1, duration=4, octave=6, note=5)
+0000010C: 8465  ; WINBEEP     DEFW &8465     ; (1<<15) + (4<<8) + (6<<4) + 5
+0000010D:       ; ; LOST CASE Lower BEEP more like a boop sound   (mode=1, duration=4, octave=4, note=1)
+0000010D: 8441  ; FAILBEEP    DEFW &8441     ; (1<<15) + (4<<8) + (4<<4) + 1
+0000010E:       ; 
+0000010E: 0002  ; CORRECTKEY  DEFW &0002     ; example: key "1"
+0000010F:       ; 
+0000010F:       ; 
+0000010F:       ; ;To show digits on LED:
+0000010F:       ; ;Digits are from Digit 5, 4, 3, 2, 1
+0000010F:       ; ;BINARY IS FROM RIGHT TO LEFT !!!!!!
+0000010F:       ; 
+0000010F:       ; ;To make the word WON
+0000010F:       ; ;Character  W: 
+0000010F:       ; ;f + e + d + i + l + b + c
+0000010F:       ; ;binary: 0001001000111110
+0000010F:       ; ;hex: 0x123E
+0000010F:       ; ;Saved it as digit 1 for readability! 
+0000010F:       ; DIGIT1 EQU &FFA
+0000010F: 123E  ; W DEFW 0x123E
+00000110:       ; 
+00000110:       ; ;Character O:
+00000110:       ; ; a + f + e + d + b + c
+00000110:       ; ;binary: 000000000111111
+00000110:       ; ;hex: 0x3F
+00000110:       ; DIGIT2 EQU &FF9
+00000110: 003F  ; O DEFW 0x3F
+00000111:       ; 
+00000111:       ; ;Character N:
+00000111:       ; ;f + e + h + m + b + c
+00000111:       ; ;binary: 0110000100110110 (Adding dp as will indicate .,period.)
+00000111:       ; ;hex: 0x6136
+00000111:       ; DIGIT3 EQU &FF8
+00000111: 6136  ; N DEFW 0x6136
+00000112:       ; 
+00000112:       ; ;To make the word LOST
+00000112:       ; ;Character L:
+00000112:       ; ;f + e + d
+00000112:       ; ;binary:0000000000111000 
+00000112:       ; ;hexX: 0x0038
+00000112:       ; DIGIT1 EQU &FFA
+00000112: 0038  ; L DEFW 0x0038
+00000113:       ; 
+00000113:       ; ;Character O: 
+00000113:       ; ; a + f + e + d + b + c
+00000113:       ; ;binary: 000000000111111
+00000113:       ; ;hex: 0x3F
+00000113:       ; 
+00000113:       ; ;Character S:
+00000113:       ; ;a + f + g1 + g2 + c + d 
+00000113:       ; ;binary: 000000011101101
+00000113:       ; ;hex: 0xED
+00000113:       ; DIGIT3 EQU &FF8
+00000113: 00ED  ; S DEFW 0xED
+00000114:       ; 
+00000114:       ; ;Character T:
+00000114:       ; ;a + i + l 
+00000114:       ; ;binary: 0101001000000001(Adding dp as will indicate .,period.)
+00000114:       ; ;hex: 0x5201
+00000114:       ; DIGIT4 EQU &FF7
+00000114: 5201  ; T DEFW 0x5201
+00000115:       ; 
+00000115:       ; 
+
+Symbol Table: Labels
+: TRAFFIC                           00000FFF  Value
+: KEYPAD                            00000FF2  Value
+: BUZZER                            00000FFD  Value
+: BUSY                              00000FF3  Value
+: START                             00000010  Local --
+: LOOPINNER1                        00000017  Local --
+: LOOPINNER2                        0000001A  Local --
+: LOOPINNER3                        0000001D  Local --
+: LOOPINNER4                        00000022  Local --
+: LOOPINNER5                        00000025  Local --
+: LOOPINNER6                        00000028  Local --
+: LOOPINNER7                        0000002D  Local --
+: LOOPINNER8                        00000030  Local --
+: LOOPINNER9                        00000033  Local --
+: RED_WAIT                          00000038  Local --
+: AMBER_WAIT                        00000042  Local --
+: GREENWAIT                         0000004B  Local --
+: D1                                00000053  Local --
+: D1L                               00000054  Local --
+: WAIT                              00000058  Local --
+: RESET                             00000060  Local --
+: CHECK                             00000068  Local --
+: RIGHT                             0000006B  Local --
+: WINBEEP_WAIT                      00000078  Local --
+: WINPLAY                           0000007D  Local --
+: RDL                               00000080  Local --
+: RDL2                              00000081  Local --
+: WRONG                             00000084  Local --
+: FAIL_WAIT                         00000093  Local --
+: FAILPLAY                          00000098  Local --
+: WDL                               0000009B  Local --
+: WDL2                              0000009C  Local --
+: WINDOW                            00000100  Local --
+: COUNTER                           00000101  Local --
+: THREE                             00000102  Local --
+: TWO                               00000103  Local --
+: ONE_CHAR                          00000104  Local --
+: BIGDELAY                          00000105  Local --
+: ZERO                              00000106  Local --
+: ONE                               00000107  Local --
+: DEL                               00000108  Local --
+: RED                               00000109  Local --
+: GREEN                             0000010A  Local --
+: AMBER                             0000010B  Local --
+: WINBEEP                           0000010C  Local --
+: FAILBEEP                          0000010D  Local --
+: CORRECTKEY                        0000010E  Local --
+: DIGIT1                            00000FFA  Value
+: W                                 0000010F  Local --
+: DIGIT2                            00000FF9  Value
+: O                                 00000110  Local --
+: DIGIT3                            00000FF8  Value
+: N                                 00000111  Local --
+: L                                 00000112  Local --
+: S                                 00000113  Local --
+: DIGIT4                            00000FF7  Value
+: T                                 00000114  Local --

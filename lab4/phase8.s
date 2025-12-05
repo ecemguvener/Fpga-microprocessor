@@ -15,6 +15,8 @@
 
 ;Phase 8: Finally made the winning condition and traffic sequence work together. The sequence is red -> amber -> green. The winning condition is that when red pressed the user wins because the red traffic light indicates that the cars are stopped so the pedestrians can cross. So pressing the keypad means pedestrians crossing. When the sequence is amber or green the pedestrians shouldn't cross as they will get run over. So when the user pressed the keypad they lose and LOST will be displayed. 
 
+;Phase 9:
+
 TRAFFIC EQU &FFF      ; traffic lights on the board
 KEYPAD  EQU &FF2      ; keypad buttons
 BUZZER  EQU &FFD      ; buzzer control
@@ -90,13 +92,12 @@ LOOPINNER9
 SUB ONE
 JNE LOOPINNER9
 
-; ===================================
-; TRAFFIC LIGHT TIMING GAME
-; RED → AMBER → GREEN
-; Player must press ONLY during GREEN
-; ===================================
 
-; --- RED phase ---
+; TRAFFIC LIGHT TIMING GAME STARTS HERE 
+; RED → AMBER → GREEN
+; Player must press ONLY during RED
+
+;RED LIGHTS
 LDA RED
 STA TRAFFIC
 LDA BIGDELAY
@@ -112,7 +113,7 @@ RED_WAIT
     JNE RED_WAIT
 
 
-; --- AMBER phase ---
+;AMBER LIGHTS
 LDA AMBER
 STA TRAFFIC
 LDA BIGDELAY
@@ -127,7 +128,7 @@ AMBER_WAIT
     STA BIGDELAY
     JNE AMBER_WAIT
 
-; --- GREEN phase ---
+;GREEN LIGHTS
 LDA GREEN
 STA TRAFFIC
 
@@ -355,3 +356,4 @@ S DEFW 0xED
 ;hex: 0x5201
 DIGIT4 EQU &FF7
 T DEFW 0x5201
+

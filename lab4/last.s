@@ -15,7 +15,7 @@
 
 ;Phase 8: Finally made the winning condition and traffic sequence work together. The sequence is red -> amber -> green. The winning condition is that when red pressed the user wins because the red traffic light indicates that the cars are stopped so the pedestrians can cross. So pressing the keypad means pedestrians crossing. When the sequence is amber or green the pedestrians shouldn't cross as they will get run over. So when the user pressed the keypad they lose and LOST will be displayed. 
 
-;Phase 9: I have added a reset button so that the user can reset to the start
+;Phase 9:
 
 TRAFFIC EQU &FFF      ; traffic lights on the board
 KEYPAD  EQU &FF2      ; keypad buttons
@@ -28,18 +28,21 @@ JMP START             ; jump to the start of the program
 ORG &010
 START
 
+
+;THIS IS THE COUNTDOWN FOR THE GAME TO START. 3,2,1 START
+
 ; COUNTDOWN 3
-LDA ZERO    ;Load zero to acc which is 0 which clears the old digits from the board 
-STA DIGIT2  
-STA DIGIT3  
-STA DIGIT4  
-LDA THREE   
-STA DIGIT1  
+LDA ZERO
+STA DIGIT2
+STA DIGIT3
+STA DIGIT4
+LDA THREE
+STA DIGIT1
 
 LDA BIGDELAY
 LOOPINNER1
-SUB ONE
-JNE LOOPINNER1 ;Loop until acc is 0 which is done by subbing 1 each loop. 
+SUB ONE ;sub 1 until it's 0. 
+JNE LOOPINNER1
 
 LDA BIGDELAY
 LOOPINNER2
@@ -84,17 +87,17 @@ JNE LOOPINNER7
 LDA BIGDELAY
 LOOPINNER8
 SUB ONE
-JNE LOOPINNER8
+JNE LOOPINNER8 
 
 LDA BIGDELAY
 LOOPINNER9
 SUB ONE
 JNE LOOPINNER9
 
+
 ; TRAFFIC LIGHT TIMING GAME STARTS HERE 
 ; RED → AMBER → GREEN
 ; Player must press ONLY during RED
-
 
 ;RED LIGHTS
 LDA RED
@@ -127,15 +130,10 @@ AMBER_WAIT
     STA BIGDELAY
     JNE AMBER_WAIT
 
+
 ;GREEN LIGHTS
 LDA GREEN
 STA TRAFFIC
-
-; Wait for user to press ANY key during GREEN = LOSE
-;GREEN LIGHTS
-LDA GREEN
-STA TRAFFIC
-
 ; Wait for user to press ANY key during GREEN = LOSE
 GREENWAIT
     LDA KEYPAD
@@ -143,20 +141,18 @@ GREENWAIT
     JNE WRONG          ; key pressed during GREEN = LOSE!
     
     ; Check for reset button (SW-A)
-    LDA &FF0           ; match WAIT loop
-    SUB ONE            
-    JNE GREENWAIT_CONTINUE  ; if not pressed, continue waiting
-    JMP START          ; if pressed jump to start
+    LDA &FF0           ; read simple buttons
+    SUB ZERO           ; is it zero (not pressed)?
+    JEQ GREENWAIT      ; if zero, keep waiting
+    JMP START          ; if NOT zero (pressed), restart
     
-GREENWAIT_CONTINUE
-    JMP GREENWAIT      ; keep waiting for key press
-
 ; turn on the RED light
 LDA RED
 STA TRAFFIC
     ; turn on the RED light
     LDA RED
     STA TRAFFIC
+
     ; wait a little so the player sees it
 D1
     LDA DEL
@@ -173,13 +169,36 @@ WAIT
     LDA KEYPAD        ; read keypad
     SUB ZERO          ; check if it's not zero
     JNE CHECK         ; if a key is pressed → go check it
-
+    
+    ;Reset 
+    LDA &FF0           ; read simple buttons
+    SUB ONE            ; is bit 0 (SW-A) = 1 ?
+    JNE WAIT           ; if not pressed, keep waiting
+    JMP RESET          ; if pressed → reset everything
+    
+    
     JMP WAIT          ; otherwise keep waiting
+RESET
+    ; clear all 7-segment digits
+    LDA ZERO
+    STA DIGIT1
+    STA DIGIT2
+    STA DIGIT3
+    STA DIGIT4
+   
+
+    ; turn off traffic lights
+    STA TRAFFIC
+
+    ; (optional) stop buzzer if playing
+    STA BUZZER
+
+    JMP START        ; return to start of program
     
 CHECK
     ; check if the key pressed is the correct one
     SUB CORRECTKEY
-    JNE WRONG         ; if not equal wrong key
+    JNE WRONG         ; if not equal → wrong key
     JMP RIGHT         ;In this phase the coe code only uses 1 key that interacts with the board via if the key pressed is correct it flashes green traffic lights but if its wrong such as any other key pressed other than 1 it outputs/flashes red and amber on the board(Right side of the board traffic lights). otherwise → correct key
 
 RIGHT
@@ -266,18 +285,15 @@ WDL2
 
 
 
-
 ORG &100
-WINDOW      DEFW &FFFF     ; reaction time length
-COUNTER     DEFW 0
 
-THREE DEFW 0X4F
-TWO DEFW 0X5B
-ONE_CHAR DEFW 0X06
+THREE DEFW 0X4F ;Using in the countdowns
+TWO DEFW 0X5B ;Using in the countdowns
+ONE_CHAR    DEFW 0X06 ;Using in the countdowns
 BIGDELAY	DEFW 	&FFFF ; bigger delay then DEL 
 ZERO        DEFW 0
 ONE         DEFW 1
-DEL         DEFW &0005     ; delay length
+DEL         DEFW &FFFF     ; delay length
 
 RED         DEFW &048C     ; red light pattern
 GREEN       DEFW &0131     ; green light pattern
